@@ -1,0 +1,261 @@
+
+:host {
+  display: block;
+
+  --primary: #6137c8;
+  --primary-dark: #4d25ae;
+  --text-dark: #20213e;
+  --text-light: #85839d;
+
+  .register-container {
+    min-height: 100%;
+    background: #fff;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Hero */
+ .register-hero {
+  min-height: 195px;
+  position: relative;
+  overflow: scroll !important;
+
+  border-radius: 0 0 35px 35px;
+
+  background: linear-gradient(
+    135deg,
+    #29203f,
+    #7953a7,
+    #d9a9bd
+  );
+}
+
+.hero-content {
+  padding: 25px 25px 45px;
+  position: relative;
+  color: white;
+  z-index: 1;
+}
+
+.register-container {
+  position: relative;
+  margin-top: -38px;
+  background: white;
+  border-radius: 30px 30px 0 0;
+  padding: 25px 20px 30px;
+}
+
+  .brand {
+    .brand-icon {
+      font-size: 28px;
+    }
+
+    h1 {
+      font-size: 27px;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    p {
+      font-size: 12px;
+      margin: 4px 0;
+    }
+  }
+
+  .hero-text {
+    margin-top: 13px;
+
+    h2 {
+      font-size: 29px;
+      line-height: 1.15;
+      font-weight: 800;
+      margin: 0 0 8px;
+    }
+
+    p {
+      font-size: 13px;
+      margin: 0;
+    }
+  }
+
+  .fashion-circle {
+    position: absolute;
+    right: 25px;
+    top: 85px;
+    font-size: 115px;
+    color: rgba(255, 255, 255, 0.13);
+  }
+
+  /* Registration Card */
+  .register-card {
+    // position: relative;
+    margin-top: -27px;
+    background: white;
+    border-radius: 30px 30px 0 0;
+    padding: 25px 20px 30px;
+    overflow-y: scroll !important;
+  }
+
+  .heading {
+    text-align: center;
+    margin-bottom: 4px;
+
+    h2 {
+      color: var(--text-dark);
+      font-size: 23px;
+      font-weight: 800;
+      margin: 0 0 8px;
+    }
+
+    p {
+      color: var(--text-light);
+      font-size: 13px;
+      margin: 0;
+    }
+  }
+
+  /* Form */
+  .form-group {
+    margin-bottom: 17px;
+
+    label {
+      display: block;
+      color: var(--text-dark);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+  }
+
+  .input-box {
+    display: flex;
+    align-items: center;
+    height: 53px;
+    border: 1px solid #d8d1e9;
+    border-radius: 13px;
+    padding: 0 13px;
+    transition: 0.3s;
+
+    &:focus-within {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(97, 55, 200, 0.08);
+    }
+
+    > ion-icon {
+      font-size: 20px;
+      color: var(--primary);
+      min-width: 22px;
+    }
+
+    ion-input {
+      --color: var(--text-dark);
+      --placeholder-color: #9995aa;
+      --padding-start: 10px;
+      font-size: 14px;
+    }
+
+    .eye-icon {
+      cursor: pointer;
+    }
+  }
+
+  .country-code {
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 700;
+    padding-right: 12px;
+    border-right: 1px solid #ddd8eb;
+    white-space: nowrap;
+  }
+
+  /* Terms */
+  .terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+
+    ion-checkbox {
+      --checkbox-background-checked: var(--primary);
+      --border-color-checked: var(--primary);
+      --border-radius: 5px;
+      margin-top: 2px;
+    }
+
+    p {
+      font-size: 12px;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    span {
+      color: var(--primary);
+      font-weight: 700;
+    }
+  }
+
+  /* Register Button */
+  .register-btn {
+    --background: var(--primary);
+    --background-activated: var(--primary-dark);
+    --border-radius: 14px;
+
+    height: 53px;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 10px 0;
+  }
+
+  /* Login Link */
+  .login-link {
+    margin-top: 2px;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 13px;
+    color: var(--text-light);
+
+    span {
+      color: var(--primary);
+      font-weight: 800;
+      margin-left: 5px;
+      cursor: pointer;
+    }
+  }
+
+  /* Benefits */
+  .benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    background: #f6f1ff;
+    border-radius: 17px;
+    padding: 15px 5px;
+    margin-top: 25px;
+
+    div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      font-size: 19px;
+    }
+
+    span {
+      font-size: 10px;
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+  }
+}
+
+@media (max-width: 360px) {
+  :host {
+    .register-card {
+      padding: 20px 14px;
+    }
+
+    .hero-text h2 {
+      font-size: 26px;
+    }
+  }
+}

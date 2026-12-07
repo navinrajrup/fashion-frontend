@@ -1,0 +1,89 @@
+.otp-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.otp-modal {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  padding: 30px 22px;
+  border-radius: 25px;
+  text-align: center;
+
+  h2 {
+    font-size: 25px;
+    font-weight: 800;
+    color: #241638;
+  }
+
+  p {
+    color: #888;
+    font-size: 14px;
+  }
+
+  strong {
+    color: #7945dc;
+    font-size: 17px;
+  }
+}
+
+.otp-icon {
+  width: 65px;
+  height: 65px;
+  background: #f0eaff;
+  border-radius: 50%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  ion-icon {
+    font-size: 35px;
+    color: #7945dc;
+  }
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  margin: 30px 0;
+
+  input {
+    width: 42px;
+    height: 50px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #7945dc;
+    outline: none;
+
+    &:focus {
+      border: 2px solid #7945dc;
+    }
+  }
+}
+
+.resend {
+  span {
+    color: #7945dc;
+    font-weight: 700;
+    cursor: pointer;
+  }
+}
+
+ion-button {
+  --background: #7945dc;
+  --border-radius: 12px;
+  height: 48px;
+}

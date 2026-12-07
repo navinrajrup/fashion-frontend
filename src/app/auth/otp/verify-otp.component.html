@@ -1,0 +1,38 @@
+<div class="otp-overlay">
+  <div class="otp-modal">
+
+    <div class="otp-icon">
+      <ion-icon name="shield-checkmark-outline"></ion-icon>
+    </div>
+
+    <h2>Verify OTP</h2>
+
+    <p>Enter the 6-digit verification code sent to</p>
+
+    <strong>+91 {{ mobileNumber }}</strong>
+
+    <div class="otp-inputs">
+      <input *ngFor="let item of otpArray; let i = index" maxlength="1" type="tel" inputmode="numeric"
+        [(ngModel)]="otp[i]" (input)="moveNext($event, i)" (keydown)="onOtpKeydown($event, i)" #otpInput />
+    </div>
+
+    @if(invalidOtp){
+    <p>Invalid OTP</p>
+    }
+
+
+    <p class="resend">
+      Didn't receive OTP?
+      <span (click)="resendOtp()">Resend OTP</span>
+    </p>
+
+    <ion-button expand="block" [disabled]="isVerifying" (click)="verifyOtp()">
+      Verify OTP
+    </ion-button>
+
+    <ion-button expand="block" fill="clear" color="medium" (click)="closePopup()">
+      Cancel
+    </ion-button>
+
+  </div>
+</div>

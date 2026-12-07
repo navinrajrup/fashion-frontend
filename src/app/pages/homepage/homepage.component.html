@@ -1,0 +1,219 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="main-toolbar">
+    <ion-title>
+      <span class="brand">CREATIVE</span>
+      <span class="highlight"> FASION</span>
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button>
+        <ion-icon name="search-outline"></ion-icon>
+      </ion-button>
+      <ion-button>
+        <ion-icon name="heart-outline"></ion-icon>
+      </ion-button>
+      <ion-button>
+        <ion-icon name="bag-handle-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <!-- HERO BANNER -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">NEW COLLECTION 2026</span>
+      <h1>BE BOLD.<br>BE <span>STYLISH.</span></h1>
+      <p>Upgrade your everyday lifestyle.</p>
+
+      <ion-button class="hero-btn" routerLink="/products">
+        SHOP NOW
+        <ion-icon name="arrow-forward-outline" slot="end"></ion-icon>
+      </ion-button>
+    </div>
+  </section>
+
+  <!-- THREE MAIN CATEGORIES -->
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <h2>Shop Your Style</h2>
+        <p>Everything you love, in one place</p>
+      </div>
+    </div>
+
+    <div class="category-grid">
+
+      <div class="category-card" routerLink="/products/men">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500" alt="Men's fashion">
+        <div class="category-info">
+          <h3>Men's Fashion</h3>
+          <span>Explore Collection →</span>
+        </div>
+      </div>
+
+      <div class="category-card" routerLink="/products/mobile-accessories">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Mobile accessories">
+        <div class="category-info">
+          <h3>Mobile Accessories</h3>
+          <span>Explore Collection →</span>
+        </div>
+      </div>
+
+      <div class="category-card" routerLink="/products/couple-gifts">
+        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500" alt="Couple gifts">
+        <div class="category-info">
+          <h3>Couple Gifts ❤️</h3>
+          <span>Explore Collection →</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRENDING PRODUCTS -->
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <h2>Trending Products</h2>
+        <p>Popular picks for you</p>
+      </div>
+      <span class="view-all" routerLink="/pages/list-product">View All →</span>
+    </div>
+
+    <div class="product-grid">
+
+      @for (item of products; track item.id) {
+
+      <div class="product-card">
+
+        <!-- Product Image -->
+        <div class="product-image">
+
+          <img [src]="item.image" [alt]="item.title" loading="lazy">
+
+          <span class="discount">
+            {{ item.discount }}% OFF
+          </span>
+
+          <button class="wishlist">
+            <ion-icon name="heart-outline"></ion-icon>
+          </button>
+
+        </div>
+
+        <!-- Product Details -->
+        <div class="product-details">
+
+          <span class="product-category">
+            {{ item.category }}
+          </span>
+
+          <h3>{{ item.title }}</h3>
+
+          <!-- Price -->
+          <div class="price-row">
+            <strong>₹{{ item.price }}</strong>
+            <del>₹{{ item.originalPrice }}</del>
+          </div>
+
+          <!-- Savings -->
+          <span class="save-text">
+            You save ₹{{ item.originalPrice - item.price }}
+          </span>
+
+          <!-- Add To Cart -->
+          <ion-button expand="block" class="add-cart" (click)="addToCart(item)">
+
+            <ion-icon name="bag-add-outline" slot="start">
+            </ion-icon>
+
+            Add to Cart
+
+          </ion-button>
+
+        </div>
+
+      </div>
+
+      } @empty {
+
+      <div class="empty-products">
+        <ion-icon name="bag-outline"></ion-icon>
+        <h3>No Products Found</h3>
+        <p>Please check back later.</p>
+      </div>
+
+      }
+
+    </div>
+
+  </section>
+
+  <!-- COUPLE GIFT SPECIAL -->
+  <section class="couple-banner">
+    <div class="couple-content">
+      <span>MADE FOR TWO ❤️</span>
+      <h2>Gift Your<br>Special Someone</h2>
+      <p>Make every moment unforgettable.</p>
+      <ion-button routerLink="/products/couple-gifts">
+        Explore Gifts
+        <ion-icon name="arrow-forward-outline" slot="end"></ion-icon>
+      </ion-button>
+    </div>
+  </section>
+
+  <!-- WHY SHOP WITH US -->
+  <section class="features">
+    <div class="feature">
+      <ion-icon name="car-outline"></ion-icon>
+      <span>Fast Delivery</span>
+    </div>
+    <div class="feature">
+      <ion-icon name="shield-checkmark-outline"></ion-icon>
+      <span>Secure Payment</span>
+    </div>
+    <div class="feature">
+      <ion-icon name="refresh-outline"></ion-icon>
+      <span>Easy Returns</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <h2>CREATIVE <span>FASION</span></h2>
+    <p>Your Style. Your Identity.</p>
+    <div class="social-icons">
+      <ion-icon name="logo-instagram"></ion-icon>
+      <ion-icon name="logo-facebook"></ion-icon>
+      <ion-icon name="logo-whatsapp"></ion-icon>
+    </div>
+    <small>© 2026 Creative Fasion. All Rights Reserved.</small>
+  </footer>
+
+</ion-content>
+
+<!-- BOTTOM NAVIGATION -->
+<ion-footer class="ion-no-border">
+  <ion-toolbar class="bottom-toolbar">
+    <div class="bottom-nav">
+      <div class="nav-item active">
+        <ion-icon name="home-outline"></ion-icon>
+        <span>Home</span>
+      </div>
+      <div class="nav-item" routerLink="/categories">
+        <ion-icon name="grid-outline"></ion-icon>
+        <span>Categories</span>
+      </div>
+      <div class="nav-item" routerLink="/wishlist">
+        <ion-icon name="heart-outline"></ion-icon>
+        <span>Wishlist</span>
+      </div>
+      <div class="nav-item" routerLink="/profile">
+        <ion-icon name="person-outline"></ion-icon>
+        <span>Profile</span>
+      </div>
+    </div>
+  </ion-toolbar>
+</ion-footer>

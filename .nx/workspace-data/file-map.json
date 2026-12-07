@@ -1,0 +1,774 @@
+{
+  "version": "6.0",
+  "nxVersion": "24.0.6",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [],
+    "projectFileMap": {
+      "app": [
+        {
+          "file": ".browserslistrc",
+          "hash": "15135572717926927052"
+        },
+        {
+          "file": ".editorconfig",
+          "hash": "6686520031028425313"
+        },
+        {
+          "file": ".gitignore",
+          "hash": "1501339211034865072"
+        },
+        {
+          "file": ".vscode/extensions.json",
+          "hash": "11946848520639495264"
+        },
+        {
+          "file": ".vscode/settings.json",
+          "hash": "5217558343023479781"
+        },
+        {
+          "file": "android/.gitignore",
+          "hash": "16088808965373471785"
+        },
+        {
+          "file": "android/app/.gitignore",
+          "hash": "3800628318224317187"
+        },
+        {
+          "file": "android/app/build.gradle",
+          "hash": "15369898283621846558"
+        },
+        {
+          "file": "android/app/capacitor.build.gradle",
+          "hash": "6262806790286503192"
+        },
+        {
+          "file": "android/app/proguard-rules.pro",
+          "hash": "16319704539319765030"
+        },
+        {
+          "file": "android/app/release/output-metadata.json",
+          "hash": "16377269478804543569"
+        },
+        {
+          "file": "android/app/src/androidTest/java/com/getcapacitor/myapp/ExampleInstrumentedTest.java",
+          "hash": "1280125089554780403"
+        },
+        {
+          "file": "android/app/src/main/AndroidManifest.xml",
+          "hash": "405177259039786717"
+        },
+        {
+          "file": "android/app/src/main/java/io/ionic/starter/MainActivity.java",
+          "hash": "18189106575645248423"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-land-hdpi/splash.png",
+          "hash": "12618218220193540786"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-land-mdpi/splash.png",
+          "hash": "13354102016025079206"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-land-xhdpi/splash.png",
+          "hash": "16928120350772912315"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-land-xxhdpi/splash.png",
+          "hash": "8114284271146720243"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-land-xxxhdpi/splash.png",
+          "hash": "10648225290896133372"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-port-hdpi/splash.png",
+          "hash": "7870574596552345396"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-port-mdpi/splash.png",
+          "hash": "512985810174291431"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-port-xhdpi/splash.png",
+          "hash": "13168839858812363171"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-port-xxhdpi/splash.png",
+          "hash": "1546567578093946022"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-port-xxxhdpi/splash.png",
+          "hash": "7224188242308859997"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+          "hash": "16602625396055746895"
+        },
+        {
+          "file": "android/app/src/main/res/drawable/ic_launcher_background.xml",
+          "hash": "4055909962711590499"
+        },
+        {
+          "file": "android/app/src/main/res/drawable/splash.png",
+          "hash": "13354102016025079206"
+        },
+        {
+          "file": "android/app/src/main/res/layout/activity_main.xml",
+          "hash": "13540211242698942768"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+          "hash": "16176709064596667284"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+          "hash": "16176709064596667284"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+          "hash": "10700838889768688031"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+          "hash": "15163013499175324231"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+          "hash": "17762064175266230691"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+          "hash": "9342129704159603628"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+          "hash": "4133705743351324192"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+          "hash": "9039760806353812177"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+          "hash": "15127275078370164788"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+          "hash": "6222172872530160361"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+          "hash": "16696879462706858720"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+          "hash": "5466540626246768150"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+          "hash": "6321943060948364586"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+          "hash": "14088589834205738071"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+          "hash": "18428292913404649045"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+          "hash": "11484431673195189447"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+          "hash": "1772322197088498798"
+        },
+        {
+          "file": "android/app/src/main/res/values/ic_launcher_background.xml",
+          "hash": "9482601953118464086"
+        },
+        {
+          "file": "android/app/src/main/res/values/strings.xml",
+          "hash": "9373376296781959076"
+        },
+        {
+          "file": "android/app/src/main/res/values/styles.xml",
+          "hash": "17918612613785874663"
+        },
+        {
+          "file": "android/app/src/main/res/xml/file_paths.xml",
+          "hash": "14753087816109454837"
+        },
+        {
+          "file": "android/app/src/test/java/com/getcapacitor/myapp/ExampleUnitTest.java",
+          "hash": "11856600006954306230"
+        },
+        {
+          "file": "android/build.gradle",
+          "hash": "3829483385205094175"
+        },
+        {
+          "file": "android/capacitor.settings.gradle",
+          "hash": "10884017152263779595"
+        },
+        {
+          "file": "android/gradle.properties",
+          "hash": "8303779538620976577"
+        },
+        {
+          "file": "android/gradle/wrapper/gradle-wrapper.jar",
+          "hash": "5961704579857758315"
+        },
+        {
+          "file": "android/gradle/wrapper/gradle-wrapper.properties",
+          "hash": "13215576926318810048"
+        },
+        {
+          "file": "android/gradlew",
+          "hash": "2029539514094064532"
+        },
+        {
+          "file": "android/gradlew.bat",
+          "hash": "7267036690545437270"
+        },
+        {
+          "file": "android/settings.gradle",
+          "hash": "426215723856156424"
+        },
+        {
+          "file": "android/variables.gradle",
+          "hash": "12769335253455543906"
+        },
+        {
+          "file": "capacitor.config.ts",
+          "hash": "10713688129471161432",
+          "deps": [
+            "npm:@capacitor/cli"
+          ]
+        },
+        {
+          "file": "eslint.config.js",
+          "hash": "10959845938693740137",
+          "deps": [
+            "npm:typescript-eslint",
+            "npm:angular-eslint"
+          ]
+        },
+        {
+          "file": "ionic.config.json",
+          "hash": "5960989075563047032"
+        },
+        {
+          "file": "nx.json",
+          "hash": "1709905702583811163"
+        },
+        {
+          "file": "package-lock.json",
+          "hash": "15765207946429721754"
+        },
+        {
+          "file": "package.json",
+          "hash": "16727446663980030297",
+          "deps": [
+            "npm:@angular-devkit/core",
+            "npm:@angular-devkit/schematics",
+            "npm:@angular/build",
+            "npm:@angular/cli",
+            "npm:@angular/compiler-cli",
+            "npm:@angular/language-service",
+            "npm:@capacitor/cli",
+            "npm:@ionic/angular-toolkit",
+            "npm:@nx/angular",
+            "npm:@nx/workspace",
+            "npm:@schematics/angular",
+            "npm:angular-eslint",
+            "npm:eslint",
+            "npm:jsdom",
+            "npm:nx",
+            "npm:typescript",
+            "npm:typescript-eslint",
+            "npm:vitest",
+            "npm:@angular/cdk",
+            "npm:@angular/common",
+            "npm:@angular/compiler",
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "npm:@angular/platform-browser",
+            "npm:@angular/platform-browser-dynamic",
+            "npm:@angular/router",
+            "npm:@aparajita/capacitor-secure-storage",
+            "npm:@capacitor/android",
+            "npm:@capacitor/app",
+            "npm:@capacitor/core",
+            "npm:@capacitor/haptics",
+            "npm:@capacitor/keyboard",
+            "npm:@capacitor/status-bar",
+            "npm:@ionic/angular",
+            "npm:@secure-storage/common",
+            "npm:cors",
+            "npm:dotenv",
+            "npm:express",
+            "npm:ionicons",
+            "npm:jsonwebtoken",
+            "npm:rxjs",
+            "npm:swiper",
+            "npm:tslib",
+            "npm:twilio"
+          ]
+        },
+        {
+          "file": "project.json",
+          "hash": "5513887162503387467"
+        },
+        {
+          "file": "src/app/app-routing.module.ts",
+          "hash": "10587124915876310154",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/app/app.component.html",
+          "hash": "12139992690072916112"
+        },
+        {
+          "file": "src/app/app.component.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "src/app/app.component.spec.ts",
+          "hash": "12548010095627904836",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/app.component.ts",
+          "hash": "10780559230367907626",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/app.module.ts",
+          "hash": "4410065156410598212",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/platform-browser",
+            "npm:@angular/router",
+            "npm:@ionic/angular",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "src/app/auth/app-registration-login/app-registration-login.html",
+          "hash": "11720926954145676776"
+        },
+        {
+          "file": "src/app/auth/app-registration-login/app-registration-login.scss",
+          "hash": "11925515897351909046"
+        },
+        {
+          "file": "src/app/auth/app-registration-login/app-registration-login.spec.ts",
+          "hash": "10658799918272543884",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/auth/app-registration-login/app-registration-login.ts",
+          "hash": "8847918528841165555",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@aparajita/capacitor-secure-storage",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:@ionic/angular"
+          ]
+        },
+        {
+          "file": "src/app/auth/auth-module.ts",
+          "hash": "3177102933305190838",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@ionic/angular"
+          ]
+        },
+        {
+          "file": "src/app/auth/auth-routing-module.ts",
+          "hash": "3833922582682675972",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/app/auth/login/login.component.html",
+          "hash": "14297750244057998136"
+        },
+        {
+          "file": "src/app/auth/login/login.component.scss",
+          "hash": "10321247934139296608"
+        },
+        {
+          "file": "src/app/auth/login/login.component.spec.ts",
+          "hash": "9771791566403340538",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ionic/angular"
+          ]
+        },
+        {
+          "file": "src/app/auth/login/login.component.ts",
+          "hash": "17592817539675667800",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@ionic/angular",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "src/app/auth/otp/verify-otp.component.html",
+          "hash": "5220582184080764497"
+        },
+        {
+          "file": "src/app/auth/otp/verify-otp.component.scss",
+          "hash": "12344119955336972855"
+        },
+        {
+          "file": "src/app/auth/otp/verify-otp.component.ts",
+          "hash": "13430496957693561819",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/auth/otp/verify.otp.component.spec.ts",
+          "hash": "8003330886728121009",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ionic/angular"
+          ]
+        },
+        {
+          "file": "src/app/auth/register/register.component.html",
+          "hash": "10826655323898821614"
+        },
+        {
+          "file": "src/app/auth/register/register.component.scss",
+          "hash": "16712255813426382126"
+        },
+        {
+          "file": "src/app/auth/register/register.component.spec.ts",
+          "hash": "6489833044653225575",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ionic/angular"
+          ]
+        },
+        {
+          "file": "src/app/auth/register/register.component.ts",
+          "hash": "2051995746002657077",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:@ionic/angular"
+          ]
+        },
+        {
+          "file": "src/app/auth/services/auth.spec.ts",
+          "hash": "14917617969643014085",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/auth/services/auth.ts",
+          "hash": "5243425547607282651",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "src/app/core/services/token.spec.ts",
+          "hash": "5348109018631693632",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/core/services/token.ts",
+          "hash": "16301399256198111806",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@aparajita/capacitor-secure-storage"
+          ]
+        },
+        {
+          "file": "src/app/pages/cart-products/cart-products.html",
+          "hash": "17484240530100726586"
+        },
+        {
+          "file": "src/app/pages/cart-products/cart-products.scss",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "src/app/pages/cart-products/cart-products.spec.ts",
+          "hash": "432336941362433252",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/cart-products/cart-products.ts",
+          "hash": "11577525110762688831",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/homepage/homepage.component.html",
+          "hash": "16912653029727035941"
+        },
+        {
+          "file": "src/app/pages/homepage/homepage.component.scss",
+          "hash": "12557237291257758700"
+        },
+        {
+          "file": "src/app/pages/homepage/homepage.component.spec.ts",
+          "hash": "18359194399898058012",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/homepage/homepage.component.ts",
+          "hash": "8396217544577321718",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/app/pages/list-product/list-product.html",
+          "hash": "8260242569598105418"
+        },
+        {
+          "file": "src/app/pages/list-product/list-product.scss",
+          "hash": "15806845598287734043"
+        },
+        {
+          "file": "src/app/pages/list-product/list-product.spec.ts",
+          "hash": "17992050595552731004",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/list-product/list-product.ts",
+          "hash": "3210607938218179629",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/app/pages/pages-module.ts",
+          "hash": "13699834715002058517",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@ionic/angular",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "src/app/pages/pages.routing.module.ts",
+          "hash": "17098396154619971230",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/app/pages/product-details/product-details.html",
+          "hash": "3141478619740889713"
+        },
+        {
+          "file": "src/app/pages/product-details/product-details.scss",
+          "hash": "659670106720535283"
+        },
+        {
+          "file": "src/app/pages/product-details/product-details.spec.ts",
+          "hash": "9476168481834410518",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/product-details/product-details.ts",
+          "hash": "4936944923170153758",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/app/shared/footer/footerComponent.html",
+          "hash": "8915786074846309151"
+        },
+        {
+          "file": "src/app/shared/footer/footerComponent.scss",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "src/app/shared/footer/footerComponent.spec.ts",
+          "hash": "17393216972315784797",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/shared/footer/footerComponent.ts",
+          "hash": "2209940461913219684",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/shared/header/headerComponent.html",
+          "hash": "10696054736226278204"
+        },
+        {
+          "file": "src/app/shared/header/headerComponent.scss",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "src/app/shared/header/headerComponent.spec.ts",
+          "hash": "13238259197872896651",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/shared/header/headerComponent.ts",
+          "hash": "14908944605131376095",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/shared/icons/ionicons.ts",
+          "hash": "10763362478353403697",
+          "deps": [
+            "npm:ionicons"
+          ]
+        },
+        {
+          "file": "src/app/shared/shared-module.ts",
+          "hash": "10490308699572887267",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "src/app/shared/shared-routing-module.ts",
+          "hash": "844847115385985029",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/assets/icon/favicon.png",
+          "hash": "17482944836898362639"
+        },
+        {
+          "file": "src/assets/images/img1.jpg",
+          "hash": "9808769362445265711"
+        },
+        {
+          "file": "src/assets/images/img2.jpg",
+          "hash": "721555093111245664"
+        },
+        {
+          "file": "src/assets/images/img3.jpg",
+          "hash": "7438129109434981403"
+        },
+        {
+          "file": "src/assets/images/img4.jpg",
+          "hash": "9915037523786610694"
+        },
+        {
+          "file": "src/assets/images/img6.png",
+          "hash": "7379566256474511574"
+        },
+        {
+          "file": "src/assets/images/img7.png",
+          "hash": "4678664144240342944"
+        },
+        {
+          "file": "src/assets/shapes.svg",
+          "hash": "4708889011185296100"
+        },
+        {
+          "file": "src/environments/environment.prod.ts",
+          "hash": "5406836414239361753"
+        },
+        {
+          "file": "src/environments/environment.ts",
+          "hash": "17458466784506237106"
+        },
+        {
+          "file": "src/global.scss",
+          "hash": "510236315622694384"
+        },
+        {
+          "file": "src/index.html",
+          "hash": "2107079100813662195"
+        },
+        {
+          "file": "src/main.ts",
+          "hash": "5328221902979275284",
+          "deps": [
+            "npm:@angular/platform-browser-dynamic",
+            "npm:swiper"
+          ]
+        },
+        {
+          "file": "src/test-setup.ts",
+          "hash": "17872187507651452460"
+        },
+        {
+          "file": "src/theme/variables.scss",
+          "hash": "2952687429827044629"
+        },
+        {
+          "file": "tsconfig.app.json",
+          "hash": "17337579397915052279"
+        },
+        {
+          "file": "tsconfig.json",
+          "hash": "14763642505609920457"
+        },
+        {
+          "file": "tsconfig.spec.json",
+          "hash": "11866439153343734256"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "17892491889815590158"
+}

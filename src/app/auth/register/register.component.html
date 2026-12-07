@@ -1,0 +1,159 @@
+<div class="register-container">
+
+  <!-- Hero Section -->
+  <div class="register-hero">
+    <div class="hero-content">
+      <div class="brand">
+        <h1>Creative Fashion✦</h1>
+        <p>Fashion for Everyone</p>
+      </div>
+
+      <div class="hero-text">
+        <h2>Discover Your<br />Own Style.</h2>
+        <p>Create an account and start shopping!</p>
+      </div>
+
+      <div class="fashion-circle">✧</div>
+    </div>
+  </div>
+
+  <!-- Registration Card -->
+  <div class="register-card">
+
+    <div class="heading">
+      <h2>Create Account</h2>
+      <p>Join Creative Fashion and enjoy a stylish experience.</p>
+    </div>
+
+    <form [formGroup]="registerForm" (ngSubmit)="register()">
+
+      <!-- Full Name -->
+      <div class="form-group">
+        <label>Full Name</label>
+
+        <div class="input-box">
+          <ion-icon name="person-outline"></ion-icon>
+          <ion-input type="text" placeholder="Enter your full name" formControlName="fullName">
+          </ion-input>
+        </div>
+
+        @if (isInvalid('fullName')) {
+        <small class="error">Please enter your full name.</small>
+        }
+      </div>
+
+      <!-- Mobile Number -->
+      <div class="form-group">
+        <label>Mobile Number</label>
+
+        <div class="input-box">
+          <span class="country-code">🇮🇳 +91</span>
+
+          <ion-input type="tel" inputmode="numeric" maxlength="10" placeholder="Enter mobile number"
+            formControlName="mobileNumber">
+          </ion-input>
+        </div>
+
+        @if (isInvalid('mobileNumber')) {
+        <small class="error">Enter a valid 10-digit mobile number.</small>
+        }
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label>Email Address</label>
+
+        <div class="input-box">
+          <ion-icon name="mail-outline"></ion-icon>
+
+          <ion-input type="email" placeholder="Enter your email" formControlName="email">
+          </ion-input>
+        </div>
+
+        @if (isInvalid('email')) {
+        <small class="error">Enter a valid email address.</small>
+        }
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label>Password</label>
+
+        <div class="input-box">
+          <ion-icon name="lock-closed-outline"></ion-icon>
+
+          <ion-input [type]="showPassword ? 'text' : 'password'" placeholder="Create password"
+            formControlName="password">
+          </ion-input>
+
+          <ion-icon class="eye-icon" [name]="showPassword ? 'eye-off-outline' : 'eye-outline'"
+            (click)="showPassword = !showPassword">
+          </ion-icon>
+        </div>
+
+        @if (isInvalid('password')) {
+        <small class="error">
+          Password must contain at least 8 characters.
+        </small>
+        }
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label>Confirm Password</label>
+
+        <div class="input-box">
+          <ion-icon name="shield-checkmark-outline"></ion-icon>
+
+          <ion-input type="password" placeholder="Confirm your password" formControlName="confirmPassword">
+          </ion-input>
+        </div>
+
+        @if (registerForm.hasError('passwordMismatch') &&
+        registerForm.get('confirmPassword')?.touched) {
+        <small class="error">Passwords do not match.</small>
+        }
+      </div>
+
+      <!-- Terms -->
+      <div class="terms">
+        <ion-checkbox formControlName="agreeTerms" (ionChange)="onTermsChecked($event)">
+        </ion-checkbox>
+
+        <p>
+          I agree to the
+          <span>Terms & Conditions</span>
+          and
+          <span>Privacy Policy</span>
+        </p>
+      </div>
+
+      @if (isInvalid('agreeTerms')) {
+      <small class="error">Please accept Terms & Conditions.</small>
+      }
+
+      <!-- Register Button -->
+      <ion-button expand="block" class="register-btn" type="submit">
+
+        {{ isLoading ? 'Creating Account...' : 'Create Account' }}
+
+        <ion-icon name="arrow-forward-outline" slot="end"></ion-icon>
+      </ion-button>
+
+    </form>
+
+    <!-- Login Link -->
+    <div class="login-link">
+      Already have an account?
+      <span (click)="goToLogin()">Login</span>
+    </div>
+
+    <!-- Benefits -->
+    <div class="benefits">
+      <div>🏠 <span>Try at Home</span></div>
+      <div>🛍️ <span>Shop Online</span></div>
+      <div>🎁 <span>Best Offers</span></div>
+    </div>
+
+  </div>
+</div>

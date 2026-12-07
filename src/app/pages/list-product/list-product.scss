@@ -1,0 +1,321 @@
+ion-content {
+  --background: #f8f7f4;
+}
+
+ion-toolbar {
+  --background: #ffffff;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+}
+
+.welcome-text {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #999;
+  margin: 0 0 4px;
+}
+
+.brand-name {
+  font-size: 19px;
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: -0.5px;
+  color: #222;
+
+  span {
+    color: #bd805d;
+  }
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+}
+
+.header-icons ion-button {
+  font-size: 21px;
+}
+
+.page-container {
+  padding: 16px;
+  padding-bottom: 25px;
+}
+
+// Hero banner
+.hero-banner {
+  min-height: 210px;
+  border-radius: 18px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(20, 20, 20, .85), rgba(20, 20, 20, .12)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000')
+    center/cover;
+  display: flex;
+  align-items: center;
+  padding: 22px;
+  color: white;
+}
+
+.hero-content span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #f1c6a7;
+  font-weight: 700;
+}
+
+.hero-content h1 {
+  font-size: 31px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 12px 0;
+}
+
+.hero-content p {
+  font-size: 12px;
+  color: #eee;
+}
+
+.shop-btn {
+  --background: #c18a68;
+  --color: white;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 8px;
+  height: 36px;
+}
+
+// Search
+.search-box {
+  margin: 18px -10px 20px;
+}
+
+ion-searchbar {
+  --background: #fff;
+  --border-radius: 12px;
+  --box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+  --placeholder-color: #999;
+  --icon-color: #bd805d;
+  padding: 0;
+}
+
+// Section headings
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0 12px;
+
+  h2 {
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0;
+    color: #222;
+  }
+
+  span {
+    font-size: 11px;
+    color: #bd805d;
+    font-weight: 700;
+  }
+}
+
+// Categories
+.category-list {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+  margin: 0 -4px;
+  padding-bottom: 8px;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+ion-chip {
+  --background: #fff;
+  --color: #555;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  height: 35px;
+  padding: 0 15px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+ion-chip.active-category {
+  --background: #bd805d;
+  --color: #fff;
+  border-color: #bd805d;
+}
+
+.product-heading {
+  margin-top: 22px;
+
+  p {
+    color: #999;
+    font-size: 11px;
+    margin: 5px 0 0;
+  }
+}
+
+// Product grid
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.035);
+  min-width: 0;
+}
+
+.product-image {
+  height: 190px;
+  position: relative;
+  background: #eee;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 9px;
+  background: #bd805d;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.wishlist-btn {
+  position: absolute;
+  right: 9px;
+  top: 9px;
+  background: white;
+  border: none;
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+.product-info {
+  padding: 11px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  color: #666;
+}
+
+.rating ion-icon {
+  font-size: 13px;
+}
+
+.product-info h3 {
+  font-size: 12px;
+  font-weight: 700;
+  color: #333;
+  margin: 8px 0;
+  min-height: 30px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 8px 0;
+
+  strong {
+    font-size: 15px;
+    color: #222;
+  }
+
+  del {
+    font-size: 10px;
+    color: #aaa;
+  }
+}
+
+.cart-btn {
+  --background: #292929;
+  --background-activated: #bd805d;
+  --border-radius: 8px;
+  --color: white;
+  font-size: 10px;
+  font-weight: 700;
+  height: 34px;
+  margin: 10px 0 0;
+  text-transform: none;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 45px 10px;
+  color: #999;
+
+  ion-icon {
+    font-size: 45px;
+  }
+
+  h3 {
+    color: #333;
+    font-size: 17px;
+  }
+}
+
+// Bottom navigation
+ion-footer ion-toolbar {
+  --background: #fff;
+  --border-width: 1px 0 0;
+  --border-color: #eee;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 8px 5px 5px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: #999;
+  font-size: 10px;
+  font-weight: 600;
+
+  ion-icon {
+    font-size: 21px;
+  }
+}
+
+.nav-item.active {
+  color: #bd805d;
+}

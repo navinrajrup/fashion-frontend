@@ -1,0 +1,237 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button routerLink="/pages/list-product"></ion-back-button>
+    </ion-buttons>
+
+    <ion-buttons slot="end">
+      <ion-button (click)="toggleWishlist()">
+        <ion-icon name="heart-outline" color="dark"></ion-icon>
+      </ion-button>
+
+      <ion-button>
+        <ion-icon name="cart-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- MULTIPLE IMAGE SLIDER -->
+
+  <div class="product-gallery">
+
+    <swiper-container slides-per-view="1" pagination="true" navigation="true" loop="true" autoplay-delay="3000">
+
+      @for (img of product.images; track img) {
+      <swiper-slide>
+        <img [src]="img" alt="Product image" style="width: 100%; height: 400px; object-fit: cover;" />
+      </swiper-slide>
+      }
+
+    </swiper-container>
+
+    <span class="discount-badge">
+      {{ product.discount }}% OFF
+    </span>
+
+  </div>
+
+  <div class="product-container">
+
+    <!-- PRODUCT TITLE -->
+
+    <div class="category-label">
+      {{ product.category }} COLLECTION
+    </div>
+
+    <h1>{{ product.name }}</h1>
+
+    <!-- RATING -->
+
+    <div class="rating-section">
+      <span class="rating-value">
+        {{ product.rating }} ★
+      </span>
+
+      <span class="review-count">
+        {{ product.totalReviews }} Ratings & Reviews
+      </span>
+    </div>
+
+    <!-- PRICE -->
+
+    <div class="price-section">
+      <strong>₹{{ product.price }}</strong>
+      <del>₹{{ product.originalPrice }}</del>
+      <span>{{ product.discount }}% OFF</span>
+    </div>
+
+    <p class="tax-text">Inclusive of all taxes</p>
+
+    <ion-item-divider></ion-item-divider>
+
+    <!-- SIZE SELECTION -->
+
+    <div class="section-title">
+      Select Size
+    </div>
+
+    <div class="size-options">
+
+      @for (size of product.sizes; track size) {
+      <button [class.active]="selectedSize === size" (click)="selectSize(size)">
+        {{ size }}
+      </button>
+      }
+
+    </div>
+
+    <ion-item-divider></ion-item-divider>
+
+    <!-- QUANTITY -->
+
+    <div class="section-title">Quantity</div>
+
+    <div class="quantity-selector">
+      <button (click)="decreaseQuantity()">−</button>
+
+      <strong>{{ quantity }}</strong>
+
+      <button (click)="increaseQuantity()">+</button>
+    </div>
+
+    <ion-item-divider></ion-item-divider>
+
+    <!-- DELIVERY -->
+
+    <div class="delivery-card">
+      <ion-icon name="location-outline"></ion-icon>
+
+      <div>
+        <strong>Delivery & Availability</strong>
+        <p>Check delivery availability at your location</p>
+      </div>
+    </div>
+
+    <ion-item-divider></ion-item-divider>
+
+    <!-- DESCRIPTION -->
+
+    <div class="section-title">
+      Product Description
+    </div>
+
+    <p class="description">
+      {{ product.description }}
+    </p>
+
+    <ion-item-divider></ion-item-divider>
+
+    <!-- SPECIFICATIONS -->
+
+    <div class="section-title">
+      Product Specifications
+    </div>
+
+    <div class="specification-table">
+
+      @for (spec of product.specifications; track spec.key) {
+      <div class="specification-row">
+        <div class="spec-key">{{ spec.key }}</div>
+        <div class="spec-value">{{ spec.value }}</div>
+      </div>
+      }
+
+    </div>
+
+    <ion-item-divider></ion-item-divider>
+
+    <!-- RATINGS -->
+
+    <div class="section-title">
+      Customer Ratings & Reviews
+    </div>
+
+    <div class="overall-rating">
+      <div class="big-rating">
+        {{ product.rating }}
+        <ion-icon name="star" color="warning"></ion-icon>
+      </div>
+
+      <p>Based on {{ product.totalReviews }} ratings</p>
+    </div>
+
+    <!-- REVIEW LIST -->
+
+    <!-- @for (review of reviews; track review.name) {
+    <div class="review-card">
+
+      <div class="review-header">
+        <strong>{{ review.name }}</strong>
+
+        <span class="review-stars">
+          {{ review.rating }} ★
+        </span>
+      </div>
+
+      <p>{{ review.comment }}</p>
+
+      <small>{{ review.date }}</small>
+
+    </div>
+    } -->
+
+    <ion-item-divider></ion-item-divider>
+
+    <!-- RELATED PRODUCTS -->
+
+    <div class="section-title">
+      You May Also Like
+    </div>
+
+    <!-- <div class="related-products">
+
+      @for (item of relatedProducts; track item.name) {
+      <div class="related-card">
+
+        <img [src]="item.image" alt="Related product">
+
+        <strong>{{ item.name }}</strong>
+
+        <p>₹{{ item.price }}</p>
+
+      </div>
+      }
+
+    </div> -->
+
+    <div style="height: 100px"></div>
+
+  </div>
+
+</ion-content>
+
+<!-- BOTTOM CART BUTTONS -->
+
+<ion-footer class="ion-no-border">
+
+  <div class="bottom-bar">
+
+    <ion-button expand="block" fill="outline" (click)="addToCart()">
+
+      <ion-icon name="bag-add-outline" slot="start"></ion-icon>
+      Add Cart
+
+    </ion-button>
+
+    <ion-button expand="block" (click)="buyNow()">
+
+      Buy Now
+
+    </ion-button>
+
+  </div>
+
+</ion-footer>

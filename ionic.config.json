@@ -1,0 +1,7 @@
+{
+  "name": "creative-fasion",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

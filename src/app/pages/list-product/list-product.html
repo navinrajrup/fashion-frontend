@@ -1,0 +1,157 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <div class="header-content">
+
+      <div>
+        <p class="welcome-text">WELCOME TO</p>
+        <h2 class="brand-name">CREATIVE <span>FASHION.</span></h2>
+      </div>
+
+      <div class="header-icons">
+        <ion-button fill="clear" color="dark">
+          <ion-icon name="notifications-outline"></ion-icon>
+        </ion-button>
+
+        <ion-button fill="clear" color="dark">
+          <ion-icon name="bag-handle-outline"></ion-icon>
+        </ion-button>
+      </div>
+
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <div class="page-container">
+
+    <!-- Banner -->
+    <div class="hero-banner">
+      <div class="hero-content">
+        <span>NEW COLLECTION 2026</span>
+        <h1>Style That<br>Defines You.</h1>
+        <p>Discover your perfect style today.</p>
+        <ion-button class="shop-btn" shape="round">
+          Explore Now
+          <ion-icon name="arrow-forward-outline" slot="end"></ion-icon>
+        </ion-button>
+      </div>
+    </div>
+
+    <!-- Search -->
+    <!-- <div class="search-box">
+      <ion-searchbar placeholder="Search your favourite style..." (ionInput)="onSearch($event)" [debounce]="200">
+      </ion-searchbar>
+    </div> -->
+
+    <!-- Categories -->
+    <div class="section-heading">
+      <h2>Categories</h2>
+      <span>Explore all</span>
+    </div>
+
+    <div class="category-list">
+      // eslint-disable-next-line @angular-eslint/template/prefer-control-flow
+      <ion-chip *ngFor="let category of categories" [class.active-category]="selectedCategory === category"
+        (click)="selectCategory(category)">
+
+        {{ category }}
+
+      </ion-chip>
+    </div>
+
+    <!-- Products -->
+    <div class="section-heading product-heading">
+      <div>
+        <h2>Trending Now</h2>
+        <p>Discover the latest collection</p>
+      </div>
+
+      <span>{{ filteredProducts.length }} Products</span>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card" *ngFor="let product of filteredProducts">
+
+        <div class="product-image">
+
+          <img [src]="product.image" [alt]="product.name">
+
+          <span class="discount-badge">
+            {{ product.discount }}% OFF
+          </span>
+
+          <button class="wishlist-btn" (click)="toggleWishlist(product)">
+            <ion-icon [name]="product.isWishlist ? 'heart' : 'heart-outline'"
+              [color]="product.isWishlist ? 'danger' : 'dark'">
+            </ion-icon>
+          </button>
+
+        </div>
+
+        <div class="product-info">
+
+          <div class="rating">
+            <ion-icon name="star" color="warning"></ion-icon>
+            {{ product.rating }}
+          </div>
+
+          <h3>{{ product.name }}</h3>
+
+          <div class="price-row">
+            <strong>₹{{ product.price }}</strong>
+            <del>₹{{ product.originalPrice }}</del>
+          </div>
+
+          <ion-button expand="block" class="cart-btn" (click)="addToCart(product)">
+
+            <ion-icon name="bag-add-outline" slot="start"></ion-icon>
+            Add to Cart
+
+          </ion-button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="empty-state" *ngIf="filteredProducts.length === 0">
+      <ion-icon name="search-outline"></ion-icon>
+      <h3>No Products Found</h3>
+      <p>Try searching something else.</p>
+    </div>
+
+  </div>
+
+</ion-content>
+
+<!-- Bottom Navigation -->
+<ion-footer class="ion-no-border">
+  <ion-toolbar>
+    <div class="bottom-nav">
+
+      <div class="nav-item active">
+        <ion-icon name="home"></ion-icon>
+        <span>Home</span>
+      </div>
+
+      <div class="nav-item">
+        <ion-icon name="grid-outline"></ion-icon>
+        <span>Categories</span>
+      </div>
+
+      <div class="nav-item">
+        <ion-icon name="heart-outline"></ion-icon>
+        <span>Wishlist</span>
+      </div>
+
+      <div class="nav-item">
+        <ion-icon name="person-outline"></ion-icon>
+        <span>Profile</span>
+      </div>
+
+    </div>
+  </ion-toolbar>
+</ion-footer>

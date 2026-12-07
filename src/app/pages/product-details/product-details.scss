@@ -1,0 +1,299 @@
+
+ion-toolbar {
+  --background: #fff;
+  --color: #222;
+}
+
+.product-gallery {
+  position: relative;
+  background: #f4f4f4;
+}
+
+.slide-image {
+  width: 100%;
+  height: 420px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.discount-badge {
+  position: absolute;
+  top: 18px;
+  left: 15px;
+  z-index: 5;
+  background: #e63946;
+  color: white;
+  padding: 8px 13px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.product-container {
+  padding: 18px;
+}
+
+.category-label {
+  font-size: 11px;
+  color: #999;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 23px;
+  font-weight: 750;
+  margin: 10px 0;
+}
+
+.rating-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.rating-value {
+  background: #16834a;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-count {
+  color: #888;
+  font-size: 12px;
+}
+
+.price-section {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  strong {
+    font-size: 27px;
+    font-weight: 800;
+  }
+
+  del {
+    color: #999;
+    font-size: 15px;
+  }
+
+  span {
+    color: #15965b;
+    font-size: 13px;
+    font-weight: 700;
+  }
+}
+
+.tax-text {
+  color: #888;
+  font-size: 12px;
+}
+
+.section-title {
+  font-size: 17px;
+  font-weight: 750;
+  margin: 20px 0 15px;
+}
+
+.size-options {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+
+  button {
+    width: 48px;
+    height: 45px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+
+  button.active {
+    background: #222;
+    color: white;
+    border-color: #222;
+  }
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+
+  button {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    font-size: 20px;
+  }
+}
+
+.delivery-card {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  background: #f7f7f7;
+  border-radius: 10px;
+  margin: 18px 0;
+
+  ion-icon {
+    font-size: 25px;
+  }
+
+  strong {
+    font-size: 14px;
+  }
+
+  p {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.specification-table {
+  border: 1px solid #eee;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.specification-row {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  border-bottom: 1px solid #eee;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  div {
+    padding: 13px 10px;
+    font-size: 13px;
+  }
+}
+
+.spec-key {
+  background: #f7f7f7;
+  color: #777;
+}
+
+.spec-value {
+  color: #222;
+  font-weight: 600;
+}
+
+.overall-rating {
+  background: #f7f7f7;
+  padding: 18px;
+  border-radius: 10px;
+
+  .big-rating {
+    font-size: 28px;
+    font-weight: 800;
+  }
+
+  p {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 0;
+  }
+}
+
+.review-card {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+
+  p {
+    color: #666;
+    font-size: 13px;
+    margin: 10px 0;
+  }
+
+  small {
+    color: #999;
+  }
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.review-stars {
+  color: #e9a000;
+  font-weight: 700;
+}
+
+.related-products {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+}
+
+.related-card {
+  min-width: 145px;
+  max-width: 145px;
+
+  img {
+    width: 145px;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 9px;
+  }
+
+  strong {
+    display: block;
+    font-size: 13px;
+    margin-top: 8px;
+  }
+
+  p {
+    font-weight: 700;
+  }
+}
+
+.bottom-bar {
+  display: flex;
+  gap: 10px;
+  padding: 10px 14px;
+  background: white;
+  box-shadow: 0 -3px 15px #00000012;
+
+  ion-button {
+    flex: 1;
+    height: 48px;
+    font-weight: 700;
+    --border-radius: 9px;
+  }
+
+  ion-button:last-child {
+    --background: #222;
+    --color: white;
+  }
+
+  ion-button:first-child {
+    --color: #222;
+    --border-color: #222;
+  }
+}

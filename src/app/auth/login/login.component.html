@@ -1,0 +1,150 @@
+<ion-content [fullscreen]="true" class="login-content">
+  <div class="login-container">
+    <!-- Hero Section -->
+    <div class="hero-section">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <!-- <div class="brand">
+        <ion-icon name="shirt-outline"></ion-icon>
+        <h1 style="color: #6b233f">Creative Fashion</h1>
+        <h3 style="color: #6b233f">Fashion for Everyone</h3>
+      </div>
+
+      <div class="hero-text">
+        <h2 style="color: #6b233f">Style.<br />Shop.<br />Try at Home.</h2>
+        <p style="color: #6b233f">Your Omnichannel Fashion Store</p>
+      </div> -->
+      </div>
+    </div>
+
+    <!-- Login Card -->
+    <div class="login-card">
+      <!-- Login Type -->
+      <ion-segment (ionChange)="changeLoginMode($event)" mode="md" class="login-segment">
+        <ion-segment-button value="mobile">
+          <ion-icon name="phone-portrait-outline"></ion-icon>
+          <ion-label>Mobile OTP</ion-label>
+        </ion-segment-button>
+
+        <ion-segment-button value="email" routerLink="/register">
+          <ion-icon name="mail-outline"></ion-icon>
+          <ion-label>Email Login</ion-label>
+        </ion-segment-button>
+      </ion-segment>
+
+      <!-- Mobile Login -->
+
+      <!-- Mobile Login -->
+      @if (loginMode === 'mobile') {
+      <form [formGroup]="loginForm" (ngSubmit)="sendOtp()">
+
+        <div class="form-section">
+
+          <h2>Login with Mobile Number</h2>
+
+          <p>We'll send a one-time OTP to verify your number</p>
+
+          <div class="input-box">
+
+            <div class="country-code">
+              <strong>+91</strong>
+            </div>
+
+            <ion-input type="tel" formControlName="mobileNumber" placeholder="Enter mobile number">
+            </ion-input>
+
+          </div>
+
+          @if (
+          loginForm.get('mobileNumber')?.touched &&
+          loginForm.get('mobileNumber')?.invalid
+          ) {
+          <div class="error-message">
+            Please enter a valid 10 digit mobile number.
+          </div>
+          }
+
+          <ion-button expand="block" type="submit" class="primary-btn" [disabled]="loginForm.invalid">
+
+            Send OTP
+            <ion-icon name="arrow-forward-outline" slot="end"></ion-icon>
+
+          </ion-button>
+
+        </div>
+
+      </form>
+      }
+
+      <!-- Email Login -->
+      @if (loginMode === "email") {
+      <div class="form-section">
+        <h2>Login with Email</h2>
+
+        <p>Enter your registered email address</p>
+
+        <div class="input-box">
+          <ion-icon name="mail-outline"></ion-icon>
+
+          <ion-input type="email" placeholder="Enter your email" name="email">
+          </ion-input>
+        </div>
+
+        <ion-button expand="block" class="primary-btn" (click)="emailLogin()">
+          Continue
+
+          <ion-icon name="arrow-forward-outline" slot="end"> </ion-icon>
+        </ion-button>
+      </div>
+      }
+      <!-- Divider -->
+      <div class="divider">
+        <span></span>
+        <p>or</p>
+        <span></span>
+      </div>
+
+      <!-- Google Login -->
+      <ion-button expand="block" fill="outline" class="google-btn" (click)="googleLogin()">
+        <ion-icon name="logo-google" slot="start"></ion-icon>
+        Continue with Google
+      </ion-button>
+
+      <!-- Register -->
+      <div class="register-text">
+        New to creative fashion?
+        <span (click)="goToRegister()">Create an Account</span>
+      </div>
+
+      <!-- Features -->
+      <!-- <div class="features">
+      <div class="feature">
+        <ion-icon name="home-outline"></ion-icon>
+        <span>Try at Home</span>
+      </div>
+
+      <div class="feature">
+        <ion-icon name="storefront-outline"></ion-icon>
+        <span>Store & Online</span>
+      </div>
+
+      <div class="feature">
+        <ion-icon name="pricetag-outline"></ion-icon>
+        <span>Exclusive Offers</span>
+      </div>
+
+      <div class="feature">
+        <ion-icon name="refresh-outline"></ion-icon>
+        <span>Easy Returns</span>
+      </div>
+    </div> -->
+      @if(showOtpVeryPopUp){
+      <app-otp-verify-modal [invalidOtp]="otpValid" [isVerifying]="isVerifying" [mobileNumber]="mobileNumber"
+        (verify)="verifyOtp($event)" (close)="closePopUp()">
+      </app-otp-verify-modal>
+      }
+
+    </div>
+  </div>
+</ion-content>
