@@ -4,7 +4,6 @@
   "pathMappings": {},
   "nxJsonPlugins": [],
   "fileMap": {
-    "nonProjectFiles": [],
     "projectFileMap": {
       "app": [
         {
@@ -17,7 +16,7 @@
         },
         {
           "file": ".gitignore",
-          "hash": "1501339211034865072"
+          "hash": "14399501860580381012"
         },
         {
           "file": ".vscode/extensions.json",
@@ -28,8 +27,44 @@
           "hash": "5217558343023479781"
         },
         {
+          "file": ".vscode/typings/cordova-ionic/plugins/keyboard.d.ts",
+          "hash": "17651855096058357132"
+        },
+        {
+          "file": ".vscode/typings/jquery/jquery.d.ts",
+          "hash": "2005045695704785010"
+        },
+        {
           "file": "android/.gitignore",
           "hash": "16088808965373471785"
+        },
+        {
+          "file": "android/.idea/.gitignore",
+          "hash": "15164360936821735952"
+        },
+        {
+          "file": "android/.idea/AndroidProjectSystem.xml",
+          "hash": "13347412794906280962"
+        },
+        {
+          "file": "android/.idea/compiler.xml",
+          "hash": "4461880990905220256"
+        },
+        {
+          "file": "android/.idea/deploymentTargetSelector.xml",
+          "hash": "17893750639791008339"
+        },
+        {
+          "file": "android/.idea/migrations.xml",
+          "hash": "14309179092744763499"
+        },
+        {
+          "file": "android/.idea/misc.xml",
+          "hash": "7738963202441237908"
+        },
+        {
+          "file": "android/.idea/runConfigurations.xml",
+          "hash": "5201730116993406890"
         },
         {
           "file": "android/app/.gitignore",
@@ -326,7 +361,7 @@
         },
         {
           "file": "src/app/app-routing.module.ts",
-          "hash": "10587124915876310154",
+          "hash": "4501308146629086260",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router"
@@ -356,7 +391,7 @@
         },
         {
           "file": "src/app/app.module.ts",
-          "hash": "4410065156410598212",
+          "hash": "3168052795604706549",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/platform-browser",
@@ -517,11 +552,11 @@
         },
         {
           "file": "src/app/pages/cart-products/cart-products.html",
-          "hash": "17484240530100726586"
+          "hash": "5465205620174410533"
         },
         {
           "file": "src/app/pages/cart-products/cart-products.scss",
-          "hash": "4055606894390288348"
+          "hash": "791466332060339136"
         },
         {
           "file": "src/app/pages/cart-products/cart-products.spec.ts",
@@ -532,14 +567,15 @@
         },
         {
           "file": "src/app/pages/cart-products/cart-products.ts",
-          "hash": "11577525110762688831",
+          "hash": "17924937753993030971",
           "deps": [
-            "npm:@angular/core"
+            "npm:@angular/core",
+            "npm:ionicons"
           ]
         },
         {
           "file": "src/app/pages/homepage/homepage.component.html",
-          "hash": "16912653029727035941"
+          "hash": "12064892742547031359"
         },
         {
           "file": "src/app/pages/homepage/homepage.component.scss",
@@ -554,10 +590,11 @@
         },
         {
           "file": "src/app/pages/homepage/homepage.component.ts",
-          "hash": "8396217544577321718",
+          "hash": "16358747271962686643",
           "deps": [
             "npm:@angular/core",
-            "npm:@angular/router"
+            "npm:@angular/router",
+            "npm:@ionic/angular"
           ]
         },
         {
@@ -585,7 +622,7 @@
         },
         {
           "file": "src/app/pages/pages-module.ts",
-          "hash": "13699834715002058517",
+          "hash": "2919742366178866883",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/common",
@@ -595,7 +632,7 @@
         },
         {
           "file": "src/app/pages/pages.routing.module.ts",
-          "hash": "17098396154619971230",
+          "hash": "16031211567760510352",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router"
@@ -677,7 +714,7 @@
         },
         {
           "file": "src/app/shared/shared-module.ts",
-          "hash": "10490308699572887267",
+          "hash": "8357213091818583413",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/common"
@@ -689,6 +726,28 @@
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "src/app/shared/sidebar/sideComponent.html",
+          "hash": "5541021555032086897"
+        },
+        {
+          "file": "src/app/shared/sidebar/sideComponent.scss",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "src/app/shared/sidebar/sideComponent.spec.ts",
+          "hash": "18087929616871001576",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/shared/sidebar/sideComponent.ts",
+          "hash": "9185867293245277565",
+          "deps": [
+            "npm:@angular/core"
           ]
         },
         {
@@ -741,7 +800,7 @@
         },
         {
           "file": "src/main.ts",
-          "hash": "5328221902979275284",
+          "hash": "2308224378572870932",
           "deps": [
             "npm:@angular/platform-browser-dynamic",
             "npm:swiper"
@@ -766,9 +825,5582 @@
         {
           "file": "tsconfig.spec.json",
           "hash": "11866439153343734256"
+        },
+        {
+          "file": "typings/cordova-typings.d.ts",
+          "hash": "5723517097148864948"
+        },
+        {
+          "file": "www/3rdpartylicenses.txt",
+          "hash": "3619274279523602140"
+        },
+        {
+          "file": "www/assets/icon/favicon.png",
+          "hash": "17482944836898362639"
+        },
+        {
+          "file": "www/assets/images/img1.jpg",
+          "hash": "9808769362445265711"
+        },
+        {
+          "file": "www/assets/images/img2.jpg",
+          "hash": "721555093111245664"
+        },
+        {
+          "file": "www/assets/images/img3.jpg",
+          "hash": "7438129109434981403"
+        },
+        {
+          "file": "www/assets/images/img4.jpg",
+          "hash": "9915037523786610694"
+        },
+        {
+          "file": "www/assets/images/img6.png",
+          "hash": "7379566256474511574"
+        },
+        {
+          "file": "www/assets/images/img7.png",
+          "hash": "4678664144240342944"
+        },
+        {
+          "file": "www/assets/shapes.svg",
+          "hash": "4708889011185296100"
+        },
+        {
+          "file": "www/chunk-1WgjXSTw.js",
+          "hash": "14926162430282578875"
+        },
+        {
+          "file": "www/chunk-B0iZ0tgc.js",
+          "hash": "5314965813381796402"
+        },
+        {
+          "file": "www/chunk-BMIn_661.js",
+          "hash": "10065211741118480150"
+        },
+        {
+          "file": "www/chunk-BXAet-_1.js",
+          "hash": "5201108835148899517"
+        },
+        {
+          "file": "www/chunk-Bjn0i_4F.js",
+          "hash": "6091256964323688252"
+        },
+        {
+          "file": "www/chunk-CABSGZFi.js",
+          "hash": "8911433914454024502"
+        },
+        {
+          "file": "www/chunk-CIY4M9rY.js",
+          "hash": "15086636481142131751"
+        },
+        {
+          "file": "www/chunk-CTK_A7dN.js",
+          "hash": "8997579663363395014"
+        },
+        {
+          "file": "www/chunk-CfCP4Nwm.js",
+          "hash": "11285502173672291766"
+        },
+        {
+          "file": "www/chunk-CfRtBpYW.js",
+          "hash": "7453250003548126325"
+        },
+        {
+          "file": "www/chunk-CkmWXVR3.js",
+          "hash": "1254213331725207613"
+        },
+        {
+          "file": "www/chunk-CmEm4Bpq.js",
+          "hash": "12337769730865965168"
+        },
+        {
+          "file": "www/chunk-CpRPYwxP.js",
+          "hash": "16166825845674995830"
+        },
+        {
+          "file": "www/chunk-D5MQEId9.js",
+          "hash": "13561183870183600822"
+        },
+        {
+          "file": "www/chunk-D9AI81tR.js",
+          "hash": "2757644009095788206"
+        },
+        {
+          "file": "www/chunk-DEQTwfN6.js",
+          "hash": "6117835401501622272"
+        },
+        {
+          "file": "www/chunk-DT8PzSCW.js",
+          "hash": "2957255912442100733"
+        },
+        {
+          "file": "www/chunk-_c-7k1Os.js",
+          "hash": "5319284243235250166"
+        },
+        {
+          "file": "www/chunk-dpqEeixZ.js",
+          "hash": "9194590222456427044"
+        },
+        {
+          "file": "www/chunk-iNARnX-_.js",
+          "hash": "17821137369029444580"
+        },
+        {
+          "file": "www/chunk-jfTOb91_.js",
+          "hash": "1599407546584187947"
+        },
+        {
+          "file": "www/chunk-wE3A96aL.js",
+          "hash": "16549705507708884443"
+        },
+        {
+          "file": "www/index.html",
+          "hash": "16821019490723041122"
+        },
+        {
+          "file": "www/main-33WJSORJ.js",
+          "hash": "2639225656979357288"
+        },
+        {
+          "file": "www/media/img6-5ZX3KXXB.png",
+          "hash": "7379566256474511574"
+        },
+        {
+          "file": "www/styles-KZ7KL4GC.css",
+          "hash": "17559421223411497517"
+        },
+        {
+          "file": "www/svg/accessibility-outline.svg",
+          "hash": "4884632406761566142"
+        },
+        {
+          "file": "www/svg/accessibility-sharp.svg",
+          "hash": "13937640633221801425"
+        },
+        {
+          "file": "www/svg/accessibility.svg",
+          "hash": "14640714540557318675"
+        },
+        {
+          "file": "www/svg/add-circle-outline.svg",
+          "hash": "596046079382050304"
+        },
+        {
+          "file": "www/svg/add-circle-sharp.svg",
+          "hash": "8606267127642365276"
+        },
+        {
+          "file": "www/svg/add-circle.svg",
+          "hash": "17088614617917557974"
+        },
+        {
+          "file": "www/svg/add-outline.svg",
+          "hash": "11232879313363235426"
+        },
+        {
+          "file": "www/svg/add-sharp.svg",
+          "hash": "10032176100473584114"
+        },
+        {
+          "file": "www/svg/add.svg",
+          "hash": "11232879313363235426"
+        },
+        {
+          "file": "www/svg/airplane-outline.svg",
+          "hash": "1602260354551665570"
+        },
+        {
+          "file": "www/svg/airplane-sharp.svg",
+          "hash": "15957236745462036481"
+        },
+        {
+          "file": "www/svg/airplane.svg",
+          "hash": "12774639440219489343"
+        },
+        {
+          "file": "www/svg/alarm-outline.svg",
+          "hash": "6677668550813700762"
+        },
+        {
+          "file": "www/svg/alarm-sharp.svg",
+          "hash": "13978552460919774838"
+        },
+        {
+          "file": "www/svg/alarm.svg",
+          "hash": "6746425578076482710"
+        },
+        {
+          "file": "www/svg/albums-outline.svg",
+          "hash": "12261253838274271833"
+        },
+        {
+          "file": "www/svg/albums-sharp.svg",
+          "hash": "13141097019918477643"
+        },
+        {
+          "file": "www/svg/albums.svg",
+          "hash": "9632815564012221075"
+        },
+        {
+          "file": "www/svg/alert-circle-outline.svg",
+          "hash": "12272449017407027607"
+        },
+        {
+          "file": "www/svg/alert-circle-sharp.svg",
+          "hash": "14276035113304415083"
+        },
+        {
+          "file": "www/svg/alert-circle.svg",
+          "hash": "14737720703452508021"
+        },
+        {
+          "file": "www/svg/alert-outline.svg",
+          "hash": "4729988070994729488"
+        },
+        {
+          "file": "www/svg/alert-sharp.svg",
+          "hash": "9317651160744655502"
+        },
+        {
+          "file": "www/svg/alert.svg",
+          "hash": "4729988070994729488"
+        },
+        {
+          "file": "www/svg/american-football-outline.svg",
+          "hash": "13376072898967831779"
+        },
+        {
+          "file": "www/svg/american-football-sharp.svg",
+          "hash": "686436184956940686"
+        },
+        {
+          "file": "www/svg/american-football.svg",
+          "hash": "2825916796484478992"
+        },
+        {
+          "file": "www/svg/analytics-outline.svg",
+          "hash": "12738381456868925532"
+        },
+        {
+          "file": "www/svg/analytics-sharp.svg",
+          "hash": "3856696065046076698"
+        },
+        {
+          "file": "www/svg/analytics.svg",
+          "hash": "10834747051056454792"
+        },
+        {
+          "file": "www/svg/aperture-outline.svg",
+          "hash": "10743660707517717441"
+        },
+        {
+          "file": "www/svg/aperture-sharp.svg",
+          "hash": "9138274941697344934"
+        },
+        {
+          "file": "www/svg/aperture.svg",
+          "hash": "9437778779646026541"
+        },
+        {
+          "file": "www/svg/apps-outline.svg",
+          "hash": "10934771877612117646"
+        },
+        {
+          "file": "www/svg/apps-sharp.svg",
+          "hash": "15065868769986419066"
+        },
+        {
+          "file": "www/svg/apps.svg",
+          "hash": "17095435964260228237"
+        },
+        {
+          "file": "www/svg/archive-outline.svg",
+          "hash": "11798202966774791389"
+        },
+        {
+          "file": "www/svg/archive-sharp.svg",
+          "hash": "12958310884053399670"
+        },
+        {
+          "file": "www/svg/archive.svg",
+          "hash": "369203599033341431"
+        },
+        {
+          "file": "www/svg/arrow-back-circle-outline.svg",
+          "hash": "10068618051198743009"
+        },
+        {
+          "file": "www/svg/arrow-back-circle-sharp.svg",
+          "hash": "8761748260310097859"
+        },
+        {
+          "file": "www/svg/arrow-back-circle.svg",
+          "hash": "15585707969439228141"
+        },
+        {
+          "file": "www/svg/arrow-back-outline.svg",
+          "hash": "9910446417836366740"
+        },
+        {
+          "file": "www/svg/arrow-back-sharp.svg",
+          "hash": "7587246980615773435"
+        },
+        {
+          "file": "www/svg/arrow-back.svg",
+          "hash": "9910446417836366740"
+        },
+        {
+          "file": "www/svg/arrow-down-circle-outline.svg",
+          "hash": "4185863709263001147"
+        },
+        {
+          "file": "www/svg/arrow-down-circle-sharp.svg",
+          "hash": "10809589562998682614"
+        },
+        {
+          "file": "www/svg/arrow-down-circle.svg",
+          "hash": "17665250089166950387"
+        },
+        {
+          "file": "www/svg/arrow-down-left-box-outline.svg",
+          "hash": "4602068154217886407"
+        },
+        {
+          "file": "www/svg/arrow-down-left-box-sharp.svg",
+          "hash": "17174652376291327713"
+        },
+        {
+          "file": "www/svg/arrow-down-left-box.svg",
+          "hash": "7325352797938268175"
+        },
+        {
+          "file": "www/svg/arrow-down-outline.svg",
+          "hash": "11405174788637677312"
+        },
+        {
+          "file": "www/svg/arrow-down-right-box-outline.svg",
+          "hash": "4956565384108231325"
+        },
+        {
+          "file": "www/svg/arrow-down-right-box-sharp.svg",
+          "hash": "3630599573931843263"
+        },
+        {
+          "file": "www/svg/arrow-down-right-box.svg",
+          "hash": "2480831509137807852"
+        },
+        {
+          "file": "www/svg/arrow-down-sharp.svg",
+          "hash": "15496847867116052763"
+        },
+        {
+          "file": "www/svg/arrow-down.svg",
+          "hash": "11405174788637677312"
+        },
+        {
+          "file": "www/svg/arrow-forward-circle-outline.svg",
+          "hash": "13141408108863899259"
+        },
+        {
+          "file": "www/svg/arrow-forward-circle-sharp.svg",
+          "hash": "8666842081338880440"
+        },
+        {
+          "file": "www/svg/arrow-forward-circle.svg",
+          "hash": "8670738170662752636"
+        },
+        {
+          "file": "www/svg/arrow-forward-outline.svg",
+          "hash": "206486376740654429"
+        },
+        {
+          "file": "www/svg/arrow-forward-sharp.svg",
+          "hash": "15998532388119870159"
+        },
+        {
+          "file": "www/svg/arrow-forward.svg",
+          "hash": "206486376740654429"
+        },
+        {
+          "file": "www/svg/arrow-redo-circle-outline.svg",
+          "hash": "16154486814430250188"
+        },
+        {
+          "file": "www/svg/arrow-redo-circle-sharp.svg",
+          "hash": "15255319756133080244"
+        },
+        {
+          "file": "www/svg/arrow-redo-circle.svg",
+          "hash": "14939180966389224853"
+        },
+        {
+          "file": "www/svg/arrow-redo-outline.svg",
+          "hash": "4167348860915972317"
+        },
+        {
+          "file": "www/svg/arrow-redo-sharp.svg",
+          "hash": "9662488406255770738"
+        },
+        {
+          "file": "www/svg/arrow-redo.svg",
+          "hash": "690422799254579564"
+        },
+        {
+          "file": "www/svg/arrow-undo-circle-outline.svg",
+          "hash": "7431732297659265028"
+        },
+        {
+          "file": "www/svg/arrow-undo-circle-sharp.svg",
+          "hash": "15661681724663860956"
+        },
+        {
+          "file": "www/svg/arrow-undo-circle.svg",
+          "hash": "15018079144856737580"
+        },
+        {
+          "file": "www/svg/arrow-undo-outline.svg",
+          "hash": "3132855371021080681"
+        },
+        {
+          "file": "www/svg/arrow-undo-sharp.svg",
+          "hash": "16688708942210989074"
+        },
+        {
+          "file": "www/svg/arrow-undo.svg",
+          "hash": "12719436472024468563"
+        },
+        {
+          "file": "www/svg/arrow-up-circle-outline.svg",
+          "hash": "7908273162972737156"
+        },
+        {
+          "file": "www/svg/arrow-up-circle-sharp.svg",
+          "hash": "4987130805630664085"
+        },
+        {
+          "file": "www/svg/arrow-up-circle.svg",
+          "hash": "16785585892707106359"
+        },
+        {
+          "file": "www/svg/arrow-up-left-box-outline.svg",
+          "hash": "8881847136506030126"
+        },
+        {
+          "file": "www/svg/arrow-up-left-box-sharp.svg",
+          "hash": "7239942695711930513"
+        },
+        {
+          "file": "www/svg/arrow-up-left-box.svg",
+          "hash": "663112243186456104"
+        },
+        {
+          "file": "www/svg/arrow-up-outline.svg",
+          "hash": "288620171306084774"
+        },
+        {
+          "file": "www/svg/arrow-up-right-box-outline.svg",
+          "hash": "18349358500236340203"
+        },
+        {
+          "file": "www/svg/arrow-up-right-box-sharp.svg",
+          "hash": "10807049357273171382"
+        },
+        {
+          "file": "www/svg/arrow-up-right-box.svg",
+          "hash": "13027936922227888567"
+        },
+        {
+          "file": "www/svg/arrow-up-sharp.svg",
+          "hash": "16183151034627263264"
+        },
+        {
+          "file": "www/svg/arrow-up.svg",
+          "hash": "288620171306084774"
+        },
+        {
+          "file": "www/svg/at-circle-outline.svg",
+          "hash": "16595505492289153227"
+        },
+        {
+          "file": "www/svg/at-circle-sharp.svg",
+          "hash": "10170232183391100788"
+        },
+        {
+          "file": "www/svg/at-circle.svg",
+          "hash": "9337484061961483705"
+        },
+        {
+          "file": "www/svg/at-outline.svg",
+          "hash": "3782298123078506500"
+        },
+        {
+          "file": "www/svg/at-sharp.svg",
+          "hash": "15836582965817397290"
+        },
+        {
+          "file": "www/svg/at.svg",
+          "hash": "3782298123078506500"
+        },
+        {
+          "file": "www/svg/attach-outline.svg",
+          "hash": "14517442026290293117"
+        },
+        {
+          "file": "www/svg/attach-sharp.svg",
+          "hash": "3645016544934237785"
+        },
+        {
+          "file": "www/svg/attach.svg",
+          "hash": "14517442026290293117"
+        },
+        {
+          "file": "www/svg/backspace-outline.svg",
+          "hash": "4922604007809567319"
+        },
+        {
+          "file": "www/svg/backspace-sharp.svg",
+          "hash": "13621340340379518848"
+        },
+        {
+          "file": "www/svg/backspace.svg",
+          "hash": "12096900049194778349"
+        },
+        {
+          "file": "www/svg/bag-add-outline.svg",
+          "hash": "1576190605649528704"
+        },
+        {
+          "file": "www/svg/bag-add-sharp.svg",
+          "hash": "13488062213980677389"
+        },
+        {
+          "file": "www/svg/bag-add.svg",
+          "hash": "12936812753507951266"
+        },
+        {
+          "file": "www/svg/bag-check-outline.svg",
+          "hash": "12868702277269827079"
+        },
+        {
+          "file": "www/svg/bag-check-sharp.svg",
+          "hash": "5209108253091792196"
+        },
+        {
+          "file": "www/svg/bag-check.svg",
+          "hash": "6715420648830627459"
+        },
+        {
+          "file": "www/svg/bag-handle-outline.svg",
+          "hash": "407532116585409982"
+        },
+        {
+          "file": "www/svg/bag-handle-sharp.svg",
+          "hash": "11129033604465702717"
+        },
+        {
+          "file": "www/svg/bag-handle.svg",
+          "hash": "4071425984210804461"
+        },
+        {
+          "file": "www/svg/bag-outline.svg",
+          "hash": "9957683389472932795"
+        },
+        {
+          "file": "www/svg/bag-remove-outline.svg",
+          "hash": "9545171364705523701"
+        },
+        {
+          "file": "www/svg/bag-remove-sharp.svg",
+          "hash": "15345059238268275108"
+        },
+        {
+          "file": "www/svg/bag-remove.svg",
+          "hash": "15283920709769217484"
+        },
+        {
+          "file": "www/svg/bag-sharp.svg",
+          "hash": "6621965647107593378"
+        },
+        {
+          "file": "www/svg/bag.svg",
+          "hash": "14853381738654706173"
+        },
+        {
+          "file": "www/svg/balloon-outline.svg",
+          "hash": "13940360424903151189"
+        },
+        {
+          "file": "www/svg/balloon-sharp.svg",
+          "hash": "5897071859856082906"
+        },
+        {
+          "file": "www/svg/balloon.svg",
+          "hash": "5044353257093624801"
+        },
+        {
+          "file": "www/svg/ban-outline.svg",
+          "hash": "18444079500098463360"
+        },
+        {
+          "file": "www/svg/ban-sharp.svg",
+          "hash": "900521753040366222"
+        },
+        {
+          "file": "www/svg/ban.svg",
+          "hash": "17580804221390081499"
+        },
+        {
+          "file": "www/svg/bandage-outline.svg",
+          "hash": "17716688660691825577"
+        },
+        {
+          "file": "www/svg/bandage-sharp.svg",
+          "hash": "10740826930442223911"
+        },
+        {
+          "file": "www/svg/bandage.svg",
+          "hash": "17770458416280146370"
+        },
+        {
+          "file": "www/svg/bar-chart-outline.svg",
+          "hash": "10400851967786678730"
+        },
+        {
+          "file": "www/svg/bar-chart-sharp.svg",
+          "hash": "5181151452166495620"
+        },
+        {
+          "file": "www/svg/bar-chart.svg",
+          "hash": "9383266143757819946"
+        },
+        {
+          "file": "www/svg/barbell-outline.svg",
+          "hash": "17705381089928034222"
+        },
+        {
+          "file": "www/svg/barbell-sharp.svg",
+          "hash": "13255920412849933398"
+        },
+        {
+          "file": "www/svg/barbell.svg",
+          "hash": "4671220718878489937"
+        },
+        {
+          "file": "www/svg/barcode-outline.svg",
+          "hash": "9873354182630046349"
+        },
+        {
+          "file": "www/svg/barcode-sharp.svg",
+          "hash": "4570175092564513446"
+        },
+        {
+          "file": "www/svg/barcode.svg",
+          "hash": "4525144495170431033"
+        },
+        {
+          "file": "www/svg/baseball-outline.svg",
+          "hash": "7508992430638344539"
+        },
+        {
+          "file": "www/svg/baseball-sharp.svg",
+          "hash": "10180063745587164864"
+        },
+        {
+          "file": "www/svg/baseball.svg",
+          "hash": "8431583322698856023"
+        },
+        {
+          "file": "www/svg/basket-outline.svg",
+          "hash": "249878615262350760"
+        },
+        {
+          "file": "www/svg/basket-sharp.svg",
+          "hash": "7013890051893079632"
+        },
+        {
+          "file": "www/svg/basket.svg",
+          "hash": "1623335478996931073"
+        },
+        {
+          "file": "www/svg/basketball-outline.svg",
+          "hash": "18200252780538412229"
+        },
+        {
+          "file": "www/svg/basketball-sharp.svg",
+          "hash": "12565403641006211846"
+        },
+        {
+          "file": "www/svg/basketball.svg",
+          "hash": "12565403641006211846"
+        },
+        {
+          "file": "www/svg/battery-charging-outline.svg",
+          "hash": "13413188255781285688"
+        },
+        {
+          "file": "www/svg/battery-charging-sharp.svg",
+          "hash": "18210592689068350958"
+        },
+        {
+          "file": "www/svg/battery-charging.svg",
+          "hash": "13413188255781285688"
+        },
+        {
+          "file": "www/svg/battery-dead-outline.svg",
+          "hash": "6327546564612989914"
+        },
+        {
+          "file": "www/svg/battery-dead-sharp.svg",
+          "hash": "4704252445915924540"
+        },
+        {
+          "file": "www/svg/battery-dead.svg",
+          "hash": "6327546564612989914"
+        },
+        {
+          "file": "www/svg/battery-full-outline.svg",
+          "hash": "7825516071035293177"
+        },
+        {
+          "file": "www/svg/battery-full-sharp.svg",
+          "hash": "4871878024319878098"
+        },
+        {
+          "file": "www/svg/battery-full.svg",
+          "hash": "7825516071035293177"
+        },
+        {
+          "file": "www/svg/battery-half-outline.svg",
+          "hash": "16274942841572763876"
+        },
+        {
+          "file": "www/svg/battery-half-sharp.svg",
+          "hash": "15943994674488131388"
+        },
+        {
+          "file": "www/svg/battery-half.svg",
+          "hash": "16274942841572763876"
+        },
+        {
+          "file": "www/svg/beaker-outline.svg",
+          "hash": "8600418095238153610"
+        },
+        {
+          "file": "www/svg/beaker-sharp.svg",
+          "hash": "227185753897395996"
+        },
+        {
+          "file": "www/svg/beaker.svg",
+          "hash": "16733452511814540818"
+        },
+        {
+          "file": "www/svg/bed-outline.svg",
+          "hash": "18046417003742639248"
+        },
+        {
+          "file": "www/svg/bed-sharp.svg",
+          "hash": "10784168186043489960"
+        },
+        {
+          "file": "www/svg/bed.svg",
+          "hash": "9375113316669846224"
+        },
+        {
+          "file": "www/svg/beer-outline.svg",
+          "hash": "17390433178471019594"
+        },
+        {
+          "file": "www/svg/beer-sharp.svg",
+          "hash": "16264619734316955358"
+        },
+        {
+          "file": "www/svg/beer.svg",
+          "hash": "7825756780493093390"
+        },
+        {
+          "file": "www/svg/bicycle-outline.svg",
+          "hash": "2171064179711544211"
+        },
+        {
+          "file": "www/svg/bicycle-sharp.svg",
+          "hash": "8091325613240729239"
+        },
+        {
+          "file": "www/svg/bicycle.svg",
+          "hash": "6644445753016282372"
+        },
+        {
+          "file": "www/svg/binoculars-outline.svg",
+          "hash": "8460033207338041748"
+        },
+        {
+          "file": "www/svg/binoculars-sharp.svg",
+          "hash": "10376954830988959543"
+        },
+        {
+          "file": "www/svg/binoculars.svg",
+          "hash": "10906871468277592232"
+        },
+        {
+          "file": "www/svg/bluetooth-outline.svg",
+          "hash": "8192145928932669682"
+        },
+        {
+          "file": "www/svg/bluetooth-sharp.svg",
+          "hash": "14772549443830918851"
+        },
+        {
+          "file": "www/svg/bluetooth.svg",
+          "hash": "11444818085825719245"
+        },
+        {
+          "file": "www/svg/boat-outline.svg",
+          "hash": "3693475718873009723"
+        },
+        {
+          "file": "www/svg/boat-sharp.svg",
+          "hash": "18386882991242874873"
+        },
+        {
+          "file": "www/svg/boat.svg",
+          "hash": "15646321527884890326"
+        },
+        {
+          "file": "www/svg/body-outline.svg",
+          "hash": "15120150423045731394"
+        },
+        {
+          "file": "www/svg/body-sharp.svg",
+          "hash": "13016508095190602097"
+        },
+        {
+          "file": "www/svg/body.svg",
+          "hash": "17099594499611356867"
+        },
+        {
+          "file": "www/svg/bonfire-outline.svg",
+          "hash": "3049365591861348651"
+        },
+        {
+          "file": "www/svg/bonfire-sharp.svg",
+          "hash": "17628255227603400639"
+        },
+        {
+          "file": "www/svg/bonfire.svg",
+          "hash": "16005018305530493666"
+        },
+        {
+          "file": "www/svg/book-outline.svg",
+          "hash": "12805613432206739766"
+        },
+        {
+          "file": "www/svg/book-sharp.svg",
+          "hash": "17591316028876390203"
+        },
+        {
+          "file": "www/svg/book.svg",
+          "hash": "5363760326913658702"
+        },
+        {
+          "file": "www/svg/bookmark-outline.svg",
+          "hash": "5915907890547255974"
+        },
+        {
+          "file": "www/svg/bookmark-sharp.svg",
+          "hash": "13060255227594159310"
+        },
+        {
+          "file": "www/svg/bookmark.svg",
+          "hash": "17256679408221029122"
+        },
+        {
+          "file": "www/svg/bookmarks-outline.svg",
+          "hash": "5246489017326820505"
+        },
+        {
+          "file": "www/svg/bookmarks-sharp.svg",
+          "hash": "7871848663002852821"
+        },
+        {
+          "file": "www/svg/bookmarks.svg",
+          "hash": "10462114661558574450"
+        },
+        {
+          "file": "www/svg/bowling-ball-outline.svg",
+          "hash": "2246944846548739250"
+        },
+        {
+          "file": "www/svg/bowling-ball-sharp.svg",
+          "hash": "5319665785164261042"
+        },
+        {
+          "file": "www/svg/bowling-ball.svg",
+          "hash": "13959478712407807882"
+        },
+        {
+          "file": "www/svg/briefcase-outline.svg",
+          "hash": "14546304906972905706"
+        },
+        {
+          "file": "www/svg/briefcase-sharp.svg",
+          "hash": "6014860969548478924"
+        },
+        {
+          "file": "www/svg/briefcase.svg",
+          "hash": "14899981761391463621"
+        },
+        {
+          "file": "www/svg/browsers-outline.svg",
+          "hash": "6684003616060015087"
+        },
+        {
+          "file": "www/svg/browsers-sharp.svg",
+          "hash": "17031672549753666983"
+        },
+        {
+          "file": "www/svg/browsers.svg",
+          "hash": "13143143470962674376"
+        },
+        {
+          "file": "www/svg/brush-outline.svg",
+          "hash": "9023268076429284011"
+        },
+        {
+          "file": "www/svg/brush-sharp.svg",
+          "hash": "11446069846175887728"
+        },
+        {
+          "file": "www/svg/brush.svg",
+          "hash": "5776823564813794166"
+        },
+        {
+          "file": "www/svg/bug-outline.svg",
+          "hash": "16103128900758692572"
+        },
+        {
+          "file": "www/svg/bug-sharp.svg",
+          "hash": "16631351784227781991"
+        },
+        {
+          "file": "www/svg/bug.svg",
+          "hash": "13289102587295071328"
+        },
+        {
+          "file": "www/svg/build-outline.svg",
+          "hash": "14923473275708441340"
+        },
+        {
+          "file": "www/svg/build-sharp.svg",
+          "hash": "662279563189240330"
+        },
+        {
+          "file": "www/svg/build.svg",
+          "hash": "5033474745994294370"
+        },
+        {
+          "file": "www/svg/bulb-outline.svg",
+          "hash": "11618417840400877704"
+        },
+        {
+          "file": "www/svg/bulb-sharp.svg",
+          "hash": "4164722139923903303"
+        },
+        {
+          "file": "www/svg/bulb.svg",
+          "hash": "8425454349979261446"
+        },
+        {
+          "file": "www/svg/bus-outline.svg",
+          "hash": "183782568630058478"
+        },
+        {
+          "file": "www/svg/bus-sharp.svg",
+          "hash": "14967443412621568440"
+        },
+        {
+          "file": "www/svg/bus.svg",
+          "hash": "16573531696359710793"
+        },
+        {
+          "file": "www/svg/business-outline.svg",
+          "hash": "1732380839839870160"
+        },
+        {
+          "file": "www/svg/business-sharp.svg",
+          "hash": "1924407847474151360"
+        },
+        {
+          "file": "www/svg/business.svg",
+          "hash": "7657099731509754789"
+        },
+        {
+          "file": "www/svg/cafe-outline.svg",
+          "hash": "13673884099444961345"
+        },
+        {
+          "file": "www/svg/cafe-sharp.svg",
+          "hash": "7208384107599514116"
+        },
+        {
+          "file": "www/svg/cafe.svg",
+          "hash": "2486017469065411889"
+        },
+        {
+          "file": "www/svg/calculator-outline.svg",
+          "hash": "17069015385432181711"
+        },
+        {
+          "file": "www/svg/calculator-sharp.svg",
+          "hash": "11063791783606585539"
+        },
+        {
+          "file": "www/svg/calculator.svg",
+          "hash": "8179004242576898801"
+        },
+        {
+          "file": "www/svg/calendar-clear-outline.svg",
+          "hash": "17182553713518281723"
+        },
+        {
+          "file": "www/svg/calendar-clear-sharp.svg",
+          "hash": "6273374221490445731"
+        },
+        {
+          "file": "www/svg/calendar-clear.svg",
+          "hash": "16036972288933486506"
+        },
+        {
+          "file": "www/svg/calendar-number-outline.svg",
+          "hash": "12525306905493960873"
+        },
+        {
+          "file": "www/svg/calendar-number-sharp.svg",
+          "hash": "1600232413266114120"
+        },
+        {
+          "file": "www/svg/calendar-number.svg",
+          "hash": "1363606376166385483"
+        },
+        {
+          "file": "www/svg/calendar-outline.svg",
+          "hash": "13731688194854154243"
+        },
+        {
+          "file": "www/svg/calendar-sharp.svg",
+          "hash": "14829231997395614253"
+        },
+        {
+          "file": "www/svg/calendar.svg",
+          "hash": "15305618077115449804"
+        },
+        {
+          "file": "www/svg/call-outline.svg",
+          "hash": "18059115240437519115"
+        },
+        {
+          "file": "www/svg/call-sharp.svg",
+          "hash": "6193283905917806860"
+        },
+        {
+          "file": "www/svg/call.svg",
+          "hash": "13728407051856949200"
+        },
+        {
+          "file": "www/svg/camera-outline.svg",
+          "hash": "15446297337472844478"
+        },
+        {
+          "file": "www/svg/camera-reverse-outline.svg",
+          "hash": "2453782632819940278"
+        },
+        {
+          "file": "www/svg/camera-reverse-sharp.svg",
+          "hash": "657260017189785612"
+        },
+        {
+          "file": "www/svg/camera-reverse.svg",
+          "hash": "14119554952019566538"
+        },
+        {
+          "file": "www/svg/camera-sharp.svg",
+          "hash": "7197622497691306578"
+        },
+        {
+          "file": "www/svg/camera.svg",
+          "hash": "7863024590920997592"
+        },
+        {
+          "file": "www/svg/car-outline.svg",
+          "hash": "16319552812932568552"
+        },
+        {
+          "file": "www/svg/car-sharp.svg",
+          "hash": "4857235007131642905"
+        },
+        {
+          "file": "www/svg/car-sport-outline.svg",
+          "hash": "12586767540136132057"
+        },
+        {
+          "file": "www/svg/car-sport-sharp.svg",
+          "hash": "1909717075255369506"
+        },
+        {
+          "file": "www/svg/car-sport.svg",
+          "hash": "7359632150903485255"
+        },
+        {
+          "file": "www/svg/car.svg",
+          "hash": "13348911092604208102"
+        },
+        {
+          "file": "www/svg/card-outline.svg",
+          "hash": "14044553393131086923"
+        },
+        {
+          "file": "www/svg/card-sharp.svg",
+          "hash": "14746192303969025065"
+        },
+        {
+          "file": "www/svg/card.svg",
+          "hash": "10180305304567355137"
+        },
+        {
+          "file": "www/svg/caret-back-circle-outline.svg",
+          "hash": "7817334282573644013"
+        },
+        {
+          "file": "www/svg/caret-back-circle-sharp.svg",
+          "hash": "9313213657522650309"
+        },
+        {
+          "file": "www/svg/caret-back-circle.svg",
+          "hash": "1560483422120286181"
+        },
+        {
+          "file": "www/svg/caret-back-outline.svg",
+          "hash": "2349465902282508657"
+        },
+        {
+          "file": "www/svg/caret-back-sharp.svg",
+          "hash": "11691094758228943367"
+        },
+        {
+          "file": "www/svg/caret-back.svg",
+          "hash": "2349465902282508657"
+        },
+        {
+          "file": "www/svg/caret-down-circle-outline.svg",
+          "hash": "8635404422737526060"
+        },
+        {
+          "file": "www/svg/caret-down-circle-sharp.svg",
+          "hash": "10705670721670328055"
+        },
+        {
+          "file": "www/svg/caret-down-circle.svg",
+          "hash": "3261211993171195596"
+        },
+        {
+          "file": "www/svg/caret-down-outline.svg",
+          "hash": "6370958574813264154"
+        },
+        {
+          "file": "www/svg/caret-down-sharp.svg",
+          "hash": "18019933932562223518"
+        },
+        {
+          "file": "www/svg/caret-down.svg",
+          "hash": "6370958574813264154"
+        },
+        {
+          "file": "www/svg/caret-forward-circle-outline.svg",
+          "hash": "14599817774503731816"
+        },
+        {
+          "file": "www/svg/caret-forward-circle-sharp.svg",
+          "hash": "6699653632669356713"
+        },
+        {
+          "file": "www/svg/caret-forward-circle.svg",
+          "hash": "15208291218898760513"
+        },
+        {
+          "file": "www/svg/caret-forward-outline.svg",
+          "hash": "2374785438625672493"
+        },
+        {
+          "file": "www/svg/caret-forward-sharp.svg",
+          "hash": "16858152698706319014"
+        },
+        {
+          "file": "www/svg/caret-forward.svg",
+          "hash": "2374785438625672493"
+        },
+        {
+          "file": "www/svg/caret-up-circle-outline.svg",
+          "hash": "6179136455891578292"
+        },
+        {
+          "file": "www/svg/caret-up-circle-sharp.svg",
+          "hash": "8837658680673784992"
+        },
+        {
+          "file": "www/svg/caret-up-circle.svg",
+          "hash": "8410496596790885184"
+        },
+        {
+          "file": "www/svg/caret-up-outline.svg",
+          "hash": "16752165219877882499"
+        },
+        {
+          "file": "www/svg/caret-up-sharp.svg",
+          "hash": "18156278427352606971"
+        },
+        {
+          "file": "www/svg/caret-up.svg",
+          "hash": "16752165219877882499"
+        },
+        {
+          "file": "www/svg/cart-outline.svg",
+          "hash": "12880191761827675372"
+        },
+        {
+          "file": "www/svg/cart-sharp.svg",
+          "hash": "15900723986717388249"
+        },
+        {
+          "file": "www/svg/cart.svg",
+          "hash": "8982706671543793082"
+        },
+        {
+          "file": "www/svg/cash-outline.svg",
+          "hash": "13972514973009200557"
+        },
+        {
+          "file": "www/svg/cash-sharp.svg",
+          "hash": "18140856983079140941"
+        },
+        {
+          "file": "www/svg/cash.svg",
+          "hash": "18036996181811125930"
+        },
+        {
+          "file": "www/svg/cellular-outline.svg",
+          "hash": "4810578279760155398"
+        },
+        {
+          "file": "www/svg/cellular-sharp.svg",
+          "hash": "9875200421737211301"
+        },
+        {
+          "file": "www/svg/cellular.svg",
+          "hash": "4841215742360296494"
+        },
+        {
+          "file": "www/svg/chatbox-ellipses-outline.svg",
+          "hash": "10927484044034010328"
+        },
+        {
+          "file": "www/svg/chatbox-ellipses-sharp.svg",
+          "hash": "10403066784753292513"
+        },
+        {
+          "file": "www/svg/chatbox-ellipses.svg",
+          "hash": "1713297616117808086"
+        },
+        {
+          "file": "www/svg/chatbox-outline.svg",
+          "hash": "11241143913341379102"
+        },
+        {
+          "file": "www/svg/chatbox-sharp.svg",
+          "hash": "17601874025769607017"
+        },
+        {
+          "file": "www/svg/chatbox.svg",
+          "hash": "10747337640825556858"
+        },
+        {
+          "file": "www/svg/chatbubble-ellipses-outline.svg",
+          "hash": "7383664793871391544"
+        },
+        {
+          "file": "www/svg/chatbubble-ellipses-sharp.svg",
+          "hash": "17229870849632494749"
+        },
+        {
+          "file": "www/svg/chatbubble-ellipses.svg",
+          "hash": "8965382977252089398"
+        },
+        {
+          "file": "www/svg/chatbubble-outline.svg",
+          "hash": "14524543530303001085"
+        },
+        {
+          "file": "www/svg/chatbubble-sharp.svg",
+          "hash": "14027416134503761998"
+        },
+        {
+          "file": "www/svg/chatbubble.svg",
+          "hash": "17839267996551377834"
+        },
+        {
+          "file": "www/svg/chatbubbles-outline.svg",
+          "hash": "3685707724135439348"
+        },
+        {
+          "file": "www/svg/chatbubbles-sharp.svg",
+          "hash": "16795521875900805661"
+        },
+        {
+          "file": "www/svg/chatbubbles.svg",
+          "hash": "14693629248501775443"
+        },
+        {
+          "file": "www/svg/checkbox-outline.svg",
+          "hash": "16855389626957596382"
+        },
+        {
+          "file": "www/svg/checkbox-sharp.svg",
+          "hash": "14745772631946552271"
+        },
+        {
+          "file": "www/svg/checkbox.svg",
+          "hash": "10997040320976415564"
+        },
+        {
+          "file": "www/svg/checkmark-circle-outline.svg",
+          "hash": "16684771294821480796"
+        },
+        {
+          "file": "www/svg/checkmark-circle-sharp.svg",
+          "hash": "13519346064950542772"
+        },
+        {
+          "file": "www/svg/checkmark-circle.svg",
+          "hash": "13614179629806358809"
+        },
+        {
+          "file": "www/svg/checkmark-done-circle-outline.svg",
+          "hash": "9883750517187244880"
+        },
+        {
+          "file": "www/svg/checkmark-done-circle-sharp.svg",
+          "hash": "13112953841330847268"
+        },
+        {
+          "file": "www/svg/checkmark-done-circle.svg",
+          "hash": "1675749466053690305"
+        },
+        {
+          "file": "www/svg/checkmark-done-outline.svg",
+          "hash": "13066492313496935755"
+        },
+        {
+          "file": "www/svg/checkmark-done-sharp.svg",
+          "hash": "9237885021535619506"
+        },
+        {
+          "file": "www/svg/checkmark-done.svg",
+          "hash": "13066492313496935755"
+        },
+        {
+          "file": "www/svg/checkmark-outline.svg",
+          "hash": "6776337752878603945"
+        },
+        {
+          "file": "www/svg/checkmark-sharp.svg",
+          "hash": "14527751294038073117"
+        },
+        {
+          "file": "www/svg/checkmark.svg",
+          "hash": "6776337752878603945"
+        },
+        {
+          "file": "www/svg/chevron-back-circle-outline.svg",
+          "hash": "2154540741827065637"
+        },
+        {
+          "file": "www/svg/chevron-back-circle-sharp.svg",
+          "hash": "7182647265503995839"
+        },
+        {
+          "file": "www/svg/chevron-back-circle.svg",
+          "hash": "7609252636797960921"
+        },
+        {
+          "file": "www/svg/chevron-back-outline.svg",
+          "hash": "7500924263361442723"
+        },
+        {
+          "file": "www/svg/chevron-back-sharp.svg",
+          "hash": "4510093089763540083"
+        },
+        {
+          "file": "www/svg/chevron-back.svg",
+          "hash": "7500924263361442723"
+        },
+        {
+          "file": "www/svg/chevron-collapse-outline.svg",
+          "hash": "4982934320481285507"
+        },
+        {
+          "file": "www/svg/chevron-collapse-sharp.svg",
+          "hash": "9032952572445420568"
+        },
+        {
+          "file": "www/svg/chevron-collapse.svg",
+          "hash": "15003093617812087053"
+        },
+        {
+          "file": "www/svg/chevron-down-circle-outline.svg",
+          "hash": "17855601888581286923"
+        },
+        {
+          "file": "www/svg/chevron-down-circle-sharp.svg",
+          "hash": "4286979739490071876"
+        },
+        {
+          "file": "www/svg/chevron-down-circle.svg",
+          "hash": "213491634434198235"
+        },
+        {
+          "file": "www/svg/chevron-down-outline.svg",
+          "hash": "15704091222597988757"
+        },
+        {
+          "file": "www/svg/chevron-down-sharp.svg",
+          "hash": "5528042514501030957"
+        },
+        {
+          "file": "www/svg/chevron-down.svg",
+          "hash": "15704091222597988757"
+        },
+        {
+          "file": "www/svg/chevron-expand-outline.svg",
+          "hash": "331924316716562547"
+        },
+        {
+          "file": "www/svg/chevron-expand-sharp.svg",
+          "hash": "4959377329320689087"
+        },
+        {
+          "file": "www/svg/chevron-expand.svg",
+          "hash": "15077521302839313516"
+        },
+        {
+          "file": "www/svg/chevron-forward-circle-outline.svg",
+          "hash": "15316704053696500204"
+        },
+        {
+          "file": "www/svg/chevron-forward-circle-sharp.svg",
+          "hash": "15668713562674127390"
+        },
+        {
+          "file": "www/svg/chevron-forward-circle.svg",
+          "hash": "7885387201475730027"
+        },
+        {
+          "file": "www/svg/chevron-forward-outline.svg",
+          "hash": "5015314895882485506"
+        },
+        {
+          "file": "www/svg/chevron-forward-sharp.svg",
+          "hash": "8553967669140875112"
+        },
+        {
+          "file": "www/svg/chevron-forward.svg",
+          "hash": "5015314895882485506"
+        },
+        {
+          "file": "www/svg/chevron-up-circle-outline.svg",
+          "hash": "3344243880033686707"
+        },
+        {
+          "file": "www/svg/chevron-up-circle-sharp.svg",
+          "hash": "574731318046703062"
+        },
+        {
+          "file": "www/svg/chevron-up-circle.svg",
+          "hash": "8360864440879111548"
+        },
+        {
+          "file": "www/svg/chevron-up-outline.svg",
+          "hash": "13438125518738697151"
+        },
+        {
+          "file": "www/svg/chevron-up-sharp.svg",
+          "hash": "6781726147020224401"
+        },
+        {
+          "file": "www/svg/chevron-up.svg",
+          "hash": "13438125518738697151"
+        },
+        {
+          "file": "www/svg/clipboard-outline.svg",
+          "hash": "13497026418912907965"
+        },
+        {
+          "file": "www/svg/clipboard-sharp.svg",
+          "hash": "7198972774532249090"
+        },
+        {
+          "file": "www/svg/clipboard.svg",
+          "hash": "16757668803237995814"
+        },
+        {
+          "file": "www/svg/close-circle-outline.svg",
+          "hash": "14248236778681533134"
+        },
+        {
+          "file": "www/svg/close-circle-sharp.svg",
+          "hash": "12590280539475729764"
+        },
+        {
+          "file": "www/svg/close-circle.svg",
+          "hash": "14824264319889455109"
+        },
+        {
+          "file": "www/svg/close-outline.svg",
+          "hash": "6515231866263680142"
+        },
+        {
+          "file": "www/svg/close-sharp.svg",
+          "hash": "7462534466475332548"
+        },
+        {
+          "file": "www/svg/close.svg",
+          "hash": "15584040989890024671"
+        },
+        {
+          "file": "www/svg/cloud-circle-outline.svg",
+          "hash": "6875103345515803927"
+        },
+        {
+          "file": "www/svg/cloud-circle-sharp.svg",
+          "hash": "6429682285995628638"
+        },
+        {
+          "file": "www/svg/cloud-circle.svg",
+          "hash": "12571843761990039383"
+        },
+        {
+          "file": "www/svg/cloud-done-outline.svg",
+          "hash": "13607399487869152234"
+        },
+        {
+          "file": "www/svg/cloud-done-sharp.svg",
+          "hash": "10102286954981871892"
+        },
+        {
+          "file": "www/svg/cloud-done.svg",
+          "hash": "122675434956676415"
+        },
+        {
+          "file": "www/svg/cloud-download-outline.svg",
+          "hash": "1528102764152921140"
+        },
+        {
+          "file": "www/svg/cloud-download-sharp.svg",
+          "hash": "7669325495540769573"
+        },
+        {
+          "file": "www/svg/cloud-download.svg",
+          "hash": "8207033634927540333"
+        },
+        {
+          "file": "www/svg/cloud-offline-outline.svg",
+          "hash": "13124125410040165419"
+        },
+        {
+          "file": "www/svg/cloud-offline-sharp.svg",
+          "hash": "16232340774383522694"
+        },
+        {
+          "file": "www/svg/cloud-offline.svg",
+          "hash": "5331012937364426820"
+        },
+        {
+          "file": "www/svg/cloud-outline.svg",
+          "hash": "10029043145495862814"
+        },
+        {
+          "file": "www/svg/cloud-sharp.svg",
+          "hash": "1908282790349135707"
+        },
+        {
+          "file": "www/svg/cloud-upload-outline.svg",
+          "hash": "17668536627624453210"
+        },
+        {
+          "file": "www/svg/cloud-upload-sharp.svg",
+          "hash": "15696155401926244102"
+        },
+        {
+          "file": "www/svg/cloud-upload.svg",
+          "hash": "8824606868976566396"
+        },
+        {
+          "file": "www/svg/cloud.svg",
+          "hash": "1825858641473894947"
+        },
+        {
+          "file": "www/svg/cloudy-night-outline.svg",
+          "hash": "2632300769913078507"
+        },
+        {
+          "file": "www/svg/cloudy-night-sharp.svg",
+          "hash": "12934378396933035603"
+        },
+        {
+          "file": "www/svg/cloudy-night.svg",
+          "hash": "6934345995841858036"
+        },
+        {
+          "file": "www/svg/cloudy-outline.svg",
+          "hash": "6804341591485973233"
+        },
+        {
+          "file": "www/svg/cloudy-sharp.svg",
+          "hash": "14281782465012112771"
+        },
+        {
+          "file": "www/svg/cloudy.svg",
+          "hash": "8841660908746806312"
+        },
+        {
+          "file": "www/svg/code-download-outline.svg",
+          "hash": "1909522875991208819"
+        },
+        {
+          "file": "www/svg/code-download-sharp.svg",
+          "hash": "12141219115137680918"
+        },
+        {
+          "file": "www/svg/code-download.svg",
+          "hash": "12081743359941018932"
+        },
+        {
+          "file": "www/svg/code-outline.svg",
+          "hash": "10487178547801280904"
+        },
+        {
+          "file": "www/svg/code-sharp.svg",
+          "hash": "6690110208892585659"
+        },
+        {
+          "file": "www/svg/code-slash-outline.svg",
+          "hash": "4007827005221573515"
+        },
+        {
+          "file": "www/svg/code-slash-sharp.svg",
+          "hash": "6118844666618820850"
+        },
+        {
+          "file": "www/svg/code-slash.svg",
+          "hash": "2070247748769692002"
+        },
+        {
+          "file": "www/svg/code-working-outline.svg",
+          "hash": "11822823818311316025"
+        },
+        {
+          "file": "www/svg/code-working-sharp.svg",
+          "hash": "14513738533856621417"
+        },
+        {
+          "file": "www/svg/code-working.svg",
+          "hash": "5783059973407918931"
+        },
+        {
+          "file": "www/svg/code.svg",
+          "hash": "8257586860387665490"
+        },
+        {
+          "file": "www/svg/cog-outline.svg",
+          "hash": "5899286788251705598"
+        },
+        {
+          "file": "www/svg/cog-sharp.svg",
+          "hash": "17924621044106818391"
+        },
+        {
+          "file": "www/svg/cog.svg",
+          "hash": "6408450985577457968"
+        },
+        {
+          "file": "www/svg/color-fill-outline.svg",
+          "hash": "17869264200024379285"
+        },
+        {
+          "file": "www/svg/color-fill-sharp.svg",
+          "hash": "3079234298517690453"
+        },
+        {
+          "file": "www/svg/color-fill.svg",
+          "hash": "13032149005254419712"
+        },
+        {
+          "file": "www/svg/color-filter-outline.svg",
+          "hash": "8608186388794701916"
+        },
+        {
+          "file": "www/svg/color-filter-sharp.svg",
+          "hash": "13909909750838426504"
+        },
+        {
+          "file": "www/svg/color-filter.svg",
+          "hash": "4327212110586172766"
+        },
+        {
+          "file": "www/svg/color-palette-outline.svg",
+          "hash": "6352972185038357702"
+        },
+        {
+          "file": "www/svg/color-palette-sharp.svg",
+          "hash": "11409608955620133524"
+        },
+        {
+          "file": "www/svg/color-palette.svg",
+          "hash": "15796354474789255802"
+        },
+        {
+          "file": "www/svg/color-wand-outline.svg",
+          "hash": "8824713711155596090"
+        },
+        {
+          "file": "www/svg/color-wand-sharp.svg",
+          "hash": "16004340882336126059"
+        },
+        {
+          "file": "www/svg/color-wand.svg",
+          "hash": "13928783472991495177"
+        },
+        {
+          "file": "www/svg/compass-outline.svg",
+          "hash": "12422079596815744414"
+        },
+        {
+          "file": "www/svg/compass-sharp.svg",
+          "hash": "1470286330686621578"
+        },
+        {
+          "file": "www/svg/compass.svg",
+          "hash": "16136742736046336551"
+        },
+        {
+          "file": "www/svg/construct-outline.svg",
+          "hash": "13750063239183595942"
+        },
+        {
+          "file": "www/svg/construct-sharp.svg",
+          "hash": "12378872931370415772"
+        },
+        {
+          "file": "www/svg/construct.svg",
+          "hash": "230588615765446510"
+        },
+        {
+          "file": "www/svg/contract-outline.svg",
+          "hash": "16815255741837746427"
+        },
+        {
+          "file": "www/svg/contract-sharp.svg",
+          "hash": "15055561165518867758"
+        },
+        {
+          "file": "www/svg/contract.svg",
+          "hash": "16815255741837746427"
+        },
+        {
+          "file": "www/svg/contrast-outline.svg",
+          "hash": "5192377741334057313"
+        },
+        {
+          "file": "www/svg/contrast-sharp.svg",
+          "hash": "10271296649607122642"
+        },
+        {
+          "file": "www/svg/contrast.svg",
+          "hash": "5576457041371563808"
+        },
+        {
+          "file": "www/svg/copy-outline.svg",
+          "hash": "1167286941135818648"
+        },
+        {
+          "file": "www/svg/copy-sharp.svg",
+          "hash": "927665337853869158"
+        },
+        {
+          "file": "www/svg/copy.svg",
+          "hash": "12666746750914447776"
+        },
+        {
+          "file": "www/svg/create-outline.svg",
+          "hash": "9792928536476762839"
+        },
+        {
+          "file": "www/svg/create-sharp.svg",
+          "hash": "15021325454332465478"
+        },
+        {
+          "file": "www/svg/create.svg",
+          "hash": "14802771086830975258"
+        },
+        {
+          "file": "www/svg/crop-outline.svg",
+          "hash": "13640313739071733433"
+        },
+        {
+          "file": "www/svg/crop-sharp.svg",
+          "hash": "7132542526051060077"
+        },
+        {
+          "file": "www/svg/crop.svg",
+          "hash": "15878823327796215308"
+        },
+        {
+          "file": "www/svg/cube-outline.svg",
+          "hash": "17540869090446727588"
+        },
+        {
+          "file": "www/svg/cube-sharp.svg",
+          "hash": "12623560161805819308"
+        },
+        {
+          "file": "www/svg/cube.svg",
+          "hash": "15046023208913202012"
+        },
+        {
+          "file": "www/svg/cut-outline.svg",
+          "hash": "14680847422177807837"
+        },
+        {
+          "file": "www/svg/cut-sharp.svg",
+          "hash": "8787385634383136019"
+        },
+        {
+          "file": "www/svg/cut.svg",
+          "hash": "7865342659779662832"
+        },
+        {
+          "file": "www/svg/desktop-outline.svg",
+          "hash": "6232978171732022282"
+        },
+        {
+          "file": "www/svg/desktop-sharp.svg",
+          "hash": "10978346119364081059"
+        },
+        {
+          "file": "www/svg/desktop.svg",
+          "hash": "5647748316217193206"
+        },
+        {
+          "file": "www/svg/diamond-outline.svg",
+          "hash": "13639992952441294730"
+        },
+        {
+          "file": "www/svg/diamond-sharp.svg",
+          "hash": "4639611371907466416"
+        },
+        {
+          "file": "www/svg/diamond.svg",
+          "hash": "11552063696922542388"
+        },
+        {
+          "file": "www/svg/dice-outline.svg",
+          "hash": "6628291622830318636"
+        },
+        {
+          "file": "www/svg/dice-sharp.svg",
+          "hash": "15015587782828007388"
+        },
+        {
+          "file": "www/svg/dice.svg",
+          "hash": "14401634116834818418"
+        },
+        {
+          "file": "www/svg/disc-outline.svg",
+          "hash": "16943016964301301297"
+        },
+        {
+          "file": "www/svg/disc-sharp.svg",
+          "hash": "15234501863301115014"
+        },
+        {
+          "file": "www/svg/disc.svg",
+          "hash": "6449835559734452960"
+        },
+        {
+          "file": "www/svg/document-attach-outline.svg",
+          "hash": "17585791930243121597"
+        },
+        {
+          "file": "www/svg/document-attach-sharp.svg",
+          "hash": "14756226414124444971"
+        },
+        {
+          "file": "www/svg/document-attach.svg",
+          "hash": "16061630140087889235"
+        },
+        {
+          "file": "www/svg/document-lock-outline.svg",
+          "hash": "12484062694007117266"
+        },
+        {
+          "file": "www/svg/document-lock-sharp.svg",
+          "hash": "8256787431334680506"
+        },
+        {
+          "file": "www/svg/document-lock.svg",
+          "hash": "5481603921642341038"
+        },
+        {
+          "file": "www/svg/document-outline.svg",
+          "hash": "111613160559586135"
+        },
+        {
+          "file": "www/svg/document-sharp.svg",
+          "hash": "11043641816521031323"
+        },
+        {
+          "file": "www/svg/document-text-outline.svg",
+          "hash": "9370711583954884890"
+        },
+        {
+          "file": "www/svg/document-text-sharp.svg",
+          "hash": "8919955621009791633"
+        },
+        {
+          "file": "www/svg/document-text.svg",
+          "hash": "3347839397477157977"
+        },
+        {
+          "file": "www/svg/document.svg",
+          "hash": "1416100775510888576"
+        },
+        {
+          "file": "www/svg/documents-outline.svg",
+          "hash": "11522117332573171666"
+        },
+        {
+          "file": "www/svg/documents-sharp.svg",
+          "hash": "14765115469375232598"
+        },
+        {
+          "file": "www/svg/documents.svg",
+          "hash": "9898738891710161437"
+        },
+        {
+          "file": "www/svg/download-outline.svg",
+          "hash": "4964349396587853939"
+        },
+        {
+          "file": "www/svg/download-sharp.svg",
+          "hash": "11185468590154814217"
+        },
+        {
+          "file": "www/svg/download.svg",
+          "hash": "7631848984959492437"
+        },
+        {
+          "file": "www/svg/duplicate-outline.svg",
+          "hash": "4851821736839921663"
+        },
+        {
+          "file": "www/svg/duplicate-sharp.svg",
+          "hash": "2567142196540427292"
+        },
+        {
+          "file": "www/svg/duplicate.svg",
+          "hash": "4166085639180937608"
+        },
+        {
+          "file": "www/svg/ear-outline.svg",
+          "hash": "15265543172455932227"
+        },
+        {
+          "file": "www/svg/ear-sharp.svg",
+          "hash": "1760577959731461998"
+        },
+        {
+          "file": "www/svg/ear.svg",
+          "hash": "5164094226345955051"
+        },
+        {
+          "file": "www/svg/earth-outline.svg",
+          "hash": "2860370930368198930"
+        },
+        {
+          "file": "www/svg/earth-sharp.svg",
+          "hash": "4311999598234966039"
+        },
+        {
+          "file": "www/svg/earth.svg",
+          "hash": "13119878658814007278"
+        },
+        {
+          "file": "www/svg/easel-outline.svg",
+          "hash": "5678328188214338578"
+        },
+        {
+          "file": "www/svg/easel-sharp.svg",
+          "hash": "16824776797900549203"
+        },
+        {
+          "file": "www/svg/easel.svg",
+          "hash": "12567217294639662850"
+        },
+        {
+          "file": "www/svg/egg-outline.svg",
+          "hash": "12748284712580763812"
+        },
+        {
+          "file": "www/svg/egg-sharp.svg",
+          "hash": "14313868803474676778"
+        },
+        {
+          "file": "www/svg/egg.svg",
+          "hash": "6296898999274297571"
+        },
+        {
+          "file": "www/svg/ellipse-outline.svg",
+          "hash": "853438268221669998"
+        },
+        {
+          "file": "www/svg/ellipse-sharp.svg",
+          "hash": "3815709051815930885"
+        },
+        {
+          "file": "www/svg/ellipse.svg",
+          "hash": "3815709051815930885"
+        },
+        {
+          "file": "www/svg/ellipsis-horizontal-circle-outline.svg",
+          "hash": "9246953711354602001"
+        },
+        {
+          "file": "www/svg/ellipsis-horizontal-circle-sharp.svg",
+          "hash": "10756288794133847973"
+        },
+        {
+          "file": "www/svg/ellipsis-horizontal-circle.svg",
+          "hash": "10756288794133847973"
+        },
+        {
+          "file": "www/svg/ellipsis-horizontal-outline.svg",
+          "hash": "13015975152750939976"
+        },
+        {
+          "file": "www/svg/ellipsis-horizontal-sharp.svg",
+          "hash": "8292465356799463195"
+        },
+        {
+          "file": "www/svg/ellipsis-horizontal.svg",
+          "hash": "8292465356799463195"
+        },
+        {
+          "file": "www/svg/ellipsis-vertical-circle-outline.svg",
+          "hash": "2198240054226763968"
+        },
+        {
+          "file": "www/svg/ellipsis-vertical-circle-sharp.svg",
+          "hash": "5444922397834619366"
+        },
+        {
+          "file": "www/svg/ellipsis-vertical-circle.svg",
+          "hash": "5444922397834619366"
+        },
+        {
+          "file": "www/svg/ellipsis-vertical-outline.svg",
+          "hash": "2154880899518181733"
+        },
+        {
+          "file": "www/svg/ellipsis-vertical-sharp.svg",
+          "hash": "12693596961577576911"
+        },
+        {
+          "file": "www/svg/ellipsis-vertical.svg",
+          "hash": "12693596961577576911"
+        },
+        {
+          "file": "www/svg/enter-outline.svg",
+          "hash": "3603251444945619947"
+        },
+        {
+          "file": "www/svg/enter-sharp.svg",
+          "hash": "1503051729297592349"
+        },
+        {
+          "file": "www/svg/enter.svg",
+          "hash": "4791450453047271531"
+        },
+        {
+          "file": "www/svg/exit-outline.svg",
+          "hash": "2906313017865565863"
+        },
+        {
+          "file": "www/svg/exit-sharp.svg",
+          "hash": "14442541366103734197"
+        },
+        {
+          "file": "www/svg/exit.svg",
+          "hash": "14341333377720140835"
+        },
+        {
+          "file": "www/svg/expand-outline.svg",
+          "hash": "2282184870058666586"
+        },
+        {
+          "file": "www/svg/expand-sharp.svg",
+          "hash": "12230011180302544057"
+        },
+        {
+          "file": "www/svg/expand.svg",
+          "hash": "2282184870058666586"
+        },
+        {
+          "file": "www/svg/extension-puzzle-outline.svg",
+          "hash": "17356288963821711859"
+        },
+        {
+          "file": "www/svg/extension-puzzle-sharp.svg",
+          "hash": "11578716422354839483"
+        },
+        {
+          "file": "www/svg/extension-puzzle.svg",
+          "hash": "3997384749478406198"
+        },
+        {
+          "file": "www/svg/eye-off-outline.svg",
+          "hash": "13510141626621069149"
+        },
+        {
+          "file": "www/svg/eye-off-sharp.svg",
+          "hash": "13675683309113093008"
+        },
+        {
+          "file": "www/svg/eye-off.svg",
+          "hash": "3378267611645450472"
+        },
+        {
+          "file": "www/svg/eye-outline.svg",
+          "hash": "16245866625565807980"
+        },
+        {
+          "file": "www/svg/eye-sharp.svg",
+          "hash": "8014595424529546525"
+        },
+        {
+          "file": "www/svg/eye.svg",
+          "hash": "14523392162621645538"
+        },
+        {
+          "file": "www/svg/eyedrop-outline.svg",
+          "hash": "1749436792338817425"
+        },
+        {
+          "file": "www/svg/eyedrop-sharp.svg",
+          "hash": "8196777591444033459"
+        },
+        {
+          "file": "www/svg/eyedrop.svg",
+          "hash": "4989815512946316759"
+        },
+        {
+          "file": "www/svg/fast-food-outline.svg",
+          "hash": "15592753097930435209"
+        },
+        {
+          "file": "www/svg/fast-food-sharp.svg",
+          "hash": "16424206362303003250"
+        },
+        {
+          "file": "www/svg/fast-food.svg",
+          "hash": "13924769627805324875"
+        },
+        {
+          "file": "www/svg/female-outline.svg",
+          "hash": "9196527949716048621"
+        },
+        {
+          "file": "www/svg/female-sharp.svg",
+          "hash": "13913586611645784653"
+        },
+        {
+          "file": "www/svg/female.svg",
+          "hash": "11795507708144256723"
+        },
+        {
+          "file": "www/svg/file-tray-full-outline.svg",
+          "hash": "5321135363044440514"
+        },
+        {
+          "file": "www/svg/file-tray-full-sharp.svg",
+          "hash": "15716478301406737150"
+        },
+        {
+          "file": "www/svg/file-tray-full.svg",
+          "hash": "13078271676244763125"
+        },
+        {
+          "file": "www/svg/file-tray-outline.svg",
+          "hash": "18191797433158675853"
+        },
+        {
+          "file": "www/svg/file-tray-sharp.svg",
+          "hash": "8693596764222248700"
+        },
+        {
+          "file": "www/svg/file-tray-stacked-outline.svg",
+          "hash": "3649586845461582898"
+        },
+        {
+          "file": "www/svg/file-tray-stacked-sharp.svg",
+          "hash": "14338192331649461535"
+        },
+        {
+          "file": "www/svg/file-tray-stacked.svg",
+          "hash": "14757600168568612508"
+        },
+        {
+          "file": "www/svg/file-tray.svg",
+          "hash": "4925060118259898068"
+        },
+        {
+          "file": "www/svg/film-outline.svg",
+          "hash": "2084100478196590140"
+        },
+        {
+          "file": "www/svg/film-sharp.svg",
+          "hash": "9542177270206887311"
+        },
+        {
+          "file": "www/svg/film.svg",
+          "hash": "15561245952553572175"
+        },
+        {
+          "file": "www/svg/filter-circle-outline.svg",
+          "hash": "4022565900023888010"
+        },
+        {
+          "file": "www/svg/filter-circle-sharp.svg",
+          "hash": "11443248951466158839"
+        },
+        {
+          "file": "www/svg/filter-circle.svg",
+          "hash": "16569431240056730664"
+        },
+        {
+          "file": "www/svg/filter-outline.svg",
+          "hash": "13585587491888909947"
+        },
+        {
+          "file": "www/svg/filter-sharp.svg",
+          "hash": "17254827347875366314"
+        },
+        {
+          "file": "www/svg/filter.svg",
+          "hash": "9696197850347275312"
+        },
+        {
+          "file": "www/svg/finger-print-outline.svg",
+          "hash": "551646922750343879"
+        },
+        {
+          "file": "www/svg/finger-print-sharp.svg",
+          "hash": "9573766952641553564"
+        },
+        {
+          "file": "www/svg/finger-print.svg",
+          "hash": "11212259695104777965"
+        },
+        {
+          "file": "www/svg/fish-outline.svg",
+          "hash": "9203870532708451506"
+        },
+        {
+          "file": "www/svg/fish-sharp.svg",
+          "hash": "4069054202714738607"
+        },
+        {
+          "file": "www/svg/fish.svg",
+          "hash": "13149583072016071049"
+        },
+        {
+          "file": "www/svg/fitness-outline.svg",
+          "hash": "283638889964564462"
+        },
+        {
+          "file": "www/svg/fitness-sharp.svg",
+          "hash": "10183326479672198986"
+        },
+        {
+          "file": "www/svg/fitness.svg",
+          "hash": "14387603654151477521"
+        },
+        {
+          "file": "www/svg/flag-outline.svg",
+          "hash": "10942679975536215456"
+        },
+        {
+          "file": "www/svg/flag-sharp.svg",
+          "hash": "4742665641721318164"
+        },
+        {
+          "file": "www/svg/flag.svg",
+          "hash": "12230890117562196368"
+        },
+        {
+          "file": "www/svg/flame-outline.svg",
+          "hash": "11734116481225385488"
+        },
+        {
+          "file": "www/svg/flame-sharp.svg",
+          "hash": "8230786208833674519"
+        },
+        {
+          "file": "www/svg/flame.svg",
+          "hash": "10419362679257141301"
+        },
+        {
+          "file": "www/svg/flash-off-outline.svg",
+          "hash": "13865033163236962756"
+        },
+        {
+          "file": "www/svg/flash-off-sharp.svg",
+          "hash": "9146185704052048472"
+        },
+        {
+          "file": "www/svg/flash-off.svg",
+          "hash": "9475196255386638924"
+        },
+        {
+          "file": "www/svg/flash-outline.svg",
+          "hash": "14640055845381908485"
+        },
+        {
+          "file": "www/svg/flash-sharp.svg",
+          "hash": "7217484013976156810"
+        },
+        {
+          "file": "www/svg/flash.svg",
+          "hash": "15504515417989701286"
+        },
+        {
+          "file": "www/svg/flashlight-outline.svg",
+          "hash": "11002215391357471144"
+        },
+        {
+          "file": "www/svg/flashlight-sharp.svg",
+          "hash": "12656173006403412919"
+        },
+        {
+          "file": "www/svg/flashlight.svg",
+          "hash": "17785154673016496160"
+        },
+        {
+          "file": "www/svg/flask-outline.svg",
+          "hash": "3873269343405170646"
+        },
+        {
+          "file": "www/svg/flask-sharp.svg",
+          "hash": "16109863424438398653"
+        },
+        {
+          "file": "www/svg/flask.svg",
+          "hash": "10341984974834036773"
+        },
+        {
+          "file": "www/svg/flower-outline.svg",
+          "hash": "8027721660989859828"
+        },
+        {
+          "file": "www/svg/flower-sharp.svg",
+          "hash": "8451088831377469964"
+        },
+        {
+          "file": "www/svg/flower.svg",
+          "hash": "15698542952715575274"
+        },
+        {
+          "file": "www/svg/folder-open-outline.svg",
+          "hash": "14237019741125964704"
+        },
+        {
+          "file": "www/svg/folder-open-sharp.svg",
+          "hash": "12679173522374770837"
+        },
+        {
+          "file": "www/svg/folder-open.svg",
+          "hash": "3934755716183972045"
+        },
+        {
+          "file": "www/svg/folder-outline.svg",
+          "hash": "815392001238881948"
+        },
+        {
+          "file": "www/svg/folder-sharp.svg",
+          "hash": "17568438136265152262"
+        },
+        {
+          "file": "www/svg/folder.svg",
+          "hash": "15153759110520962955"
+        },
+        {
+          "file": "www/svg/football-outline.svg",
+          "hash": "9848718203523448130"
+        },
+        {
+          "file": "www/svg/football-sharp.svg",
+          "hash": "11934793104475183749"
+        },
+        {
+          "file": "www/svg/football.svg",
+          "hash": "5251436148709967964"
+        },
+        {
+          "file": "www/svg/footsteps-outline.svg",
+          "hash": "15362859990506754677"
+        },
+        {
+          "file": "www/svg/footsteps-sharp.svg",
+          "hash": "16798238179264754789"
+        },
+        {
+          "file": "www/svg/footsteps.svg",
+          "hash": "9855583058794763101"
+        },
+        {
+          "file": "www/svg/funnel-outline.svg",
+          "hash": "17714913012052168192"
+        },
+        {
+          "file": "www/svg/funnel-sharp.svg",
+          "hash": "12651305529567287528"
+        },
+        {
+          "file": "www/svg/funnel.svg",
+          "hash": "2741822167060074883"
+        },
+        {
+          "file": "www/svg/game-controller-outline.svg",
+          "hash": "16886634477800943690"
+        },
+        {
+          "file": "www/svg/game-controller-sharp.svg",
+          "hash": "18071783155207790657"
+        },
+        {
+          "file": "www/svg/game-controller.svg",
+          "hash": "12004422433587088475"
+        },
+        {
+          "file": "www/svg/gift-outline.svg",
+          "hash": "14594647458579892106"
+        },
+        {
+          "file": "www/svg/gift-sharp.svg",
+          "hash": "18148874040722786577"
+        },
+        {
+          "file": "www/svg/gift.svg",
+          "hash": "6081284189752098831"
+        },
+        {
+          "file": "www/svg/git-branch-outline.svg",
+          "hash": "8090324331619421592"
+        },
+        {
+          "file": "www/svg/git-branch-sharp.svg",
+          "hash": "4874770597063943366"
+        },
+        {
+          "file": "www/svg/git-branch.svg",
+          "hash": "35004510967924825"
+        },
+        {
+          "file": "www/svg/git-commit-outline.svg",
+          "hash": "14387256188472821795"
+        },
+        {
+          "file": "www/svg/git-commit-sharp.svg",
+          "hash": "6633004063642389504"
+        },
+        {
+          "file": "www/svg/git-commit.svg",
+          "hash": "12820367059112306433"
+        },
+        {
+          "file": "www/svg/git-compare-outline.svg",
+          "hash": "1472975682844837914"
+        },
+        {
+          "file": "www/svg/git-compare-sharp.svg",
+          "hash": "15598785309848994083"
+        },
+        {
+          "file": "www/svg/git-compare.svg",
+          "hash": "4490874293077177600"
+        },
+        {
+          "file": "www/svg/git-merge-outline.svg",
+          "hash": "14664403862788149648"
+        },
+        {
+          "file": "www/svg/git-merge-sharp.svg",
+          "hash": "9244605493165480013"
+        },
+        {
+          "file": "www/svg/git-merge.svg",
+          "hash": "12572613753209281312"
+        },
+        {
+          "file": "www/svg/git-network-outline.svg",
+          "hash": "7095749882598457301"
+        },
+        {
+          "file": "www/svg/git-network-sharp.svg",
+          "hash": "12476961561213463681"
+        },
+        {
+          "file": "www/svg/git-network.svg",
+          "hash": "9657414916273573384"
+        },
+        {
+          "file": "www/svg/git-pull-request-outline.svg",
+          "hash": "1790739560877218068"
+        },
+        {
+          "file": "www/svg/git-pull-request-sharp.svg",
+          "hash": "11215401690295291473"
+        },
+        {
+          "file": "www/svg/git-pull-request.svg",
+          "hash": "13850833577712540638"
+        },
+        {
+          "file": "www/svg/glasses-outline.svg",
+          "hash": "10715202167697702500"
+        },
+        {
+          "file": "www/svg/glasses-sharp.svg",
+          "hash": "11321533428282865313"
+        },
+        {
+          "file": "www/svg/glasses.svg",
+          "hash": "2619567169937207136"
+        },
+        {
+          "file": "www/svg/globe-outline.svg",
+          "hash": "14921142871538058682"
+        },
+        {
+          "file": "www/svg/globe-sharp.svg",
+          "hash": "10413817365094545040"
+        },
+        {
+          "file": "www/svg/globe.svg",
+          "hash": "10322194917382638303"
+        },
+        {
+          "file": "www/svg/golf-outline.svg",
+          "hash": "6803359177891402902"
+        },
+        {
+          "file": "www/svg/golf-sharp.svg",
+          "hash": "7901995337066554624"
+        },
+        {
+          "file": "www/svg/golf.svg",
+          "hash": "14391756660471056228"
+        },
+        {
+          "file": "www/svg/grid-outline.svg",
+          "hash": "4914700916671817218"
+        },
+        {
+          "file": "www/svg/grid-sharp.svg",
+          "hash": "9381328002746756900"
+        },
+        {
+          "file": "www/svg/grid.svg",
+          "hash": "7199584382478462757"
+        },
+        {
+          "file": "www/svg/hammer-outline.svg",
+          "hash": "17161621252661118934"
+        },
+        {
+          "file": "www/svg/hammer-sharp.svg",
+          "hash": "3668138697232638953"
+        },
+        {
+          "file": "www/svg/hammer.svg",
+          "hash": "17032880319741887547"
+        },
+        {
+          "file": "www/svg/hand-left-outline.svg",
+          "hash": "11649127332753787855"
+        },
+        {
+          "file": "www/svg/hand-left-sharp.svg",
+          "hash": "11223294471388177423"
+        },
+        {
+          "file": "www/svg/hand-left.svg",
+          "hash": "5050793519727187671"
+        },
+        {
+          "file": "www/svg/hand-right-outline.svg",
+          "hash": "334620399004872266"
+        },
+        {
+          "file": "www/svg/hand-right-sharp.svg",
+          "hash": "5889731583926680291"
+        },
+        {
+          "file": "www/svg/hand-right.svg",
+          "hash": "3923536710412635188"
+        },
+        {
+          "file": "www/svg/happy-outline.svg",
+          "hash": "8736850221330052194"
+        },
+        {
+          "file": "www/svg/happy-sharp.svg",
+          "hash": "16951236830674723033"
+        },
+        {
+          "file": "www/svg/happy.svg",
+          "hash": "2258971186253423160"
+        },
+        {
+          "file": "www/svg/hardware-chip-outline.svg",
+          "hash": "6583859760339355043"
+        },
+        {
+          "file": "www/svg/hardware-chip-sharp.svg",
+          "hash": "322117456172811197"
+        },
+        {
+          "file": "www/svg/hardware-chip.svg",
+          "hash": "18049008556783479991"
+        },
+        {
+          "file": "www/svg/headset-outline.svg",
+          "hash": "11387646210935365924"
+        },
+        {
+          "file": "www/svg/headset-sharp.svg",
+          "hash": "12204790595852518105"
+        },
+        {
+          "file": "www/svg/headset.svg",
+          "hash": "12827449065267319149"
+        },
+        {
+          "file": "www/svg/heart-circle-outline.svg",
+          "hash": "13778740032997125439"
+        },
+        {
+          "file": "www/svg/heart-circle-sharp.svg",
+          "hash": "15204286602361252578"
+        },
+        {
+          "file": "www/svg/heart-circle.svg",
+          "hash": "13241023486430873494"
+        },
+        {
+          "file": "www/svg/heart-dislike-circle-outline.svg",
+          "hash": "14379181168062111856"
+        },
+        {
+          "file": "www/svg/heart-dislike-circle-sharp.svg",
+          "hash": "18352752832564803898"
+        },
+        {
+          "file": "www/svg/heart-dislike-circle.svg",
+          "hash": "2585535264049999815"
+        },
+        {
+          "file": "www/svg/heart-dislike-outline.svg",
+          "hash": "6478196047709740735"
+        },
+        {
+          "file": "www/svg/heart-dislike-sharp.svg",
+          "hash": "7104356404576269441"
+        },
+        {
+          "file": "www/svg/heart-dislike.svg",
+          "hash": "17430879408161672145"
+        },
+        {
+          "file": "www/svg/heart-half-outline.svg",
+          "hash": "1590190652251976148"
+        },
+        {
+          "file": "www/svg/heart-half-sharp.svg",
+          "hash": "8562846110226013569"
+        },
+        {
+          "file": "www/svg/heart-half.svg",
+          "hash": "1590190652251976148"
+        },
+        {
+          "file": "www/svg/heart-outline.svg",
+          "hash": "10477873990476232149"
+        },
+        {
+          "file": "www/svg/heart-sharp.svg",
+          "hash": "11100633691500830585"
+        },
+        {
+          "file": "www/svg/heart.svg",
+          "hash": "3903549083409127764"
+        },
+        {
+          "file": "www/svg/help-buoy-outline.svg",
+          "hash": "15320134923842631583"
+        },
+        {
+          "file": "www/svg/help-buoy-sharp.svg",
+          "hash": "9057812556425832814"
+        },
+        {
+          "file": "www/svg/help-buoy.svg",
+          "hash": "6977253935723135856"
+        },
+        {
+          "file": "www/svg/help-circle-outline.svg",
+          "hash": "1660092572350528530"
+        },
+        {
+          "file": "www/svg/help-circle-sharp.svg",
+          "hash": "11820830841118385176"
+        },
+        {
+          "file": "www/svg/help-circle.svg",
+          "hash": "11087354253733686464"
+        },
+        {
+          "file": "www/svg/help-outline.svg",
+          "hash": "12086558131375065793"
+        },
+        {
+          "file": "www/svg/help-sharp.svg",
+          "hash": "7789481694637815746"
+        },
+        {
+          "file": "www/svg/help.svg",
+          "hash": "12086558131375065793"
+        },
+        {
+          "file": "www/svg/home-outline.svg",
+          "hash": "18204167967726233232"
+        },
+        {
+          "file": "www/svg/home-sharp.svg",
+          "hash": "14145116232179278174"
+        },
+        {
+          "file": "www/svg/home.svg",
+          "hash": "13968699846233205594"
+        },
+        {
+          "file": "www/svg/hourglass-outline.svg",
+          "hash": "17074770012294724559"
+        },
+        {
+          "file": "www/svg/hourglass-sharp.svg",
+          "hash": "7735057926929141036"
+        },
+        {
+          "file": "www/svg/hourglass.svg",
+          "hash": "4513779735819592738"
+        },
+        {
+          "file": "www/svg/ice-cream-outline.svg",
+          "hash": "8360655752377510108"
+        },
+        {
+          "file": "www/svg/ice-cream-sharp.svg",
+          "hash": "14593337870143176145"
+        },
+        {
+          "file": "www/svg/ice-cream.svg",
+          "hash": "14110213726196313051"
+        },
+        {
+          "file": "www/svg/id-card-outline.svg",
+          "hash": "15213413049518216642"
+        },
+        {
+          "file": "www/svg/id-card-sharp.svg",
+          "hash": "1201773772242566529"
+        },
+        {
+          "file": "www/svg/id-card.svg",
+          "hash": "680961664998011231"
+        },
+        {
+          "file": "www/svg/image-outline.svg",
+          "hash": "602005401619001789"
+        },
+        {
+          "file": "www/svg/image-sharp.svg",
+          "hash": "41022693877422854"
+        },
+        {
+          "file": "www/svg/image.svg",
+          "hash": "5419456795012672514"
+        },
+        {
+          "file": "www/svg/images-outline.svg",
+          "hash": "13691237522884729543"
+        },
+        {
+          "file": "www/svg/images-sharp.svg",
+          "hash": "10422576709539976122"
+        },
+        {
+          "file": "www/svg/images.svg",
+          "hash": "10721371543939744098"
+        },
+        {
+          "file": "www/svg/infinite-outline.svg",
+          "hash": "4508032887281955388"
+        },
+        {
+          "file": "www/svg/infinite-sharp.svg",
+          "hash": "10458329817934410398"
+        },
+        {
+          "file": "www/svg/infinite.svg",
+          "hash": "15690760968774875542"
+        },
+        {
+          "file": "www/svg/information-circle-outline.svg",
+          "hash": "5399545070078542582"
+        },
+        {
+          "file": "www/svg/information-circle-sharp.svg",
+          "hash": "3381747495059212847"
+        },
+        {
+          "file": "www/svg/information-circle.svg",
+          "hash": "3218491124726772990"
+        },
+        {
+          "file": "www/svg/information-outline.svg",
+          "hash": "14056277054610617157"
+        },
+        {
+          "file": "www/svg/information-sharp.svg",
+          "hash": "4251359676909842439"
+        },
+        {
+          "file": "www/svg/information.svg",
+          "hash": "14056277054610617157"
+        },
+        {
+          "file": "www/svg/invert-mode-outline.svg",
+          "hash": "9905083957104838873"
+        },
+        {
+          "file": "www/svg/invert-mode-sharp.svg",
+          "hash": "6276853835253116527"
+        },
+        {
+          "file": "www/svg/invert-mode.svg",
+          "hash": "3137937250418766901"
+        },
+        {
+          "file": "www/svg/journal-outline.svg",
+          "hash": "6798884473955562190"
+        },
+        {
+          "file": "www/svg/journal-sharp.svg",
+          "hash": "6556403657690724188"
+        },
+        {
+          "file": "www/svg/journal.svg",
+          "hash": "1490162348101832779"
+        },
+        {
+          "file": "www/svg/key-outline.svg",
+          "hash": "14623610074164286645"
+        },
+        {
+          "file": "www/svg/key-sharp.svg",
+          "hash": "3098544406719427066"
+        },
+        {
+          "file": "www/svg/key.svg",
+          "hash": "11571315544477158689"
+        },
+        {
+          "file": "www/svg/keypad-outline.svg",
+          "hash": "12865171195451350849"
+        },
+        {
+          "file": "www/svg/keypad-sharp.svg",
+          "hash": "1918977840018912669"
+        },
+        {
+          "file": "www/svg/keypad.svg",
+          "hash": "7765000351870799942"
+        },
+        {
+          "file": "www/svg/language-outline.svg",
+          "hash": "488337236682093989"
+        },
+        {
+          "file": "www/svg/language-sharp.svg",
+          "hash": "18286044385313050026"
+        },
+        {
+          "file": "www/svg/language.svg",
+          "hash": "8156944096421985301"
+        },
+        {
+          "file": "www/svg/laptop-outline.svg",
+          "hash": "8890111207619675032"
+        },
+        {
+          "file": "www/svg/laptop-sharp.svg",
+          "hash": "8040843995666214354"
+        },
+        {
+          "file": "www/svg/laptop.svg",
+          "hash": "6529894117643145474"
+        },
+        {
+          "file": "www/svg/layers-outline.svg",
+          "hash": "6872465722123958345"
+        },
+        {
+          "file": "www/svg/layers-sharp.svg",
+          "hash": "8777728324124313323"
+        },
+        {
+          "file": "www/svg/layers.svg",
+          "hash": "8783556907428376168"
+        },
+        {
+          "file": "www/svg/leaf-outline.svg",
+          "hash": "15049183894943028728"
+        },
+        {
+          "file": "www/svg/leaf-sharp.svg",
+          "hash": "16406327861480051552"
+        },
+        {
+          "file": "www/svg/leaf.svg",
+          "hash": "3885589186789096407"
+        },
+        {
+          "file": "www/svg/library-outline.svg",
+          "hash": "15101478212296341189"
+        },
+        {
+          "file": "www/svg/library-sharp.svg",
+          "hash": "17104466024237205693"
+        },
+        {
+          "file": "www/svg/library.svg",
+          "hash": "726224578654936431"
+        },
+        {
+          "file": "www/svg/link-outline.svg",
+          "hash": "1657001491965821328"
+        },
+        {
+          "file": "www/svg/link-sharp.svg",
+          "hash": "1068801203990187785"
+        },
+        {
+          "file": "www/svg/link.svg",
+          "hash": "9385808983812022042"
+        },
+        {
+          "file": "www/svg/list-circle-outline.svg",
+          "hash": "6401743732500108234"
+        },
+        {
+          "file": "www/svg/list-circle-sharp.svg",
+          "hash": "14462433309900679226"
+        },
+        {
+          "file": "www/svg/list-circle.svg",
+          "hash": "5854599640799613466"
+        },
+        {
+          "file": "www/svg/list-outline.svg",
+          "hash": "4344940320033885713"
+        },
+        {
+          "file": "www/svg/list-sharp.svg",
+          "hash": "9116008416575819866"
+        },
+        {
+          "file": "www/svg/list.svg",
+          "hash": "8419786107233033915"
+        },
+        {
+          "file": "www/svg/locate-outline.svg",
+          "hash": "13850797141300208123"
+        },
+        {
+          "file": "www/svg/locate-sharp.svg",
+          "hash": "3847766639107411201"
+        },
+        {
+          "file": "www/svg/locate.svg",
+          "hash": "12191690693647517574"
+        },
+        {
+          "file": "www/svg/location-outline.svg",
+          "hash": "1160009399263807528"
+        },
+        {
+          "file": "www/svg/location-sharp.svg",
+          "hash": "10407920233700429970"
+        },
+        {
+          "file": "www/svg/location.svg",
+          "hash": "11409103673698134341"
+        },
+        {
+          "file": "www/svg/lock-closed-outline.svg",
+          "hash": "4170154704151981342"
+        },
+        {
+          "file": "www/svg/lock-closed-sharp.svg",
+          "hash": "8472560056643108368"
+        },
+        {
+          "file": "www/svg/lock-closed.svg",
+          "hash": "11662327135773750826"
+        },
+        {
+          "file": "www/svg/lock-open-outline.svg",
+          "hash": "11816749944495101204"
+        },
+        {
+          "file": "www/svg/lock-open-sharp.svg",
+          "hash": "14554734161603888443"
+        },
+        {
+          "file": "www/svg/lock-open.svg",
+          "hash": "11355304259379881241"
+        },
+        {
+          "file": "www/svg/log-in-outline.svg",
+          "hash": "4022937581641865424"
+        },
+        {
+          "file": "www/svg/log-in-sharp.svg",
+          "hash": "13535305470143544729"
+        },
+        {
+          "file": "www/svg/log-in.svg",
+          "hash": "12772398249987325342"
+        },
+        {
+          "file": "www/svg/log-out-outline.svg",
+          "hash": "14021377950790968148"
+        },
+        {
+          "file": "www/svg/log-out-sharp.svg",
+          "hash": "13373398381284983630"
+        },
+        {
+          "file": "www/svg/log-out.svg",
+          "hash": "73429564112875644"
+        },
+        {
+          "file": "www/svg/logo-alipay.svg",
+          "hash": "13757145979392323166"
+        },
+        {
+          "file": "www/svg/logo-amazon.svg",
+          "hash": "3101638356982590968"
+        },
+        {
+          "file": "www/svg/logo-amplify.svg",
+          "hash": "478328253878083201"
+        },
+        {
+          "file": "www/svg/logo-android.svg",
+          "hash": "14801144193874664738"
+        },
+        {
+          "file": "www/svg/logo-angular.svg",
+          "hash": "14026498169724679459"
+        },
+        {
+          "file": "www/svg/logo-appflow.svg",
+          "hash": "15623774878228550810"
+        },
+        {
+          "file": "www/svg/logo-apple-appstore.svg",
+          "hash": "5019178284380971950"
+        },
+        {
+          "file": "www/svg/logo-apple-ar.svg",
+          "hash": "6372846618916771184"
+        },
+        {
+          "file": "www/svg/logo-apple.svg",
+          "hash": "2021007451088723930"
+        },
+        {
+          "file": "www/svg/logo-behance.svg",
+          "hash": "1533610103718258442"
+        },
+        {
+          "file": "www/svg/logo-bitbucket.svg",
+          "hash": "9004451011270103382"
+        },
+        {
+          "file": "www/svg/logo-bitcoin.svg",
+          "hash": "6296317939170585638"
+        },
+        {
+          "file": "www/svg/logo-buffer.svg",
+          "hash": "4679551011171014519"
+        },
+        {
+          "file": "www/svg/logo-capacitor.svg",
+          "hash": "2272179991054158108"
+        },
+        {
+          "file": "www/svg/logo-chrome.svg",
+          "hash": "8210705753825986454"
+        },
+        {
+          "file": "www/svg/logo-closed-captioning.svg",
+          "hash": "8317396318765950051"
+        },
+        {
+          "file": "www/svg/logo-codepen.svg",
+          "hash": "3259265117464914507"
+        },
+        {
+          "file": "www/svg/logo-css3.svg",
+          "hash": "2092521508198546474"
+        },
+        {
+          "file": "www/svg/logo-designernews.svg",
+          "hash": "9204693404578018744"
+        },
+        {
+          "file": "www/svg/logo-deviantart.svg",
+          "hash": "10705011516509014455"
+        },
+        {
+          "file": "www/svg/logo-discord.svg",
+          "hash": "11340293605007373294"
+        },
+        {
+          "file": "www/svg/logo-docker.svg",
+          "hash": "4660752008092123755"
+        },
+        {
+          "file": "www/svg/logo-dribbble.svg",
+          "hash": "15869797019973811351"
+        },
+        {
+          "file": "www/svg/logo-dropbox.svg",
+          "hash": "12449517652689673837"
+        },
+        {
+          "file": "www/svg/logo-edge.svg",
+          "hash": "16895870048061591419"
+        },
+        {
+          "file": "www/svg/logo-electron.svg",
+          "hash": "750404762981549695"
+        },
+        {
+          "file": "www/svg/logo-euro.svg",
+          "hash": "5389322829197179735"
+        },
+        {
+          "file": "www/svg/logo-facebook.svg",
+          "hash": "9211913483763936077"
+        },
+        {
+          "file": "www/svg/logo-figma.svg",
+          "hash": "14645441811534477675"
+        },
+        {
+          "file": "www/svg/logo-firebase.svg",
+          "hash": "7332172871549144020"
+        },
+        {
+          "file": "www/svg/logo-firefox.svg",
+          "hash": "13535632909726430236"
+        },
+        {
+          "file": "www/svg/logo-flickr.svg",
+          "hash": "3846274197947376304"
+        },
+        {
+          "file": "www/svg/logo-foursquare.svg",
+          "hash": "15375164498953838398"
+        },
+        {
+          "file": "www/svg/logo-github.svg",
+          "hash": "14448631050972595674"
+        },
+        {
+          "file": "www/svg/logo-gitlab.svg",
+          "hash": "10843215284606923044"
+        },
+        {
+          "file": "www/svg/logo-google-playstore.svg",
+          "hash": "9783333658094429156"
+        },
+        {
+          "file": "www/svg/logo-google.svg",
+          "hash": "8192326591061936987"
+        },
+        {
+          "file": "www/svg/logo-hackernews.svg",
+          "hash": "243880764883834151"
+        },
+        {
+          "file": "www/svg/logo-html5.svg",
+          "hash": "13154237054964793751"
+        },
+        {
+          "file": "www/svg/logo-instagram.svg",
+          "hash": "4134189702212525883"
+        },
+        {
+          "file": "www/svg/logo-ionic.svg",
+          "hash": "14173404326850062195"
+        },
+        {
+          "file": "www/svg/logo-ionitron.svg",
+          "hash": "1394926741796435383"
+        },
+        {
+          "file": "www/svg/logo-javascript.svg",
+          "hash": "17084520885700319008"
+        },
+        {
+          "file": "www/svg/logo-laravel.svg",
+          "hash": "4179997907388190013"
+        },
+        {
+          "file": "www/svg/logo-linkedin.svg",
+          "hash": "3730246675707823149"
+        },
+        {
+          "file": "www/svg/logo-markdown.svg",
+          "hash": "3999073361946917071"
+        },
+        {
+          "file": "www/svg/logo-mastodon.svg",
+          "hash": "18372362376130480695"
+        },
+        {
+          "file": "www/svg/logo-medium.svg",
+          "hash": "15092941175843946442"
+        },
+        {
+          "file": "www/svg/logo-microsoft.svg",
+          "hash": "1955126451143156790"
+        },
+        {
+          "file": "www/svg/logo-no-smoking.svg",
+          "hash": "16936201278477491896"
+        },
+        {
+          "file": "www/svg/logo-nodejs.svg",
+          "hash": "3039927732701782931"
+        },
+        {
+          "file": "www/svg/logo-npm.svg",
+          "hash": "2745073893913726709"
+        },
+        {
+          "file": "www/svg/logo-octocat.svg",
+          "hash": "6533701689802583218"
+        },
+        {
+          "file": "www/svg/logo-paypal.svg",
+          "hash": "14821630974095319956"
+        },
+        {
+          "file": "www/svg/logo-pinterest.svg",
+          "hash": "11387956525073769933"
+        },
+        {
+          "file": "www/svg/logo-playstation.svg",
+          "hash": "6101822467030808525"
+        },
+        {
+          "file": "www/svg/logo-pwa.svg",
+          "hash": "4492636296393444906"
+        },
+        {
+          "file": "www/svg/logo-python.svg",
+          "hash": "4679978787341664713"
+        },
+        {
+          "file": "www/svg/logo-react.svg",
+          "hash": "5596651582766741129"
+        },
+        {
+          "file": "www/svg/logo-reddit.svg",
+          "hash": "8791668020372778623"
+        },
+        {
+          "file": "www/svg/logo-rss.svg",
+          "hash": "2707886740008772218"
+        },
+        {
+          "file": "www/svg/logo-sass.svg",
+          "hash": "10560349565654966288"
+        },
+        {
+          "file": "www/svg/logo-skype.svg",
+          "hash": "8713587677955682413"
+        },
+        {
+          "file": "www/svg/logo-slack.svg",
+          "hash": "14379172669143412720"
+        },
+        {
+          "file": "www/svg/logo-snapchat.svg",
+          "hash": "1562195009860335359"
+        },
+        {
+          "file": "www/svg/logo-soundcloud.svg",
+          "hash": "7010305756349692616"
+        },
+        {
+          "file": "www/svg/logo-stackoverflow.svg",
+          "hash": "4532817893737425471"
+        },
+        {
+          "file": "www/svg/logo-steam.svg",
+          "hash": "1471886647575428100"
+        },
+        {
+          "file": "www/svg/logo-stencil.svg",
+          "hash": "1192725111528922002"
+        },
+        {
+          "file": "www/svg/logo-tableau.svg",
+          "hash": "10201047017299841829"
+        },
+        {
+          "file": "www/svg/logo-threads.svg",
+          "hash": "17271929415154051356"
+        },
+        {
+          "file": "www/svg/logo-tiktok.svg",
+          "hash": "2567758626193949502"
+        },
+        {
+          "file": "www/svg/logo-trapeze.svg",
+          "hash": "866787645172441640"
+        },
+        {
+          "file": "www/svg/logo-tumblr.svg",
+          "hash": "14233123772362372828"
+        },
+        {
+          "file": "www/svg/logo-tux.svg",
+          "hash": "15194218381780880383"
+        },
+        {
+          "file": "www/svg/logo-twitch.svg",
+          "hash": "12298172901188028062"
+        },
+        {
+          "file": "www/svg/logo-twitter.svg",
+          "hash": "17092163659506602580"
+        },
+        {
+          "file": "www/svg/logo-usd.svg",
+          "hash": "8836030242543197405"
+        },
+        {
+          "file": "www/svg/logo-venmo.svg",
+          "hash": "18088270515247498151"
+        },
+        {
+          "file": "www/svg/logo-vercel.svg",
+          "hash": "7293971066280742965"
+        },
+        {
+          "file": "www/svg/logo-vimeo.svg",
+          "hash": "2648034576670336646"
+        },
+        {
+          "file": "www/svg/logo-vk.svg",
+          "hash": "5658133046708336229"
+        },
+        {
+          "file": "www/svg/logo-vue.svg",
+          "hash": "3086463540927328564"
+        },
+        {
+          "file": "www/svg/logo-web-component.svg",
+          "hash": "2807159471511823260"
+        },
+        {
+          "file": "www/svg/logo-wechat.svg",
+          "hash": "8400919971061558107"
+        },
+        {
+          "file": "www/svg/logo-whatsapp.svg",
+          "hash": "1610516973772512442"
+        },
+        {
+          "file": "www/svg/logo-windows.svg",
+          "hash": "11844308832257822004"
+        },
+        {
+          "file": "www/svg/logo-wordpress.svg",
+          "hash": "1832392918424985976"
+        },
+        {
+          "file": "www/svg/logo-x.svg",
+          "hash": "4578079190286730325"
+        },
+        {
+          "file": "www/svg/logo-xbox.svg",
+          "hash": "13898497071752305330"
+        },
+        {
+          "file": "www/svg/logo-xing.svg",
+          "hash": "8354751809806987207"
+        },
+        {
+          "file": "www/svg/logo-yahoo.svg",
+          "hash": "16542963537687209410"
+        },
+        {
+          "file": "www/svg/logo-yen.svg",
+          "hash": "17755677668810962120"
+        },
+        {
+          "file": "www/svg/logo-youtube.svg",
+          "hash": "2787233559361867482"
+        },
+        {
+          "file": "www/svg/magnet-outline.svg",
+          "hash": "13215773836670683747"
+        },
+        {
+          "file": "www/svg/magnet-sharp.svg",
+          "hash": "12108539645667963151"
+        },
+        {
+          "file": "www/svg/magnet.svg",
+          "hash": "18350847432368943750"
+        },
+        {
+          "file": "www/svg/mail-open-outline.svg",
+          "hash": "3074008033031912352"
+        },
+        {
+          "file": "www/svg/mail-open-sharp.svg",
+          "hash": "5019718993885121895"
+        },
+        {
+          "file": "www/svg/mail-open.svg",
+          "hash": "15004010758422336929"
+        },
+        {
+          "file": "www/svg/mail-outline.svg",
+          "hash": "12072884099063965552"
+        },
+        {
+          "file": "www/svg/mail-sharp.svg",
+          "hash": "18380879756891872066"
+        },
+        {
+          "file": "www/svg/mail-unread-outline.svg",
+          "hash": "14266506742810382657"
+        },
+        {
+          "file": "www/svg/mail-unread-sharp.svg",
+          "hash": "7861714830693143006"
+        },
+        {
+          "file": "www/svg/mail-unread.svg",
+          "hash": "12604234919166477245"
+        },
+        {
+          "file": "www/svg/mail.svg",
+          "hash": "16282379112336695250"
+        },
+        {
+          "file": "www/svg/male-female-outline.svg",
+          "hash": "9680299830540805552"
+        },
+        {
+          "file": "www/svg/male-female-sharp.svg",
+          "hash": "6216748529745110032"
+        },
+        {
+          "file": "www/svg/male-female.svg",
+          "hash": "11044814058629091073"
+        },
+        {
+          "file": "www/svg/male-outline.svg",
+          "hash": "2722778195151096361"
+        },
+        {
+          "file": "www/svg/male-sharp.svg",
+          "hash": "14724556147436731829"
+        },
+        {
+          "file": "www/svg/male.svg",
+          "hash": "8655772030301894654"
+        },
+        {
+          "file": "www/svg/man-outline.svg",
+          "hash": "6565483659873027999"
+        },
+        {
+          "file": "www/svg/man-sharp.svg",
+          "hash": "7809133475121335505"
+        },
+        {
+          "file": "www/svg/man.svg",
+          "hash": "1543476061303321066"
+        },
+        {
+          "file": "www/svg/map-outline.svg",
+          "hash": "5801384357704278390"
+        },
+        {
+          "file": "www/svg/map-sharp.svg",
+          "hash": "18400864811097623036"
+        },
+        {
+          "file": "www/svg/map.svg",
+          "hash": "14491721536125473166"
+        },
+        {
+          "file": "www/svg/medal-outline.svg",
+          "hash": "11558562370832881960"
+        },
+        {
+          "file": "www/svg/medal-sharp.svg",
+          "hash": "9216837192992324698"
+        },
+        {
+          "file": "www/svg/medal.svg",
+          "hash": "18083815439459839987"
+        },
+        {
+          "file": "www/svg/medical-outline.svg",
+          "hash": "12335682584188187699"
+        },
+        {
+          "file": "www/svg/medical-sharp.svg",
+          "hash": "8005556896662398449"
+        },
+        {
+          "file": "www/svg/medical.svg",
+          "hash": "9542237276364356772"
+        },
+        {
+          "file": "www/svg/medkit-outline.svg",
+          "hash": "677243564962365232"
+        },
+        {
+          "file": "www/svg/medkit-sharp.svg",
+          "hash": "8178174629499046295"
+        },
+        {
+          "file": "www/svg/medkit.svg",
+          "hash": "14242348024673184870"
+        },
+        {
+          "file": "www/svg/megaphone-outline.svg",
+          "hash": "13486784875349278873"
+        },
+        {
+          "file": "www/svg/megaphone-sharp.svg",
+          "hash": "3236635819835928704"
+        },
+        {
+          "file": "www/svg/megaphone.svg",
+          "hash": "9662236328896284094"
+        },
+        {
+          "file": "www/svg/menu-outline.svg",
+          "hash": "976030659680954756"
+        },
+        {
+          "file": "www/svg/menu-sharp.svg",
+          "hash": "5514597418645761621"
+        },
+        {
+          "file": "www/svg/menu.svg",
+          "hash": "12853757005378303370"
+        },
+        {
+          "file": "www/svg/mic-circle-outline.svg",
+          "hash": "6827481155926701679"
+        },
+        {
+          "file": "www/svg/mic-circle-sharp.svg",
+          "hash": "16264903995392599366"
+        },
+        {
+          "file": "www/svg/mic-circle.svg",
+          "hash": "3761050794269303487"
+        },
+        {
+          "file": "www/svg/mic-off-circle-outline.svg",
+          "hash": "11462278056386899878"
+        },
+        {
+          "file": "www/svg/mic-off-circle-sharp.svg",
+          "hash": "16781926838209389796"
+        },
+        {
+          "file": "www/svg/mic-off-circle.svg",
+          "hash": "18297261918083009069"
+        },
+        {
+          "file": "www/svg/mic-off-outline.svg",
+          "hash": "4904965894568953111"
+        },
+        {
+          "file": "www/svg/mic-off-sharp.svg",
+          "hash": "7228946093026099604"
+        },
+        {
+          "file": "www/svg/mic-off.svg",
+          "hash": "9371611852779386040"
+        },
+        {
+          "file": "www/svg/mic-outline.svg",
+          "hash": "12831715393693875429"
+        },
+        {
+          "file": "www/svg/mic-sharp.svg",
+          "hash": "7516765820747062054"
+        },
+        {
+          "file": "www/svg/mic.svg",
+          "hash": "9526884686431708436"
+        },
+        {
+          "file": "www/svg/moon-outline.svg",
+          "hash": "15656014621913233924"
+        },
+        {
+          "file": "www/svg/moon-sharp.svg",
+          "hash": "6426573517152634680"
+        },
+        {
+          "file": "www/svg/moon.svg",
+          "hash": "14437650213909049730"
+        },
+        {
+          "file": "www/svg/move-outline.svg",
+          "hash": "9343354111619164577"
+        },
+        {
+          "file": "www/svg/move-sharp.svg",
+          "hash": "12370878734924235556"
+        },
+        {
+          "file": "www/svg/move.svg",
+          "hash": "9343354111619164577"
+        },
+        {
+          "file": "www/svg/musical-note-outline.svg",
+          "hash": "6664570937683823157"
+        },
+        {
+          "file": "www/svg/musical-note-sharp.svg",
+          "hash": "16848222380231742274"
+        },
+        {
+          "file": "www/svg/musical-note.svg",
+          "hash": "7671792390625227228"
+        },
+        {
+          "file": "www/svg/musical-notes-outline.svg",
+          "hash": "1090165791357465884"
+        },
+        {
+          "file": "www/svg/musical-notes-sharp.svg",
+          "hash": "9261798695043596067"
+        },
+        {
+          "file": "www/svg/musical-notes.svg",
+          "hash": "11327694938823220044"
+        },
+        {
+          "file": "www/svg/navigate-circle-outline.svg",
+          "hash": "345770645550960137"
+        },
+        {
+          "file": "www/svg/navigate-circle-sharp.svg",
+          "hash": "17192639249273733720"
+        },
+        {
+          "file": "www/svg/navigate-circle.svg",
+          "hash": "10159392949060499355"
+        },
+        {
+          "file": "www/svg/navigate-outline.svg",
+          "hash": "7281735774490189012"
+        },
+        {
+          "file": "www/svg/navigate-sharp.svg",
+          "hash": "9099546765549251610"
+        },
+        {
+          "file": "www/svg/navigate.svg",
+          "hash": "14352099347211233391"
+        },
+        {
+          "file": "www/svg/newspaper-outline.svg",
+          "hash": "14258788373678944880"
+        },
+        {
+          "file": "www/svg/newspaper-sharp.svg",
+          "hash": "13901410390561302389"
+        },
+        {
+          "file": "www/svg/newspaper.svg",
+          "hash": "2143275462139794054"
+        },
+        {
+          "file": "www/svg/notifications-circle-outline.svg",
+          "hash": "13105871261835504843"
+        },
+        {
+          "file": "www/svg/notifications-circle-sharp.svg",
+          "hash": "10574868606360969995"
+        },
+        {
+          "file": "www/svg/notifications-circle.svg",
+          "hash": "13625289112549938816"
+        },
+        {
+          "file": "www/svg/notifications-off-circle-outline.svg",
+          "hash": "3017431467915807335"
+        },
+        {
+          "file": "www/svg/notifications-off-circle-sharp.svg",
+          "hash": "14081493380702210420"
+        },
+        {
+          "file": "www/svg/notifications-off-circle.svg",
+          "hash": "3857236080273471212"
+        },
+        {
+          "file": "www/svg/notifications-off-outline.svg",
+          "hash": "1181472295269874406"
+        },
+        {
+          "file": "www/svg/notifications-off-sharp.svg",
+          "hash": "14346952395700947315"
+        },
+        {
+          "file": "www/svg/notifications-off.svg",
+          "hash": "9254002652861333243"
+        },
+        {
+          "file": "www/svg/notifications-outline.svg",
+          "hash": "2830779213501295590"
+        },
+        {
+          "file": "www/svg/notifications-sharp.svg",
+          "hash": "15550325404413252689"
+        },
+        {
+          "file": "www/svg/notifications.svg",
+          "hash": "6808249030158711003"
+        },
+        {
+          "file": "www/svg/nuclear-outline.svg",
+          "hash": "2672115246532338556"
+        },
+        {
+          "file": "www/svg/nuclear-sharp.svg",
+          "hash": "14118791717092074867"
+        },
+        {
+          "file": "www/svg/nuclear.svg",
+          "hash": "15397259046823747064"
+        },
+        {
+          "file": "www/svg/nutrition-outline.svg",
+          "hash": "2715782860135406212"
+        },
+        {
+          "file": "www/svg/nutrition-sharp.svg",
+          "hash": "15006916658087428441"
+        },
+        {
+          "file": "www/svg/nutrition.svg",
+          "hash": "8110605734277263733"
+        },
+        {
+          "file": "www/svg/open-outline.svg",
+          "hash": "13218559571425591731"
+        },
+        {
+          "file": "www/svg/open-sharp.svg",
+          "hash": "8540465110646297922"
+        },
+        {
+          "file": "www/svg/open.svg",
+          "hash": "8287821923192462371"
+        },
+        {
+          "file": "www/svg/options-outline.svg",
+          "hash": "8188953504289654874"
+        },
+        {
+          "file": "www/svg/options-sharp.svg",
+          "hash": "10369483153785010870"
+        },
+        {
+          "file": "www/svg/options.svg",
+          "hash": "893755562768461090"
+        },
+        {
+          "file": "www/svg/paper-plane-outline.svg",
+          "hash": "13179919495617278822"
+        },
+        {
+          "file": "www/svg/paper-plane-sharp.svg",
+          "hash": "17840932800722910733"
+        },
+        {
+          "file": "www/svg/paper-plane.svg",
+          "hash": "12988750734420118615"
+        },
+        {
+          "file": "www/svg/partly-sunny-outline.svg",
+          "hash": "10860982181007096269"
+        },
+        {
+          "file": "www/svg/partly-sunny-sharp.svg",
+          "hash": "9147713249652433849"
+        },
+        {
+          "file": "www/svg/partly-sunny.svg",
+          "hash": "18151066796493468547"
+        },
+        {
+          "file": "www/svg/pause-circle-outline.svg",
+          "hash": "4849224594682628409"
+        },
+        {
+          "file": "www/svg/pause-circle-sharp.svg",
+          "hash": "7002473150418064573"
+        },
+        {
+          "file": "www/svg/pause-circle.svg",
+          "hash": "16478632970670462619"
+        },
+        {
+          "file": "www/svg/pause-outline.svg",
+          "hash": "2028384857628375119"
+        },
+        {
+          "file": "www/svg/pause-sharp.svg",
+          "hash": "12412698382720217699"
+        },
+        {
+          "file": "www/svg/pause.svg",
+          "hash": "10849381860421988312"
+        },
+        {
+          "file": "www/svg/paw-outline.svg",
+          "hash": "1126072549566192491"
+        },
+        {
+          "file": "www/svg/paw-sharp.svg",
+          "hash": "14605632519251325650"
+        },
+        {
+          "file": "www/svg/paw.svg",
+          "hash": "1294221737177073039"
+        },
+        {
+          "file": "www/svg/pencil-outline.svg",
+          "hash": "15483268046817364828"
+        },
+        {
+          "file": "www/svg/pencil-sharp.svg",
+          "hash": "1878057277285156975"
+        },
+        {
+          "file": "www/svg/pencil.svg",
+          "hash": "6036926121005159260"
+        },
+        {
+          "file": "www/svg/people-circle-outline.svg",
+          "hash": "7295597969562324598"
+        },
+        {
+          "file": "www/svg/people-circle-sharp.svg",
+          "hash": "15434911342516482986"
+        },
+        {
+          "file": "www/svg/people-circle.svg",
+          "hash": "32002945844832939"
+        },
+        {
+          "file": "www/svg/people-outline.svg",
+          "hash": "14955550634057919941"
+        },
+        {
+          "file": "www/svg/people-sharp.svg",
+          "hash": "11971980931887326915"
+        },
+        {
+          "file": "www/svg/people.svg",
+          "hash": "4418509282500096490"
+        },
+        {
+          "file": "www/svg/person-add-outline.svg",
+          "hash": "5027089337651398102"
+        },
+        {
+          "file": "www/svg/person-add-sharp.svg",
+          "hash": "12671298603886785669"
+        },
+        {
+          "file": "www/svg/person-add.svg",
+          "hash": "9410544876566456198"
+        },
+        {
+          "file": "www/svg/person-circle-outline.svg",
+          "hash": "5488260790263763437"
+        },
+        {
+          "file": "www/svg/person-circle-sharp.svg",
+          "hash": "15577823057364210399"
+        },
+        {
+          "file": "www/svg/person-circle.svg",
+          "hash": "11583541984979047113"
+        },
+        {
+          "file": "www/svg/person-outline.svg",
+          "hash": "10379611709033784151"
+        },
+        {
+          "file": "www/svg/person-remove-outline.svg",
+          "hash": "11505887023690123088"
+        },
+        {
+          "file": "www/svg/person-remove-sharp.svg",
+          "hash": "740523099033778390"
+        },
+        {
+          "file": "www/svg/person-remove.svg",
+          "hash": "5103479523510316733"
+        },
+        {
+          "file": "www/svg/person-sharp.svg",
+          "hash": "10684566682317052"
+        },
+        {
+          "file": "www/svg/person.svg",
+          "hash": "5456918862005554865"
+        },
+        {
+          "file": "www/svg/phone-landscape-outline.svg",
+          "hash": "4389208323708234169"
+        },
+        {
+          "file": "www/svg/phone-landscape-sharp.svg",
+          "hash": "6303619740536321366"
+        },
+        {
+          "file": "www/svg/phone-landscape.svg",
+          "hash": "6781296148311462841"
+        },
+        {
+          "file": "www/svg/phone-portrait-outline.svg",
+          "hash": "6539867810938075560"
+        },
+        {
+          "file": "www/svg/phone-portrait-sharp.svg",
+          "hash": "13013273144397767602"
+        },
+        {
+          "file": "www/svg/phone-portrait.svg",
+          "hash": "15083173101689194944"
+        },
+        {
+          "file": "www/svg/pie-chart-outline.svg",
+          "hash": "9155464717032552000"
+        },
+        {
+          "file": "www/svg/pie-chart-sharp.svg",
+          "hash": "2101034489409732226"
+        },
+        {
+          "file": "www/svg/pie-chart.svg",
+          "hash": "1594281195000498328"
+        },
+        {
+          "file": "www/svg/pin-outline.svg",
+          "hash": "18127450122177029478"
+        },
+        {
+          "file": "www/svg/pin-sharp.svg",
+          "hash": "15073327336962215869"
+        },
+        {
+          "file": "www/svg/pin.svg",
+          "hash": "1678430381381197667"
+        },
+        {
+          "file": "www/svg/pint-outline.svg",
+          "hash": "600977539131022702"
+        },
+        {
+          "file": "www/svg/pint-sharp.svg",
+          "hash": "1439441855752829078"
+        },
+        {
+          "file": "www/svg/pint.svg",
+          "hash": "12580337997902726548"
+        },
+        {
+          "file": "www/svg/pizza-outline.svg",
+          "hash": "7957866144305182019"
+        },
+        {
+          "file": "www/svg/pizza-sharp.svg",
+          "hash": "1445625087443899424"
+        },
+        {
+          "file": "www/svg/pizza.svg",
+          "hash": "14853010891302441388"
+        },
+        {
+          "file": "www/svg/planet-outline.svg",
+          "hash": "8479246457216609084"
+        },
+        {
+          "file": "www/svg/planet-sharp.svg",
+          "hash": "13037914577362139162"
+        },
+        {
+          "file": "www/svg/planet.svg",
+          "hash": "15500689489745634568"
+        },
+        {
+          "file": "www/svg/play-back-circle-outline.svg",
+          "hash": "5478269447285253115"
+        },
+        {
+          "file": "www/svg/play-back-circle-sharp.svg",
+          "hash": "15994452424700365104"
+        },
+        {
+          "file": "www/svg/play-back-circle.svg",
+          "hash": "12307596170869703751"
+        },
+        {
+          "file": "www/svg/play-back-outline.svg",
+          "hash": "14132827466772001045"
+        },
+        {
+          "file": "www/svg/play-back-sharp.svg",
+          "hash": "14611136554330659820"
+        },
+        {
+          "file": "www/svg/play-back.svg",
+          "hash": "12674572312858822538"
+        },
+        {
+          "file": "www/svg/play-circle-outline.svg",
+          "hash": "18441725788954227311"
+        },
+        {
+          "file": "www/svg/play-circle-sharp.svg",
+          "hash": "2398398147350570148"
+        },
+        {
+          "file": "www/svg/play-circle.svg",
+          "hash": "4308819837778939418"
+        },
+        {
+          "file": "www/svg/play-forward-circle-outline.svg",
+          "hash": "10054781228282679428"
+        },
+        {
+          "file": "www/svg/play-forward-circle-sharp.svg",
+          "hash": "3196624496282320060"
+        },
+        {
+          "file": "www/svg/play-forward-circle.svg",
+          "hash": "14821970779978445917"
+        },
+        {
+          "file": "www/svg/play-forward-outline.svg",
+          "hash": "10961286889667096250"
+        },
+        {
+          "file": "www/svg/play-forward-sharp.svg",
+          "hash": "13092031611384751758"
+        },
+        {
+          "file": "www/svg/play-forward.svg",
+          "hash": "10051118264708465331"
+        },
+        {
+          "file": "www/svg/play-outline.svg",
+          "hash": "9324088652575590048"
+        },
+        {
+          "file": "www/svg/play-sharp.svg",
+          "hash": "16913430907122565128"
+        },
+        {
+          "file": "www/svg/play-skip-back-circle-outline.svg",
+          "hash": "47474816267137895"
+        },
+        {
+          "file": "www/svg/play-skip-back-circle-sharp.svg",
+          "hash": "9133667205419505391"
+        },
+        {
+          "file": "www/svg/play-skip-back-circle.svg",
+          "hash": "10935994486958138185"
+        },
+        {
+          "file": "www/svg/play-skip-back-outline.svg",
+          "hash": "17490578473333049656"
+        },
+        {
+          "file": "www/svg/play-skip-back-sharp.svg",
+          "hash": "172289954417926038"
+        },
+        {
+          "file": "www/svg/play-skip-back.svg",
+          "hash": "15791596818837048453"
+        },
+        {
+          "file": "www/svg/play-skip-forward-circle-outline.svg",
+          "hash": "9792391835475972638"
+        },
+        {
+          "file": "www/svg/play-skip-forward-circle-sharp.svg",
+          "hash": "8900838342128819819"
+        },
+        {
+          "file": "www/svg/play-skip-forward-circle.svg",
+          "hash": "8866748559817119204"
+        },
+        {
+          "file": "www/svg/play-skip-forward-outline.svg",
+          "hash": "9577667709726353601"
+        },
+        {
+          "file": "www/svg/play-skip-forward-sharp.svg",
+          "hash": "15293524346191066086"
+        },
+        {
+          "file": "www/svg/play-skip-forward.svg",
+          "hash": "10455584737921057818"
+        },
+        {
+          "file": "www/svg/play.svg",
+          "hash": "13327491787714080544"
+        },
+        {
+          "file": "www/svg/podium-outline.svg",
+          "hash": "8383146085632226641"
+        },
+        {
+          "file": "www/svg/podium-sharp.svg",
+          "hash": "18277913170973427131"
+        },
+        {
+          "file": "www/svg/podium.svg",
+          "hash": "4651726050753670496"
+        },
+        {
+          "file": "www/svg/power-outline.svg",
+          "hash": "17875339819861763582"
+        },
+        {
+          "file": "www/svg/power-sharp.svg",
+          "hash": "4236294596729481371"
+        },
+        {
+          "file": "www/svg/power.svg",
+          "hash": "9537573149797109621"
+        },
+        {
+          "file": "www/svg/pricetag-outline.svg",
+          "hash": "3987554284029357449"
+        },
+        {
+          "file": "www/svg/pricetag-sharp.svg",
+          "hash": "11947047190720808868"
+        },
+        {
+          "file": "www/svg/pricetag.svg",
+          "hash": "12868570152461173949"
+        },
+        {
+          "file": "www/svg/pricetags-outline.svg",
+          "hash": "7836896533426430188"
+        },
+        {
+          "file": "www/svg/pricetags-sharp.svg",
+          "hash": "7470748087493216279"
+        },
+        {
+          "file": "www/svg/pricetags.svg",
+          "hash": "8934975567462732333"
+        },
+        {
+          "file": "www/svg/print-outline.svg",
+          "hash": "865911866102278312"
+        },
+        {
+          "file": "www/svg/print-sharp.svg",
+          "hash": "7588755269569180181"
+        },
+        {
+          "file": "www/svg/print.svg",
+          "hash": "11961531893344854736"
+        },
+        {
+          "file": "www/svg/prism-outline.svg",
+          "hash": "7308167266434074654"
+        },
+        {
+          "file": "www/svg/prism-sharp.svg",
+          "hash": "15041073286047443210"
+        },
+        {
+          "file": "www/svg/prism.svg",
+          "hash": "11047786843169682059"
+        },
+        {
+          "file": "www/svg/pulse-outline.svg",
+          "hash": "18197597505377010421"
+        },
+        {
+          "file": "www/svg/pulse-sharp.svg",
+          "hash": "12194717194718207084"
+        },
+        {
+          "file": "www/svg/pulse.svg",
+          "hash": "4588793448238366855"
+        },
+        {
+          "file": "www/svg/push-outline.svg",
+          "hash": "50509017973630001"
+        },
+        {
+          "file": "www/svg/push-sharp.svg",
+          "hash": "4832247521593248972"
+        },
+        {
+          "file": "www/svg/push.svg",
+          "hash": "16376456993666660082"
+        },
+        {
+          "file": "www/svg/qr-code-outline.svg",
+          "hash": "5983613835575815465"
+        },
+        {
+          "file": "www/svg/qr-code-sharp.svg",
+          "hash": "4527797974958580945"
+        },
+        {
+          "file": "www/svg/qr-code.svg",
+          "hash": "7572419472284517431"
+        },
+        {
+          "file": "www/svg/radio-button-off-outline.svg",
+          "hash": "12837553823696369566"
+        },
+        {
+          "file": "www/svg/radio-button-off-sharp.svg",
+          "hash": "12837553823696369566"
+        },
+        {
+          "file": "www/svg/radio-button-off.svg",
+          "hash": "12837553823696369566"
+        },
+        {
+          "file": "www/svg/radio-button-on-outline.svg",
+          "hash": "11982003859868656554"
+        },
+        {
+          "file": "www/svg/radio-button-on-sharp.svg",
+          "hash": "11982003859868656554"
+        },
+        {
+          "file": "www/svg/radio-button-on.svg",
+          "hash": "11982003859868656554"
+        },
+        {
+          "file": "www/svg/radio-outline.svg",
+          "hash": "12671914118707771442"
+        },
+        {
+          "file": "www/svg/radio-sharp.svg",
+          "hash": "13842146733944251751"
+        },
+        {
+          "file": "www/svg/radio.svg",
+          "hash": "8463949302242629269"
+        },
+        {
+          "file": "www/svg/rainy-outline.svg",
+          "hash": "11530967049590775239"
+        },
+        {
+          "file": "www/svg/rainy-sharp.svg",
+          "hash": "2955601661967420904"
+        },
+        {
+          "file": "www/svg/rainy.svg",
+          "hash": "7484232834796549165"
+        },
+        {
+          "file": "www/svg/reader-outline.svg",
+          "hash": "10305650087713843888"
+        },
+        {
+          "file": "www/svg/reader-sharp.svg",
+          "hash": "4647189296412564247"
+        },
+        {
+          "file": "www/svg/reader.svg",
+          "hash": "10158778738097681197"
+        },
+        {
+          "file": "www/svg/receipt-outline.svg",
+          "hash": "9332461477370787293"
+        },
+        {
+          "file": "www/svg/receipt-sharp.svg",
+          "hash": "14997471841787682611"
+        },
+        {
+          "file": "www/svg/receipt.svg",
+          "hash": "13126160776191824119"
+        },
+        {
+          "file": "www/svg/recording-outline.svg",
+          "hash": "7014383832090274662"
+        },
+        {
+          "file": "www/svg/recording-sharp.svg",
+          "hash": "11545851879731552249"
+        },
+        {
+          "file": "www/svg/recording.svg",
+          "hash": "13687469963719496183"
+        },
+        {
+          "file": "www/svg/refresh-circle-outline.svg",
+          "hash": "522612161055326622"
+        },
+        {
+          "file": "www/svg/refresh-circle-sharp.svg",
+          "hash": "16624826293072924872"
+        },
+        {
+          "file": "www/svg/refresh-circle.svg",
+          "hash": "15596680170371913813"
+        },
+        {
+          "file": "www/svg/refresh-outline.svg",
+          "hash": "6906023658591962631"
+        },
+        {
+          "file": "www/svg/refresh-sharp.svg",
+          "hash": "14313644166351672782"
+        },
+        {
+          "file": "www/svg/refresh.svg",
+          "hash": "6906023658591962631"
+        },
+        {
+          "file": "www/svg/reload-circle-outline.svg",
+          "hash": "6029421302757212141"
+        },
+        {
+          "file": "www/svg/reload-circle-sharp.svg",
+          "hash": "8825716901395939016"
+        },
+        {
+          "file": "www/svg/reload-circle.svg",
+          "hash": "4152418416529672748"
+        },
+        {
+          "file": "www/svg/reload-outline.svg",
+          "hash": "15564490836521656119"
+        },
+        {
+          "file": "www/svg/reload-sharp.svg",
+          "hash": "9537295269534177835"
+        },
+        {
+          "file": "www/svg/reload.svg",
+          "hash": "15564490836521656119"
+        },
+        {
+          "file": "www/svg/remove-circle-outline.svg",
+          "hash": "17466539711534363678"
+        },
+        {
+          "file": "www/svg/remove-circle-sharp.svg",
+          "hash": "1472826634768942080"
+        },
+        {
+          "file": "www/svg/remove-circle.svg",
+          "hash": "11974399944012727299"
+        },
+        {
+          "file": "www/svg/remove-outline.svg",
+          "hash": "14020215298140918222"
+        },
+        {
+          "file": "www/svg/remove-sharp.svg",
+          "hash": "6964246321379569974"
+        },
+        {
+          "file": "www/svg/remove.svg",
+          "hash": "14020215298140918222"
+        },
+        {
+          "file": "www/svg/reorder-four-outline.svg",
+          "hash": "11245702704633289650"
+        },
+        {
+          "file": "www/svg/reorder-four-sharp.svg",
+          "hash": "16541641099639599819"
+        },
+        {
+          "file": "www/svg/reorder-four.svg",
+          "hash": "11139553659778170529"
+        },
+        {
+          "file": "www/svg/reorder-three-outline.svg",
+          "hash": "18362508791739679792"
+        },
+        {
+          "file": "www/svg/reorder-three-sharp.svg",
+          "hash": "10248292705608594849"
+        },
+        {
+          "file": "www/svg/reorder-three.svg",
+          "hash": "10901381132933588880"
+        },
+        {
+          "file": "www/svg/reorder-two-outline.svg",
+          "hash": "4058300871609502470"
+        },
+        {
+          "file": "www/svg/reorder-two-sharp.svg",
+          "hash": "17236292845607286471"
+        },
+        {
+          "file": "www/svg/reorder-two.svg",
+          "hash": "2611240492136401455"
+        },
+        {
+          "file": "www/svg/repeat-outline.svg",
+          "hash": "7077179153805589703"
+        },
+        {
+          "file": "www/svg/repeat-sharp.svg",
+          "hash": "15479240801230133972"
+        },
+        {
+          "file": "www/svg/repeat.svg",
+          "hash": "7077179153805589703"
+        },
+        {
+          "file": "www/svg/resize-outline.svg",
+          "hash": "12220473168609549739"
+        },
+        {
+          "file": "www/svg/resize-sharp.svg",
+          "hash": "896186441511839552"
+        },
+        {
+          "file": "www/svg/resize.svg",
+          "hash": "12220473168609549739"
+        },
+        {
+          "file": "www/svg/restaurant-outline.svg",
+          "hash": "10120812638174165515"
+        },
+        {
+          "file": "www/svg/restaurant-sharp.svg",
+          "hash": "4305027455332501562"
+        },
+        {
+          "file": "www/svg/restaurant.svg",
+          "hash": "17995540474468065696"
+        },
+        {
+          "file": "www/svg/return-down-back-outline.svg",
+          "hash": "14661784195520040537"
+        },
+        {
+          "file": "www/svg/return-down-back-sharp.svg",
+          "hash": "529799175752632884"
+        },
+        {
+          "file": "www/svg/return-down-back.svg",
+          "hash": "14661784195520040537"
+        },
+        {
+          "file": "www/svg/return-down-forward-outline.svg",
+          "hash": "5572714857990732826"
+        },
+        {
+          "file": "www/svg/return-down-forward-sharp.svg",
+          "hash": "981604451340432740"
+        },
+        {
+          "file": "www/svg/return-down-forward.svg",
+          "hash": "5572714857990732826"
+        },
+        {
+          "file": "www/svg/return-up-back-outline.svg",
+          "hash": "2624530301823517454"
+        },
+        {
+          "file": "www/svg/return-up-back-sharp.svg",
+          "hash": "5086789075236542554"
+        },
+        {
+          "file": "www/svg/return-up-back.svg",
+          "hash": "2624530301823517454"
+        },
+        {
+          "file": "www/svg/return-up-forward-outline.svg",
+          "hash": "4965286387579835569"
+        },
+        {
+          "file": "www/svg/return-up-forward-sharp.svg",
+          "hash": "10646338484513884531"
+        },
+        {
+          "file": "www/svg/return-up-forward.svg",
+          "hash": "4965286387579835569"
+        },
+        {
+          "file": "www/svg/ribbon-outline.svg",
+          "hash": "7846512829865975177"
+        },
+        {
+          "file": "www/svg/ribbon-sharp.svg",
+          "hash": "4817845517158304533"
+        },
+        {
+          "file": "www/svg/ribbon.svg",
+          "hash": "11794722061732049303"
+        },
+        {
+          "file": "www/svg/rocket-outline.svg",
+          "hash": "5332491248535001822"
+        },
+        {
+          "file": "www/svg/rocket-sharp.svg",
+          "hash": "6820735725395569438"
+        },
+        {
+          "file": "www/svg/rocket.svg",
+          "hash": "14587793437360384205"
+        },
+        {
+          "file": "www/svg/rose-outline.svg",
+          "hash": "9959678838605697585"
+        },
+        {
+          "file": "www/svg/rose-sharp.svg",
+          "hash": "11720618798833517617"
+        },
+        {
+          "file": "www/svg/rose.svg",
+          "hash": "13678237983096472823"
+        },
+        {
+          "file": "www/svg/sad-outline.svg",
+          "hash": "17904222357413560857"
+        },
+        {
+          "file": "www/svg/sad-sharp.svg",
+          "hash": "8653991380043734883"
+        },
+        {
+          "file": "www/svg/sad.svg",
+          "hash": "12330131571238361855"
+        },
+        {
+          "file": "www/svg/save-outline.svg",
+          "hash": "6646613123243630764"
+        },
+        {
+          "file": "www/svg/save-sharp.svg",
+          "hash": "4965477389451892719"
+        },
+        {
+          "file": "www/svg/save.svg",
+          "hash": "18260806347330638940"
+        },
+        {
+          "file": "www/svg/scale-outline.svg",
+          "hash": "10475038107505845569"
+        },
+        {
+          "file": "www/svg/scale-sharp.svg",
+          "hash": "379697205254315632"
+        },
+        {
+          "file": "www/svg/scale.svg",
+          "hash": "14373560865286164791"
+        },
+        {
+          "file": "www/svg/scan-circle-outline.svg",
+          "hash": "16548159023542336576"
+        },
+        {
+          "file": "www/svg/scan-circle-sharp.svg",
+          "hash": "11234816519619901964"
+        },
+        {
+          "file": "www/svg/scan-circle.svg",
+          "hash": "17801512377471720580"
+        },
+        {
+          "file": "www/svg/scan-outline.svg",
+          "hash": "15917123257967079908"
+        },
+        {
+          "file": "www/svg/scan-sharp.svg",
+          "hash": "13100313256975626499"
+        },
+        {
+          "file": "www/svg/scan.svg",
+          "hash": "2960223609878923834"
+        },
+        {
+          "file": "www/svg/school-outline.svg",
+          "hash": "12757923622556711310"
+        },
+        {
+          "file": "www/svg/school-sharp.svg",
+          "hash": "5717951089355233985"
+        },
+        {
+          "file": "www/svg/school.svg",
+          "hash": "8583512549636021386"
+        },
+        {
+          "file": "www/svg/search-circle-outline.svg",
+          "hash": "796543016479242344"
+        },
+        {
+          "file": "www/svg/search-circle-sharp.svg",
+          "hash": "15794287572666052456"
+        },
+        {
+          "file": "www/svg/search-circle.svg",
+          "hash": "12067476125290227383"
+        },
+        {
+          "file": "www/svg/search-outline.svg",
+          "hash": "363910088255997148"
+        },
+        {
+          "file": "www/svg/search-sharp.svg",
+          "hash": "3667620642163605680"
+        },
+        {
+          "file": "www/svg/search.svg",
+          "hash": "4050236040218877769"
+        },
+        {
+          "file": "www/svg/send-outline.svg",
+          "hash": "14988180286713884862"
+        },
+        {
+          "file": "www/svg/send-sharp.svg",
+          "hash": "13681016880439541738"
+        },
+        {
+          "file": "www/svg/send.svg",
+          "hash": "11236508722919789079"
+        },
+        {
+          "file": "www/svg/server-outline.svg",
+          "hash": "4556077136914990886"
+        },
+        {
+          "file": "www/svg/server-sharp.svg",
+          "hash": "14298522163226865792"
+        },
+        {
+          "file": "www/svg/server.svg",
+          "hash": "3865073934773637732"
+        },
+        {
+          "file": "www/svg/settings-outline.svg",
+          "hash": "15886438690073818406"
+        },
+        {
+          "file": "www/svg/settings-sharp.svg",
+          "hash": "11034074940238012996"
+        },
+        {
+          "file": "www/svg/settings.svg",
+          "hash": "7433573595131069198"
+        },
+        {
+          "file": "www/svg/shapes-outline.svg",
+          "hash": "15949382998263803628"
+        },
+        {
+          "file": "www/svg/shapes-sharp.svg",
+          "hash": "16551558146578230291"
+        },
+        {
+          "file": "www/svg/shapes.svg",
+          "hash": "2622260096166083937"
+        },
+        {
+          "file": "www/svg/share-outline.svg",
+          "hash": "17208554107632233007"
+        },
+        {
+          "file": "www/svg/share-sharp.svg",
+          "hash": "10643262562417387567"
+        },
+        {
+          "file": "www/svg/share-social-outline.svg",
+          "hash": "16876142317732654073"
+        },
+        {
+          "file": "www/svg/share-social-sharp.svg",
+          "hash": "12438233948402800333"
+        },
+        {
+          "file": "www/svg/share-social.svg",
+          "hash": "2327685137088017285"
+        },
+        {
+          "file": "www/svg/share.svg",
+          "hash": "14160912539326612861"
+        },
+        {
+          "file": "www/svg/shield-checkmark-outline.svg",
+          "hash": "3931110302807229131"
+        },
+        {
+          "file": "www/svg/shield-checkmark-sharp.svg",
+          "hash": "16009742856599889450"
+        },
+        {
+          "file": "www/svg/shield-checkmark.svg",
+          "hash": "7834103519083950570"
+        },
+        {
+          "file": "www/svg/shield-half-outline.svg",
+          "hash": "12255655587312448909"
+        },
+        {
+          "file": "www/svg/shield-half-sharp.svg",
+          "hash": "4429671987259656631"
+        },
+        {
+          "file": "www/svg/shield-half.svg",
+          "hash": "10003277102180870391"
+        },
+        {
+          "file": "www/svg/shield-outline.svg",
+          "hash": "10516584699451028059"
+        },
+        {
+          "file": "www/svg/shield-sharp.svg",
+          "hash": "6700987652256677934"
+        },
+        {
+          "file": "www/svg/shield.svg",
+          "hash": "17342494231674793235"
+        },
+        {
+          "file": "www/svg/shirt-outline.svg",
+          "hash": "13686542373200745917"
+        },
+        {
+          "file": "www/svg/shirt-sharp.svg",
+          "hash": "2648079557211773151"
+        },
+        {
+          "file": "www/svg/shirt.svg",
+          "hash": "5790940566748059229"
+        },
+        {
+          "file": "www/svg/shuffle-outline.svg",
+          "hash": "5305807194870036615"
+        },
+        {
+          "file": "www/svg/shuffle-sharp.svg",
+          "hash": "17510198889244801983"
+        },
+        {
+          "file": "www/svg/shuffle.svg",
+          "hash": "5305807194870036615"
+        },
+        {
+          "file": "www/svg/skull-outline.svg",
+          "hash": "3049144004748984301"
+        },
+        {
+          "file": "www/svg/skull-sharp.svg",
+          "hash": "17707537379495356768"
+        },
+        {
+          "file": "www/svg/skull.svg",
+          "hash": "12510013901104749106"
+        },
+        {
+          "file": "www/svg/snow-outline.svg",
+          "hash": "15576989821947023637"
+        },
+        {
+          "file": "www/svg/snow-sharp.svg",
+          "hash": "2673341412229478398"
+        },
+        {
+          "file": "www/svg/snow.svg",
+          "hash": "14393885712014707218"
+        },
+        {
+          "file": "www/svg/sparkles-outline.svg",
+          "hash": "14811935703990254613"
+        },
+        {
+          "file": "www/svg/sparkles-sharp.svg",
+          "hash": "535046001566222684"
+        },
+        {
+          "file": "www/svg/sparkles.svg",
+          "hash": "11258217113846556373"
+        },
+        {
+          "file": "www/svg/speedometer-outline.svg",
+          "hash": "17018923467930905680"
+        },
+        {
+          "file": "www/svg/speedometer-sharp.svg",
+          "hash": "15935209350105804474"
+        },
+        {
+          "file": "www/svg/speedometer.svg",
+          "hash": "3585589126662317794"
+        },
+        {
+          "file": "www/svg/square-outline.svg",
+          "hash": "7501182060384860624"
+        },
+        {
+          "file": "www/svg/square-sharp.svg",
+          "hash": "15703669490894224283"
+        },
+        {
+          "file": "www/svg/square.svg",
+          "hash": "11940061870572219501"
+        },
+        {
+          "file": "www/svg/star-half-outline.svg",
+          "hash": "7849759734541943244"
+        },
+        {
+          "file": "www/svg/star-half-sharp.svg",
+          "hash": "8505871622251637479"
+        },
+        {
+          "file": "www/svg/star-half.svg",
+          "hash": "7849759734541943244"
+        },
+        {
+          "file": "www/svg/star-outline.svg",
+          "hash": "3407398822088093256"
+        },
+        {
+          "file": "www/svg/star-sharp.svg",
+          "hash": "16801152566263301290"
+        },
+        {
+          "file": "www/svg/star.svg",
+          "hash": "7783325777697302284"
+        },
+        {
+          "file": "www/svg/stats-chart-outline.svg",
+          "hash": "6437511576252916133"
+        },
+        {
+          "file": "www/svg/stats-chart-sharp.svg",
+          "hash": "4340401766748170795"
+        },
+        {
+          "file": "www/svg/stats-chart.svg",
+          "hash": "13891467675955142451"
+        },
+        {
+          "file": "www/svg/stop-circle-outline.svg",
+          "hash": "1657145258906872777"
+        },
+        {
+          "file": "www/svg/stop-circle-sharp.svg",
+          "hash": "6324764739790802569"
+        },
+        {
+          "file": "www/svg/stop-circle.svg",
+          "hash": "4402498407625595419"
+        },
+        {
+          "file": "www/svg/stop-outline.svg",
+          "hash": "4828647787323059520"
+        },
+        {
+          "file": "www/svg/stop-sharp.svg",
+          "hash": "6105586664762925204"
+        },
+        {
+          "file": "www/svg/stop.svg",
+          "hash": "14139662306864579126"
+        },
+        {
+          "file": "www/svg/stopwatch-outline.svg",
+          "hash": "2241718501677478813"
+        },
+        {
+          "file": "www/svg/stopwatch-sharp.svg",
+          "hash": "1407741054315125459"
+        },
+        {
+          "file": "www/svg/stopwatch.svg",
+          "hash": "9100991213195752796"
+        },
+        {
+          "file": "www/svg/storefront-outline.svg",
+          "hash": "16115682774290445333"
+        },
+        {
+          "file": "www/svg/storefront-sharp.svg",
+          "hash": "9795780247120981661"
+        },
+        {
+          "file": "www/svg/storefront.svg",
+          "hash": "12121397582493627834"
+        },
+        {
+          "file": "www/svg/subway-outline.svg",
+          "hash": "516649860692902947"
+        },
+        {
+          "file": "www/svg/subway-sharp.svg",
+          "hash": "2892653008718551419"
+        },
+        {
+          "file": "www/svg/subway.svg",
+          "hash": "16091469307876976831"
+        },
+        {
+          "file": "www/svg/sunny-outline.svg",
+          "hash": "1177117391872285430"
+        },
+        {
+          "file": "www/svg/sunny-sharp.svg",
+          "hash": "3420039239914246921"
+        },
+        {
+          "file": "www/svg/sunny.svg",
+          "hash": "9066549771248758247"
+        },
+        {
+          "file": "www/svg/swap-horizontal-outline.svg",
+          "hash": "8530210573136191829"
+        },
+        {
+          "file": "www/svg/swap-horizontal-sharp.svg",
+          "hash": "3299551423039137574"
+        },
+        {
+          "file": "www/svg/swap-horizontal.svg",
+          "hash": "8530210573136191829"
+        },
+        {
+          "file": "www/svg/swap-vertical-outline.svg",
+          "hash": "7315308944932248275"
+        },
+        {
+          "file": "www/svg/swap-vertical-sharp.svg",
+          "hash": "538314761016865306"
+        },
+        {
+          "file": "www/svg/swap-vertical.svg",
+          "hash": "7315308944932248275"
+        },
+        {
+          "file": "www/svg/sync-circle-outline.svg",
+          "hash": "11347941440464718849"
+        },
+        {
+          "file": "www/svg/sync-circle-sharp.svg",
+          "hash": "15411402358769899821"
+        },
+        {
+          "file": "www/svg/sync-circle.svg",
+          "hash": "10318881082515431665"
+        },
+        {
+          "file": "www/svg/sync-outline.svg",
+          "hash": "7567221473266405268"
+        },
+        {
+          "file": "www/svg/sync-sharp.svg",
+          "hash": "8959199867613121418"
+        },
+        {
+          "file": "www/svg/sync.svg",
+          "hash": "7567221473266405268"
+        },
+        {
+          "file": "www/svg/tablet-landscape-outline.svg",
+          "hash": "2813033776029350840"
+        },
+        {
+          "file": "www/svg/tablet-landscape-sharp.svg",
+          "hash": "3694944261033880260"
+        },
+        {
+          "file": "www/svg/tablet-landscape.svg",
+          "hash": "8174454491887175295"
+        },
+        {
+          "file": "www/svg/tablet-portrait-outline.svg",
+          "hash": "948931836421205566"
+        },
+        {
+          "file": "www/svg/tablet-portrait-sharp.svg",
+          "hash": "12757432935692121154"
+        },
+        {
+          "file": "www/svg/tablet-portrait.svg",
+          "hash": "11655007326295890866"
+        },
+        {
+          "file": "www/svg/telescope-outline.svg",
+          "hash": "14733066304140810574"
+        },
+        {
+          "file": "www/svg/telescope-sharp.svg",
+          "hash": "38843217667370508"
+        },
+        {
+          "file": "www/svg/telescope.svg",
+          "hash": "11509671841473977259"
+        },
+        {
+          "file": "www/svg/tennisball-outline.svg",
+          "hash": "14831841811344099331"
+        },
+        {
+          "file": "www/svg/tennisball-sharp.svg",
+          "hash": "8942798578177245532"
+        },
+        {
+          "file": "www/svg/tennisball.svg",
+          "hash": "3857615553807596082"
+        },
+        {
+          "file": "www/svg/terminal-outline.svg",
+          "hash": "1717755485134630399"
+        },
+        {
+          "file": "www/svg/terminal-sharp.svg",
+          "hash": "7479761081921407101"
+        },
+        {
+          "file": "www/svg/terminal.svg",
+          "hash": "15967946104468989311"
+        },
+        {
+          "file": "www/svg/text-outline.svg",
+          "hash": "8455556452650273505"
+        },
+        {
+          "file": "www/svg/text-sharp.svg",
+          "hash": "16352550292165125302"
+        },
+        {
+          "file": "www/svg/text.svg",
+          "hash": "9501623823220484353"
+        },
+        {
+          "file": "www/svg/thermometer-outline.svg",
+          "hash": "10630181741853347140"
+        },
+        {
+          "file": "www/svg/thermometer-sharp.svg",
+          "hash": "16312284249488315253"
+        },
+        {
+          "file": "www/svg/thermometer.svg",
+          "hash": "16627758963817525552"
+        },
+        {
+          "file": "www/svg/thumbs-down-outline.svg",
+          "hash": "15379487707071827188"
+        },
+        {
+          "file": "www/svg/thumbs-down-sharp.svg",
+          "hash": "1079881509935331277"
+        },
+        {
+          "file": "www/svg/thumbs-down.svg",
+          "hash": "13489546150603649938"
+        },
+        {
+          "file": "www/svg/thumbs-up-outline.svg",
+          "hash": "1145069338100573647"
+        },
+        {
+          "file": "www/svg/thumbs-up-sharp.svg",
+          "hash": "9942859394641592305"
+        },
+        {
+          "file": "www/svg/thumbs-up.svg",
+          "hash": "17464983735961929680"
+        },
+        {
+          "file": "www/svg/thunderstorm-outline.svg",
+          "hash": "8319395205895997795"
+        },
+        {
+          "file": "www/svg/thunderstorm-sharp.svg",
+          "hash": "16724741910973243795"
+        },
+        {
+          "file": "www/svg/thunderstorm.svg",
+          "hash": "3516614793439028543"
+        },
+        {
+          "file": "www/svg/ticket-outline.svg",
+          "hash": "8711174801190644559"
+        },
+        {
+          "file": "www/svg/ticket-sharp.svg",
+          "hash": "6637554472768677635"
+        },
+        {
+          "file": "www/svg/ticket.svg",
+          "hash": "8386498163683653165"
+        },
+        {
+          "file": "www/svg/time-outline.svg",
+          "hash": "4490049673554068215"
+        },
+        {
+          "file": "www/svg/time-sharp.svg",
+          "hash": "4245866596324858187"
+        },
+        {
+          "file": "www/svg/time.svg",
+          "hash": "16386752599349112595"
+        },
+        {
+          "file": "www/svg/timer-outline.svg",
+          "hash": "9085281957007203924"
+        },
+        {
+          "file": "www/svg/timer-sharp.svg",
+          "hash": "4320505995398861988"
+        },
+        {
+          "file": "www/svg/timer.svg",
+          "hash": "6807808657155930728"
+        },
+        {
+          "file": "www/svg/today-outline.svg",
+          "hash": "7914699103172753006"
+        },
+        {
+          "file": "www/svg/today-sharp.svg",
+          "hash": "18392753771757409885"
+        },
+        {
+          "file": "www/svg/today.svg",
+          "hash": "16249584908729793809"
+        },
+        {
+          "file": "www/svg/toggle-outline.svg",
+          "hash": "13496329754504561304"
+        },
+        {
+          "file": "www/svg/toggle-sharp.svg",
+          "hash": "15923096712947920192"
+        },
+        {
+          "file": "www/svg/toggle.svg",
+          "hash": "5168562951952262172"
+        },
+        {
+          "file": "www/svg/trail-sign-outline.svg",
+          "hash": "10183122742761567882"
+        },
+        {
+          "file": "www/svg/trail-sign-sharp.svg",
+          "hash": "15548666763814124056"
+        },
+        {
+          "file": "www/svg/trail-sign.svg",
+          "hash": "14175656909757349019"
+        },
+        {
+          "file": "www/svg/train-outline.svg",
+          "hash": "16685787184972697689"
+        },
+        {
+          "file": "www/svg/train-sharp.svg",
+          "hash": "9939147875213724251"
+        },
+        {
+          "file": "www/svg/train.svg",
+          "hash": "8260576612499086772"
+        },
+        {
+          "file": "www/svg/transgender-outline.svg",
+          "hash": "10605882477106888899"
+        },
+        {
+          "file": "www/svg/transgender-sharp.svg",
+          "hash": "7841200803242049731"
+        },
+        {
+          "file": "www/svg/transgender.svg",
+          "hash": "11633714528212575026"
+        },
+        {
+          "file": "www/svg/trash-bin-outline.svg",
+          "hash": "10555053182127226127"
+        },
+        {
+          "file": "www/svg/trash-bin-sharp.svg",
+          "hash": "11313490542264725642"
+        },
+        {
+          "file": "www/svg/trash-bin.svg",
+          "hash": "11559217270954476816"
+        },
+        {
+          "file": "www/svg/trash-outline.svg",
+          "hash": "18318703171561785985"
+        },
+        {
+          "file": "www/svg/trash-sharp.svg",
+          "hash": "721262923722376778"
+        },
+        {
+          "file": "www/svg/trash.svg",
+          "hash": "2733702616704558159"
+        },
+        {
+          "file": "www/svg/trending-down-outline.svg",
+          "hash": "1574039488696235130"
+        },
+        {
+          "file": "www/svg/trending-down-sharp.svg",
+          "hash": "2493609518645372620"
+        },
+        {
+          "file": "www/svg/trending-down.svg",
+          "hash": "1574039488696235130"
+        },
+        {
+          "file": "www/svg/trending-up-outline.svg",
+          "hash": "5959960978932888593"
+        },
+        {
+          "file": "www/svg/trending-up-sharp.svg",
+          "hash": "7441855212729275520"
+        },
+        {
+          "file": "www/svg/trending-up.svg",
+          "hash": "5959960978932888593"
+        },
+        {
+          "file": "www/svg/triangle-outline.svg",
+          "hash": "6543785551381726261"
+        },
+        {
+          "file": "www/svg/triangle-sharp.svg",
+          "hash": "1846067184725276574"
+        },
+        {
+          "file": "www/svg/triangle.svg",
+          "hash": "5050264307347678690"
+        },
+        {
+          "file": "www/svg/trophy-outline.svg",
+          "hash": "1215600899985626578"
+        },
+        {
+          "file": "www/svg/trophy-sharp.svg",
+          "hash": "14827006463764168335"
+        },
+        {
+          "file": "www/svg/trophy.svg",
+          "hash": "4894976114800584723"
+        },
+        {
+          "file": "www/svg/tv-outline.svg",
+          "hash": "14093913461353373003"
+        },
+        {
+          "file": "www/svg/tv-sharp.svg",
+          "hash": "1225897506542019354"
+        },
+        {
+          "file": "www/svg/tv.svg",
+          "hash": "13743578324070728804"
+        },
+        {
+          "file": "www/svg/umbrella-outline.svg",
+          "hash": "12302726052851884736"
+        },
+        {
+          "file": "www/svg/umbrella-sharp.svg",
+          "hash": "11669663619290647296"
+        },
+        {
+          "file": "www/svg/umbrella.svg",
+          "hash": "16569537509664810717"
+        },
+        {
+          "file": "www/svg/unlink-outline.svg",
+          "hash": "16874036669106278983"
+        },
+        {
+          "file": "www/svg/unlink-sharp.svg",
+          "hash": "370554376202800598"
+        },
+        {
+          "file": "www/svg/unlink.svg",
+          "hash": "15912580442418401211"
+        },
+        {
+          "file": "www/svg/videocam-off-outline.svg",
+          "hash": "8938339065849887293"
+        },
+        {
+          "file": "www/svg/videocam-off-sharp.svg",
+          "hash": "16867935809291829647"
+        },
+        {
+          "file": "www/svg/videocam-off.svg",
+          "hash": "10327446903606785415"
+        },
+        {
+          "file": "www/svg/videocam-outline.svg",
+          "hash": "10241624005004857538"
+        },
+        {
+          "file": "www/svg/videocam-sharp.svg",
+          "hash": "8168963657745061614"
+        },
+        {
+          "file": "www/svg/videocam.svg",
+          "hash": "9082285399591993"
+        },
+        {
+          "file": "www/svg/volume-high-outline.svg",
+          "hash": "13389930976517634759"
+        },
+        {
+          "file": "www/svg/volume-high-sharp.svg",
+          "hash": "10534017053574491763"
+        },
+        {
+          "file": "www/svg/volume-high.svg",
+          "hash": "2949553880801085773"
+        },
+        {
+          "file": "www/svg/volume-low-outline.svg",
+          "hash": "3846005005624869875"
+        },
+        {
+          "file": "www/svg/volume-low-sharp.svg",
+          "hash": "17200305220602737544"
+        },
+        {
+          "file": "www/svg/volume-low.svg",
+          "hash": "6415662705986840905"
+        },
+        {
+          "file": "www/svg/volume-medium-outline.svg",
+          "hash": "10759492203165800725"
+        },
+        {
+          "file": "www/svg/volume-medium-sharp.svg",
+          "hash": "5608357457632389236"
+        },
+        {
+          "file": "www/svg/volume-medium.svg",
+          "hash": "14429685454888723519"
+        },
+        {
+          "file": "www/svg/volume-mute-outline.svg",
+          "hash": "8109581636043000730"
+        },
+        {
+          "file": "www/svg/volume-mute-sharp.svg",
+          "hash": "8162430596547560772"
+        },
+        {
+          "file": "www/svg/volume-mute.svg",
+          "hash": "13548314602322144951"
+        },
+        {
+          "file": "www/svg/volume-off-outline.svg",
+          "hash": "9487874860018406767"
+        },
+        {
+          "file": "www/svg/volume-off-sharp.svg",
+          "hash": "12147940609290788959"
+        },
+        {
+          "file": "www/svg/volume-off.svg",
+          "hash": "13045737545984468760"
+        },
+        {
+          "file": "www/svg/walk-outline.svg",
+          "hash": "16422667083765523766"
+        },
+        {
+          "file": "www/svg/walk-sharp.svg",
+          "hash": "1196361160753595893"
+        },
+        {
+          "file": "www/svg/walk.svg",
+          "hash": "3510345468901220535"
+        },
+        {
+          "file": "www/svg/wallet-outline.svg",
+          "hash": "16278336257487237527"
+        },
+        {
+          "file": "www/svg/wallet-sharp.svg",
+          "hash": "18111541081904662051"
+        },
+        {
+          "file": "www/svg/wallet.svg",
+          "hash": "5844114401825096133"
+        },
+        {
+          "file": "www/svg/warning-outline.svg",
+          "hash": "16990126788202685963"
+        },
+        {
+          "file": "www/svg/warning-sharp.svg",
+          "hash": "9235715274399244785"
+        },
+        {
+          "file": "www/svg/warning.svg",
+          "hash": "14245469592858793624"
+        },
+        {
+          "file": "www/svg/watch-outline.svg",
+          "hash": "2385710708531928917"
+        },
+        {
+          "file": "www/svg/watch-sharp.svg",
+          "hash": "14391740619745046924"
+        },
+        {
+          "file": "www/svg/watch.svg",
+          "hash": "116356680945087090"
+        },
+        {
+          "file": "www/svg/water-outline.svg",
+          "hash": "10364751484454245500"
+        },
+        {
+          "file": "www/svg/water-sharp.svg",
+          "hash": "13521821226004028985"
+        },
+        {
+          "file": "www/svg/water.svg",
+          "hash": "5297386458704053187"
+        },
+        {
+          "file": "www/svg/wifi-outline.svg",
+          "hash": "16985445508540186862"
+        },
+        {
+          "file": "www/svg/wifi-sharp.svg",
+          "hash": "3808326650572039864"
+        },
+        {
+          "file": "www/svg/wifi.svg",
+          "hash": "16076825825007751994"
+        },
+        {
+          "file": "www/svg/wine-outline.svg",
+          "hash": "6306275590547690088"
+        },
+        {
+          "file": "www/svg/wine-sharp.svg",
+          "hash": "17526272194611917361"
+        },
+        {
+          "file": "www/svg/wine.svg",
+          "hash": "716186441247863105"
+        },
+        {
+          "file": "www/svg/woman-outline.svg",
+          "hash": "1012657494004056834"
+        },
+        {
+          "file": "www/svg/woman-sharp.svg",
+          "hash": "4729471242303704344"
+        },
+        {
+          "file": "www/svg/woman.svg",
+          "hash": "13320848090542198263"
         }
       ]
-    }
+    },
+    "nonProjectFiles": []
   },
   "externalNodesHash": "17892491889815590158"
 }

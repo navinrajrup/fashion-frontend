@@ -1,7 +1,7 @@
 
-import { Component, OnInit } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-
+import { NavController } from '@ionic/angular';
 interface Product {
   id: number;
   title: string;
@@ -19,6 +19,9 @@ interface Product {
   standalone: false
 })
 export class HomePage implements OnInit {
+
+  private router = inject(Router);
+  private navCtrl = inject(NavController);
 
   constructor() {
 
@@ -208,7 +211,8 @@ export class HomePage implements OnInit {
     // Connect your cart service here
   }
 
-  // Navigate to list product
-
+  navigateToProduct() {
+    this.navCtrl.navigateForward(['/pages/product-details']);
+  }
 
 }

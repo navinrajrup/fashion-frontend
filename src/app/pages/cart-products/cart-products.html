@@ -1,1 +1,157 @@
-<p>cart-products works!</p>
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>My Cart</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="cart-heading">
+    <h2>Shopping Cart</h2>
+    <p>{{ totalQuantity() }} Items in your cart</p>
+  </div>
+
+  @if (products().length > 0) {
+
+  @for (item of products(); track item.id) {
+
+  <ion-card class="product-card">
+    <div class="product-wrapper">
+
+      <img [src]="item.image" [alt]="item.name">
+
+      <div class="product-details">
+
+        <h3>{{ item.name }}</h3>
+
+        <p>Size: {{ item.size }}</p>
+        <p>Color: {{ item.color }}</p>
+
+        <h3>₹{{ item.price }}</h3>
+
+        <div class="quantity-control">
+
+          <ion-button fill="outline" size="small" (click)="decreaseQuantity(item.id)">
+            <ion-icon name="remove-outline"></ion-icon>
+          </ion-button>
+
+          <span>{{ item.quantity }}</span>
+
+          <ion-button fill="outline" size="small" (click)="increaseQuantity(item.id)">
+            <ion-icon name="add-outline"></ion-icon>
+          </ion-button>
+
+        </div>
+
+        <ion-button fill="clear" color="danger" (click)="removeProduct(item.id)">
+          <ion-icon name="trash-outline"></ion-icon>
+          Remove
+        </ion-button>
+
+      </div>
+    </div>
+  </ion-card>
+
+  }
+
+  <!-- Try at Home -->
+
+  <ion-card class="home-trial-card">
+
+    <ion-item lines="none">
+      <ion-icon name="home-outline" slot="start"></ion-icon>
+
+      <ion-label>
+        <h2>Try at Home</h2>
+        <p>Try products at your home before purchasing.</p>
+        <p>Convenience Fee: ₹99</p>
+      </ion-label>
+
+      <ion-toggle slot="end" [checked]="tryAtHome()" (ionChange)="toggleTryAtHome($event)">
+      </ion-toggle>
+
+    </ion-item>
+
+  </ion-card>
+
+  <!-- Payment Method -->
+
+  @if (!tryAtHome()) {
+
+  <ion-card class="payment-card">
+
+    <h3>Select Payment Method</h3>
+
+    <ion-radio-group [value]="selectedPayment()" (ionChange)="selectPayment($event.detail.value)">
+
+      <ion-item>
+        <ion-label>Online Payment</ion-label>
+        <ion-radio slot="end" value="ONLINE"></ion-radio>
+      </ion-item>
+
+      <ion-item>
+        <ion-label>Cash on Delivery</ion-label>
+        <ion-radio slot="end" value="COD"></ion-radio>
+      </ion-item>
+
+    </ion-radio-group>
+
+  </ion-card>
+
+  }
+
+  <!-- Price Summary -->
+
+  <ion-card class="summary-card">
+
+    <h3>Price Details</h3>
+
+    <div class="summary-row">
+      <span>Subtotal</span>
+      <span>₹{{ itemTotal() }}</span>
+    </div>
+
+    @if (tryAtHome()) {
+    <div class="summary-row">
+      <span>Convenience Fee</span>
+      <span>₹99</span>
+    </div>
+    }
+
+    <div class="summary-row total">
+      <strong>Grand Total</strong>
+      <strong>₹{{ grandTotal() }}</strong>
+    </div>
+
+  </ion-card>
+
+  <!-- Action Buttons -->
+
+  @if (tryAtHome()) {
+
+  <ion-button expand="block" color="primary" (click)="bookHomeTrial()">
+    Book Home Trial
+  </ion-button>
+
+  } @else {
+
+  <ion-button expand="block" color="primary" (click)="buyNow()">
+    Buy Now - ₹{{ grandTotal() }}
+  </ion-button>
+
+  }
+
+  } @else {
+
+  <div class="empty-cart">
+    <ion-icon name="information-circle-outline"></ion-icon>
+    <h2>Your Cart is Empty</h2>
+    <p>Add products to continue shopping.</p>
+  </div>
+
+  }
+
+</ion-content>

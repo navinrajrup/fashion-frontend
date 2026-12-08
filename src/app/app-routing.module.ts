@@ -11,6 +11,7 @@ const routes: Routes = [
     path: '',
     loadChildren: () =>
       import('./auth/auth-module').then((m) => m.AuthModule),
+     data: { hideLayout: true }
   },
   {
     path: 'shared',
