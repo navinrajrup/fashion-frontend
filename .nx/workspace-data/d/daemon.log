@@ -4658,3 +4658,249 @@ DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered ela
 [NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.359Z - Done responding to the client handleRunPostTasksExecution
 [NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.359Z - Handled json message POST_TASKS_EXECUTION. Handling time: 1. Response time: 0.
 [NX v24.0.6 Daemon Client] - 2026-12-08T08:43:37.359Z - [Messenger] Received message, length: 4
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 13.93119999999999ms[39m[22m
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=5.2µs
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.463Z - Time taken for 'build-project-configs' 55.19759999999951ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.463Z - Time taken for 'createNodes:merge' 21.78949999999986ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.463Z - Time taken for 'native-file-deps' 0.0227999999997337ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.463Z - Time taken for 'get-workspace-files' 49.870600000000195ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.463Z - Time taken for 'read cache' 3.3270999999995183ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.468Z - Closed a connection. Number of open connections: 0
+[1m[33mTime taken for 'build typescript dependencies' 0.3229999999998654ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.493Z - [SYNC]: collect registered sync generators
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.507Z - Wrote project graph cache to d:\projects\bussiness\new-git\fashion-frontend\.nx\workspace-data\project-graph.json
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.507Z - Time taken for 'total execution time for createProjectGraph()' 50.973299999999654ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.507Z - Time taken for 'createDependencies' 28.489700000000084ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.507Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 27.909599999999955ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.507Z - Time taken for 'createMetadata' 0.054999999999381544ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.507Z - Time taken for 'serialize graph' 2.858799999999974ms
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:37.507Z - Time taken for 'write cache' 12.451100000000224ms
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [update] android/.gradle/9.6.0/checksums/checksums.lock
+Fetching nx...
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:54.051Z - [LATEST-NX]: Successfully pulled latest Nx to C:\Users\devel\.nx\tmp\tmp-26404-KpNDf5YtJM50
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:54.055Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:54.076Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code.cmd' is installed
+DEBUG nx::native::ide::install: Editor command 'code-insiders.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: code.cmd --list-extensions
+DEBUG nx::native::watch::watcher: idle-window emitting events count=5
+DEBUG nx::native::watch::watcher:   [update] android/.gradle/9.6.0/fileHashes/fileHashes.lock
+DEBUG nx::native::watch::watcher:   [update] android/.gradle/9.6.0/fileChanges/last-build.bin
+DEBUG nx::native::watch::watcher:   [update] android/.gradle/9.6.0/checksums/checksums.lock
+DEBUG nx::native::watch::watcher:   [create] android/build/reports/problems/problems-report.html
+DEBUG nx::native::watch::watcher:   [update] android/.gradle/buildOutputCleanup/buildOutputCleanup.lock
+DEBUG nx::native::ide::install: Nx Console extension is installed
+DEBUG nx::native::ide::install: Editor command 'cursor.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: cursor.cmd --list-extensions
+DEBUG nx::native::ide::install: Command 'cursor.cmd' not found, cannot check extension status
+[NX v24.0.6 Daemon Server] - 2026-12-08T08:43:55.023Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 1 partially configured, 4 non-configured
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [update] .angular/cache/22.2.7/app/.tsbuildinfo
+DEBUG nx::native::watch::watcher: idle-window emitting events count=69
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/definitions-BjS6AFNl.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/http-BmAwPvnM.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@angular_forms.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/_metadata.json
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/createObject-vcyYvRbA.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/ionicons.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/core-BYwc6X6M.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/router-ClIbv1tk.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-ZjP4CjeZ-B7n67IAv.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/web-D7OisWSm.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-DWh32GVO-8eFbA4va.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@aparajita_capacitor-secure-storage.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-C5zGntuD-DE4FFvdW.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/common-B2-RWo84.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/common-B2-RWo84.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/native-dCHp4cM-.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/ionicons.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/createObject-vcyYvRbA.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-C8n1kmjg-8bAu4zfl.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@angular_platform-browser.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/base-CYACrkk3.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/standalone-DWPSyakD.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/standalone-DWPSyakD.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/from-GQV2maFo.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/web-D7OisWSm.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/_xhr-chunk-DTwlqJOU.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@angular_common.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/swiper_element_bundle.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-vBBGetx6-DkFgFL0G.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-CyKwPay6-CVToOkf_.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-BgjAK-TD-1TtJv23u.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/forms-DUWsjNpr.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/router-ClIbv1tk.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-BMPN55of-B4r78Cog.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@angular_common_http.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-BMPN55of-B4r78Cog.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@angular_core.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-BumInQYT-LxW2_2kq.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-D0YpjgON-CQ6tjdDc.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/ionicons_icons.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-vBBGetx6-DkFgFL0G.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@ionic_angular.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/from-GQV2maFo.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/ionicons_icons.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-BumInQYT-LxW2_2kq.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/base-CYACrkk3.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-C5zGntuD-DE4FFvdW.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-CmDwAGfM-DlKlhGyk.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/package.json
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/platform-browser-DytkD8zH.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/_xhr-chunk-DTwlqJOU.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/http-BmAwPvnM.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-ZjP4CjeZ-B7n67IAv.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-DWh32GVO-8eFbA4va.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@aparajita_capacitor-secure-storage.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-CmDwAGfM-DlKlhGyk.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/platform-browser-DytkD8zH.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/forms-DUWsjNpr.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/swiper_element_bundle.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-CyKwPay6-CVToOkf_.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/package.json
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/definitions-BjS6AFNl.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/core-BYwc6X6M.js.map
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-C8n1kmjg-8bAu4zfl.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/native-dCHp4cM-.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-BgjAK-TD-1TtJv23u.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/@angular_router.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps/p-D0YpjgON-CQ6tjdDc.js
+DEBUG nx::native::watch::watcher: idle-window emitting events count=134
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-D0YpjgON-CQ6tjdDc.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@angular_common_http.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/http-BmAwPvnM.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/createObject-vcyYvRbA.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@angular_common.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@angular_forms.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-C8n1kmjg-8bAu4zfl.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/_xhr-chunk-DTwlqJOU.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-vBBGetx6-DkFgFL0G.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/platform-browser-DytkD8zH.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-D0YpjgON-CQ6tjdDc.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/core-BYwc6X6M.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/createObject-vcyYvRbA.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/ionicons.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-ZjP4CjeZ-B7n67IAv.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/web-D7OisWSm.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-DWh32GVO-8eFbA4va.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@aparajita_capacitor-secure-storage.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-CmDwAGfM-DlKlhGyk.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@angular_forms.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/_xhr-chunk-DTwlqJOU.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/common-B2-RWo84.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-C5zGntuD-DE4FFvdW.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/createObject-vcyYvRbA.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-vBBGetx6-DkFgFL0G.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/base-CYACrkk3.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/standalone-DWPSyakD.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/core-BYwc6X6M.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/definitions-BjS6AFNl.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@aparajita_capacitor-secure-storage.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@angular_common.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-BgjAK-TD-1TtJv23u.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-BMPN55of-B4r78Cog.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-BMPN55of-B4r78Cog.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/from-GQV2maFo.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-DWh32GVO-8eFbA4va.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@angular_common_http.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-D0YpjgON-CQ6tjdDc.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/native-dCHp4cM-.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/forms-DUWsjNpr.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-vBBGetx6-DkFgFL0G.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@angular_core.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-C5zGntuD-DE4FFvdW.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/ionicons_icons.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-BumInQYT-LxW2_2kq.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/base-CYACrkk3.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/package.json
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-BgjAK-TD-1TtJv23u.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/standalone-DWPSyakD.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/_xhr-chunk-DTwlqJOU.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-BumInQYT-LxW2_2kq.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-DWh32GVO-8eFbA4va.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/http-BmAwPvnM.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@aparajita_capacitor-secure-storage.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/base-CYACrkk3.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-CmDwAGfM-DlKlhGyk.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-BgjAK-TD-1TtJv23u.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/forms-DUWsjNpr.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/base-CYACrkk3.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/forms-DUWsjNpr.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-C5zGntuD-DE4FFvdW.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/http-BmAwPvnM.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/common-B2-RWo84.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-CyKwPay6-CVToOkf_.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-C8n1kmjg-8bAu4zfl.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@aparajita_capacitor-secure-storage.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/core-BYwc6X6M.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/native-dCHp4cM-.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@angular_router.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/definitions-BjS6AFNl.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/definitions-BjS6AFNl.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@angular_router.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/createObject-vcyYvRbA.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/_metadata.json
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-D0YpjgON-CQ6tjdDc.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/platform-browser-DytkD8zH.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-CmDwAGfM-DlKlhGyk.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/swiper_element_bundle.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/router-ClIbv1tk.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-BMPN55of-B4r78Cog.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-C5zGntuD-DE4FFvdW.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/common-B2-RWo84.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/native-dCHp4cM-.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/swiper_element_bundle.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/ionicons.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-C8n1kmjg-8bAu4zfl.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/common-B2-RWo84.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-C8n1kmjg-8bAu4zfl.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@angular_platform-browser.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/ionicons_icons.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/standalone-DWPSyakD.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/from-GQV2maFo.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/web-D7OisWSm.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/_xhr-chunk-DTwlqJOU.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/from-GQV2maFo.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/swiper_element_bundle.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-BMPN55of-B4r78Cog.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/router-ClIbv1tk.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-CyKwPay6-CVToOkf_.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-vBBGetx6-DkFgFL0G.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/forms-DUWsjNpr.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-DWh32GVO-8eFbA4va.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/native-dCHp4cM-.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/router-ClIbv1tk.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-BumInQYT-LxW2_2kq.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-ZjP4CjeZ-B7n67IAv.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@angular_core.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-ZjP4CjeZ-B7n67IAv.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/ionicons_icons.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-CyKwPay6-CVToOkf_.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/ionicons.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/@ionic_angular.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/web-D7OisWSm.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/from-GQV2maFo.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-BumInQYT-LxW2_2kq.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@ionic_angular.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-CmDwAGfM-DlKlhGyk.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/web-D7OisWSm.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/platform-browser-DytkD8zH.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/@angular_platform-browser.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/http-BmAwPvnM.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-ZjP4CjeZ-B7n67IAv.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/standalone-DWPSyakD.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/core-BYwc6X6M.js
+DEBUG nx::native::watch::watcher:   [delete] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/p-CyKwPay6-CVToOkf_.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/platform-browser-DytkD8zH.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/_metadata.json
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/swiper_element_bundle.js.map
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/router-ClIbv1tk.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/definitions-BjS6AFNl.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps/p-BgjAK-TD-1TtJv23u.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/ionicons.js
+DEBUG nx::native::watch::watcher:   [create] .angular/cache/22.2.7/app/vite/deps_temp_83a01e26/ionicons_icons.js

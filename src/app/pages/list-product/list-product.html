@@ -74,7 +74,7 @@
 
       <div class="product-card" *ngFor="let product of filteredProducts">
 
-        <div class="product-image">
+        <div class="product-image" (click)="goToDetails()">
 
           <img [src]="product.image" [alt]="product.name">
 
@@ -104,7 +104,7 @@
             <del>₹{{ product.originalPrice }}</del>
           </div>
 
-          <ion-button expand="block" class="cart-btn" (click)="addToCart(product)">
+          <ion-button expand="block" class="cart-btn" (click)="navigateToCart()">
 
             <ion-icon name="bag-add-outline" slot="start"></ion-icon>
             Add to Cart

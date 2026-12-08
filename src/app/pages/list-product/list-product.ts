@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Router } from '@angular/router';
-
+import { NavController } from '@ionic/angular';
 interface Product {
   id: number;
   name: string;
@@ -20,7 +20,7 @@ interface Product {
   standalone: false
 })
 export class ProductListPage {
-
+  private navCtrl = inject(NavController);
   selectedCategory = 'All';
   searchText = '';
 
@@ -252,12 +252,11 @@ export class ProductListPage {
     product.isWishlist = !product.isWishlist;
   }
 
-  addToCart(product: Product) {
-    console.log('Added to cart:', product);
-    this.router.navigate(['/pages/cart-products']);
+  navigateToCart() {
+    this.navCtrl.navigateForward(['/pages/cart-products']);
   }
 
   goToDetails() {
-    this.router.navigate(['/pages/product-details']);
+    this.navCtrl.navigateForward(['/pages/product-details']);
   }
 }
