@@ -369,7 +369,7 @@
         },
         {
           "file": "src/app/app.component.html",
-          "hash": "12139992690072916112"
+          "hash": "15861731628789605298"
         },
         {
           "file": "src/app/app.component.scss",
@@ -384,14 +384,15 @@
         },
         {
           "file": "src/app/app.component.ts",
-          "hash": "10780559230367907626",
+          "hash": "12044331816180716681",
           "deps": [
-            "npm:@angular/core"
+            "npm:@angular/core",
+            "npm:ionicons"
           ]
         },
         {
           "file": "src/app/app.module.ts",
-          "hash": "3168052795604706549",
+          "hash": "9204549496959529656",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/platform-browser",
@@ -556,7 +557,7 @@
         },
         {
           "file": "src/app/pages/cart-products/cart-products.scss",
-          "hash": "791466332060339136"
+          "hash": "17986858252239519776"
         },
         {
           "file": "src/app/pages/cart-products/cart-products.spec.ts",
@@ -567,7 +568,7 @@
         },
         {
           "file": "src/app/pages/cart-products/cart-products.ts",
-          "hash": "17924937753993030971",
+          "hash": "13953770198512384699",
           "deps": [
             "npm:@angular/core",
             "npm:ionicons"
@@ -575,7 +576,7 @@
         },
         {
           "file": "src/app/pages/homepage/homepage.component.html",
-          "hash": "12064892742547031359"
+          "hash": "3874635791325219405"
         },
         {
           "file": "src/app/pages/homepage/homepage.component.scss",
@@ -599,7 +600,7 @@
         },
         {
           "file": "src/app/pages/list-product/list-product.html",
-          "hash": "8260242569598105418"
+          "hash": "3619465791833506763"
         },
         {
           "file": "src/app/pages/list-product/list-product.scss",
@@ -614,10 +615,11 @@
         },
         {
           "file": "src/app/pages/list-product/list-product.ts",
-          "hash": "3210607938218179629",
+          "hash": "11877893661834300785",
           "deps": [
             "npm:@angular/core",
-            "npm:@angular/router"
+            "npm:@angular/router",
+            "npm:@ionic/angular"
           ]
         },
         {
@@ -632,15 +634,37 @@
         },
         {
           "file": "src/app/pages/pages.routing.module.ts",
-          "hash": "16031211567760510352",
+          "hash": "15112713664846699547",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router"
           ]
         },
         {
+          "file": "src/app/pages/payment/paymentComponent.html",
+          "hash": "6727600823474149406"
+        },
+        {
+          "file": "src/app/pages/payment/paymentComponent.scss",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "src/app/pages/payment/paymentComponent.spec.ts",
+          "hash": "7020524101586840070",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/payment/paymentComponent.ts",
+          "hash": "1482962286840578430",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
           "file": "src/app/pages/product-details/product-details.html",
-          "hash": "3141478619740889713"
+          "hash": "3112421163054859733"
         },
         {
           "file": "src/app/pages/product-details/product-details.scss",
@@ -655,15 +679,16 @@
         },
         {
           "file": "src/app/pages/product-details/product-details.ts",
-          "hash": "4936944923170153758",
+          "hash": "7122946688290507891",
           "deps": [
             "npm:@angular/core",
-            "npm:@angular/router"
+            "npm:@angular/router",
+            "npm:@ionic/angular"
           ]
         },
         {
           "file": "src/app/shared/footer/footerComponent.html",
-          "hash": "8915786074846309151"
+          "hash": "16637839628418045256"
         },
         {
           "file": "src/app/shared/footer/footerComponent.scss",
@@ -685,7 +710,7 @@
         },
         {
           "file": "src/app/shared/header/headerComponent.html",
-          "hash": "10696054736226278204"
+          "hash": "10554752668704838138"
         },
         {
           "file": "src/app/shared/header/headerComponent.scss",
@@ -710,6 +735,28 @@
           "hash": "10763362478353403697",
           "deps": [
             "npm:ionicons"
+          ]
+        },
+        {
+          "file": "src/app/shared/payment/paymentComponent.html",
+          "hash": "6727600823474149406"
+        },
+        {
+          "file": "src/app/shared/payment/paymentComponent.scss",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "src/app/shared/payment/paymentComponent.spec.ts",
+          "hash": "7020524101586840070",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/shared/payment/paymentComponent.ts",
+          "hash": "11376171741378486428",
+          "deps": [
+            "npm:@angular/core"
           ]
         },
         {

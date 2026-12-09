@@ -1,7 +1,7 @@
 
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-
+import { NavController } from '@ionic/angular';
 interface Product {
   id: number;
   name: string;
@@ -28,8 +28,7 @@ interface Product {
 export class ProductDetailsComponent {
 
   private router = inject(Router);
-  private route = inject(ActivatedRoute);
-
+  private navCtrl = inject(NavController);
   selectedImage = 0;
   selectedSize = 'M';
   selectedColor = '#d9a7a0';
@@ -166,4 +165,9 @@ export class ProductDetailsComponent {
       this.quantity--;
     }
   }
+
+  navigateToCart() {
+    this.navCtrl.navigateForward(['/pages/cart']);
+  }
+
 }

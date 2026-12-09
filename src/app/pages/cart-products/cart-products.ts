@@ -35,21 +35,13 @@ export class CartProductsPage {
     {
       id: 1,
       name: 'Premium Cotton T-Shirt',
-      image: 'assets/images/product-1.jpg',
+      image: 'https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600',
       size: 'M',
       color: 'Black',
       price: 799,
       quantity: 1
     },
-    {
-      id: 2,
-      name: 'Casual Denim Jeans',
-      image: 'assets/images/product-2.jpg',
-      size: '32',
-      color: 'Blue',
-      price: 1499,
-      quantity: 1
-    }
+
   ]);
 
   tryAtHome = signal(false);

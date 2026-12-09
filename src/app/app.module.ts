@@ -12,10 +12,11 @@ import {
 import { AppComponent } from './app.component';
 import { AppRoutingModule } from './app-routing.module';
 import { provideHttpClient } from '@angular/common/http';
+import { PaymentComponent } from './shared/payment/paymentComponent';
 
 
 @NgModule({
-  declarations: [AppComponent],
+  declarations: [AppComponent, PaymentComponent],
 
   imports: [
     BrowserModule,
