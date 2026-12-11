@@ -48,17 +48,33 @@ ion-toolbar {
 
 // Hero banner
 .hero-banner {
-  min-height: 210px;
+  min-height: 500px;
   border-radius: 18px;
   overflow: hidden;
+
   background:
-    linear-gradient(90deg, rgba(20, 20, 20, .85), rgba(20, 20, 20, .12)),
+    linear-gradient(
+      90deg,
+      rgba(20, 20, 20, 0.85),
+      rgba(20, 20, 20, 0.12)
+    ),
     url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000')
-    center/cover;
+      center / cover no-repeat;
+
   display: flex;
   align-items: center;
+
   padding: 22px;
-  color: white;
+  color: #fff;
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 600px) {
+  .hero-banner {
+    min-height: 210px;
+    padding: 16px;
+    border-radius: 12px;
+  }
 }
 
 .hero-content span {
@@ -188,9 +204,23 @@ ion-chip.active-category {
 
   img {
     width: 100%;
+    height: 20rem;
+    object-fit: cover;
+  }
+}
+
+@media screen and (max-width: 600px){
+  .product-image {
+  height: 190px;
+  position: relative;
+  background: #eee;
+
+  img {
+    width: 100%;
     height: 100%;
     object-fit: cover;
   }
+}
 }
 
 .discount-badge {

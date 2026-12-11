@@ -1,4 +1,13 @@
 <ion-app>
+
+  @if (showLayout()) {
+  <app-header-component></app-header-component>
+  }
+
   <ion-router-outlet></ion-router-outlet>
-  
+
+  <!-- @if (showLayout()) {
+    <app-footer-component></app-footer-component>
+  } -->
+
 </ion-app>

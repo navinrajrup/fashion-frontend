@@ -1,5 +1,5 @@
 {
-  "key": "12820360886036305934",
+  "key": "11310808834935450378",
   "data": {
     "nodes": {
       "npm:@ampproject/remapping": {
@@ -740,6 +740,330 @@
           "hash": "sha512-uKBlsrXH0IdvUn69e/KKYbZ32A06pcrUdG8LWuZ/6y33YMXZXLEEdNSwl+jKS/SrsTWqnePs8EqSWaiQM3mUGA=="
         }
       },
+      "npm:@capacitor/assets": {
+        "type": "npm",
+        "name": "npm:@capacitor/assets",
+        "data": {
+          "version": "4.0.0",
+          "packageName": "@capacitor/assets",
+          "hash": "sha512-6fi6bYunaawAZ9kkbJheB1Kon7AbqS3AYblQ2ocAnHGyO7YQX3gsgcH7hptklrpbcLT8B6KMyuBZqfDgChCyrw=="
+        }
+      },
+      "npm:ansi-regex@5.0.1": {
+        "type": "npm",
+        "name": "npm:ansi-regex@5.0.1",
+        "data": {
+          "version": "5.0.1",
+          "packageName": "ansi-regex",
+          "hash": "sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ=="
+        }
+      },
+      "npm:ansi-regex": {
+        "type": "npm",
+        "name": "npm:ansi-regex",
+        "data": {
+          "version": "6.6.0",
+          "packageName": "ansi-regex",
+          "hash": "sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g=="
+        }
+      },
+      "npm:ansi-styles@4.3.0": {
+        "type": "npm",
+        "name": "npm:ansi-styles@4.3.0",
+        "data": {
+          "version": "4.3.0",
+          "packageName": "ansi-styles",
+          "hash": "sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg=="
+        }
+      },
+      "npm:ansi-styles": {
+        "type": "npm",
+        "name": "npm:ansi-styles",
+        "data": {
+          "version": "7.0.0",
+          "packageName": "ansi-styles",
+          "hash": "sha512-kKvt3m4uwzqL0wlkPd09CmljPJGOZZ4D0fP65sqFSvPkMRKhNi+74MgIJ5QxE6SxqB4t4KyUFGg8+n5zjo6hew=="
+        }
+      },
+      "npm:ansi-styles@6.2.3": {
+        "type": "npm",
+        "name": "npm:ansi-styles@6.2.3",
+        "data": {
+          "version": "6.2.3",
+          "packageName": "ansi-styles",
+          "hash": "sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg=="
+        }
+      },
+      "npm:cliui@8.0.1": {
+        "type": "npm",
+        "name": "npm:cliui@8.0.1",
+        "data": {
+          "version": "8.0.1",
+          "packageName": "cliui",
+          "hash": "sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ=="
+        }
+      },
+      "npm:cliui": {
+        "type": "npm",
+        "name": "npm:cliui",
+        "data": {
+          "version": "9.0.1",
+          "packageName": "cliui",
+          "hash": "sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w=="
+        }
+      },
+      "npm:commander@8.3.0": {
+        "type": "npm",
+        "name": "npm:commander@8.3.0",
+        "data": {
+          "version": "8.3.0",
+          "packageName": "commander",
+          "hash": "sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww=="
+        }
+      },
+      "npm:commander": {
+        "type": "npm",
+        "name": "npm:commander",
+        "data": {
+          "version": "12.1.0",
+          "packageName": "commander",
+          "hash": "sha512-Vw8qHK3bZM9y/P10u3Vib8o/DdkvA2OtPtZvD871QKjy74Wj1WSKFILMPRPSdUSx5RFK1arlJzEtA4PkFgnbuA=="
+        }
+      },
+      "npm:debug@4.3.4": {
+        "type": "npm",
+        "name": "npm:debug@4.3.4",
+        "data": {
+          "version": "4.3.4",
+          "packageName": "debug",
+          "hash": "sha512-PRWFHuSU3eDtQJPvnNY7Jcket1j0t5OuOsFzPPzsekD52Zl8qUfFIPEiswXqIvHWGVHOgX+7G/vCNNhehwxfkQ=="
+        }
+      },
+      "npm:debug": {
+        "type": "npm",
+        "name": "npm:debug",
+        "data": {
+          "version": "4.4.3",
+          "packageName": "debug",
+          "hash": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA=="
+        }
+      },
+      "npm:emoji-regex@8.0.0": {
+        "type": "npm",
+        "name": "npm:emoji-regex@8.0.0",
+        "data": {
+          "version": "8.0.0",
+          "packageName": "emoji-regex",
+          "hash": "sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A=="
+        }
+      },
+      "npm:emoji-regex": {
+        "type": "npm",
+        "name": "npm:emoji-regex",
+        "data": {
+          "version": "10.6.0",
+          "packageName": "emoji-regex",
+          "hash": "sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A=="
+        }
+      },
+      "npm:fs-extra@10.1.0": {
+        "type": "npm",
+        "name": "npm:fs-extra@10.1.0",
+        "data": {
+          "version": "10.1.0",
+          "packageName": "fs-extra",
+          "hash": "sha512-oRXApq54ETRj4eMiFzGnHWGy+zo5raudjuxN0b8H7s/RU2oW0Wvsx9O0ACRN/kRq9E8Vu/ReskGB5o3ji+FzHQ=="
+        }
+      },
+      "npm:fs-extra@9.1.0": {
+        "type": "npm",
+        "name": "npm:fs-extra@9.1.0",
+        "data": {
+          "version": "9.1.0",
+          "packageName": "fs-extra",
+          "hash": "sha512-hcg3ZmepS30/7BSFqRvoo3DOMQu7IjqxO5nCDt+zM9XWjb33Wg7ziNT+Qvqbuc3+gWpzO02JubVyk2G4Zvo1OQ=="
+        }
+      },
+      "npm:fs-extra": {
+        "type": "npm",
+        "name": "npm:fs-extra",
+        "data": {
+          "version": "11.4.1",
+          "packageName": "fs-extra",
+          "hash": "sha512-KYAb4c9BJQI6QqGKthV68OHe0badztdXJWKo0WtBA9IuCFPTKvE5ZdUBglP833aMjhaSPNO4A5j/EkzZtGlKjA=="
+        }
+      },
+      "npm:is-fullwidth-code-point@3.0.0": {
+        "type": "npm",
+        "name": "npm:is-fullwidth-code-point@3.0.0",
+        "data": {
+          "version": "3.0.0",
+          "packageName": "is-fullwidth-code-point",
+          "hash": "sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg=="
+        }
+      },
+      "npm:is-fullwidth-code-point": {
+        "type": "npm",
+        "name": "npm:is-fullwidth-code-point",
+        "data": {
+          "version": "5.1.0",
+          "packageName": "is-fullwidth-code-point",
+          "hash": "sha512-5XHYaSyiqADb4RnZ1Bdad6cPp8Toise4TzEjcOYDHZkTCbKgiUl7WTUCpNWHuxmDt91wnsZBc9xinNzopv3JMQ=="
+        }
+      },
+      "npm:ms@2.1.2": {
+        "type": "npm",
+        "name": "npm:ms@2.1.2",
+        "data": {
+          "version": "2.1.2",
+          "packageName": "ms",
+          "hash": "sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w=="
+        }
+      },
+      "npm:ms": {
+        "type": "npm",
+        "name": "npm:ms",
+        "data": {
+          "version": "2.1.3",
+          "packageName": "ms",
+          "hash": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="
+        }
+      },
+      "npm:string-width@4.2.3": {
+        "type": "npm",
+        "name": "npm:string-width@4.2.3",
+        "data": {
+          "version": "4.2.3",
+          "packageName": "string-width",
+          "hash": "sha512-wKyQRQpjJ0sIp62ErSZdGsjMJWsap5oRNihHhu6G7JVO/9jIB6UyevL+tXuOqrng8j/cxKTWyWUwvSTriiZz/g=="
+        }
+      },
+      "npm:string-width@7.2.0": {
+        "type": "npm",
+        "name": "npm:string-width@7.2.0",
+        "data": {
+          "version": "7.2.0",
+          "packageName": "string-width",
+          "hash": "sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ=="
+        }
+      },
+      "npm:string-width": {
+        "type": "npm",
+        "name": "npm:string-width",
+        "data": {
+          "version": "8.3.0",
+          "packageName": "string-width",
+          "hash": "sha512-ZbmZM0JCihQN91dWnxoipT2KOEyHqEyfRXUyjuRhW8b/xnqPDoq4gWEVApTVa9db2wN8mmoikgFBbjh71+cGeQ=="
+        }
+      },
+      "npm:strip-ansi@6.0.1": {
+        "type": "npm",
+        "name": "npm:strip-ansi@6.0.1",
+        "data": {
+          "version": "6.0.1",
+          "packageName": "strip-ansi",
+          "hash": "sha512-Y38VPSHcqkFrCpFnQ9vuSXmquuv5oXOKpGeT6aGrr3o3Gc9AlVa6JBfUSOCnbxGGZF+/0ooI7KrPuUSztUdU5A=="
+        }
+      },
+      "npm:strip-ansi": {
+        "type": "npm",
+        "name": "npm:strip-ansi",
+        "data": {
+          "version": "7.2.0",
+          "packageName": "strip-ansi",
+          "hash": "sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w=="
+        }
+      },
+      "npm:tslib@2.6.2": {
+        "type": "npm",
+        "name": "npm:tslib@2.6.2",
+        "data": {
+          "version": "2.6.2",
+          "packageName": "tslib",
+          "hash": "sha512-AEYxH93jGFPn/a2iVAwW87VuUIkR1FVUKB77NwMF7nBTDkDrrT/Hpt/IrCJ0QXhW27jTBDcf5ZY7w6RiqTMw2Q=="
+        }
+      },
+      "npm:tslib@2.8.1": {
+        "type": "npm",
+        "name": "npm:tslib@2.8.1",
+        "data": {
+          "version": "2.8.1",
+          "packageName": "tslib",
+          "hash": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="
+        }
+      },
+      "npm:tslib": {
+        "type": "npm",
+        "name": "npm:tslib",
+        "data": {
+          "version": "2.9.1",
+          "packageName": "tslib",
+          "hash": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA=="
+        }
+      },
+      "npm:wrap-ansi@7.0.0": {
+        "type": "npm",
+        "name": "npm:wrap-ansi@7.0.0",
+        "data": {
+          "version": "7.0.0",
+          "packageName": "wrap-ansi",
+          "hash": "sha512-YVGIj2kamLSTxw6NsZjoBxfSwsn0ycdesmc4p+Q21c5zPuZ1pl+NfxVdxPtdHvmNVOQ6XSYG4AUtyt/Fi7D16Q=="
+        }
+      },
+      "npm:wrap-ansi@9.0.2": {
+        "type": "npm",
+        "name": "npm:wrap-ansi@9.0.2",
+        "data": {
+          "version": "9.0.2",
+          "packageName": "wrap-ansi",
+          "hash": "sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww=="
+        }
+      },
+      "npm:wrap-ansi": {
+        "type": "npm",
+        "name": "npm:wrap-ansi",
+        "data": {
+          "version": "10.0.2",
+          "packageName": "wrap-ansi",
+          "hash": "sha512-6OLRNZqRntVGBm26ghZ5eZhCuWWyOkRCSn8XsOIuq5stpCE/tjLbdozd93naILZig0lmD8ANfRwnhn0DLeXGlg=="
+        }
+      },
+      "npm:yargs@17.7.2": {
+        "type": "npm",
+        "name": "npm:yargs@17.7.2",
+        "data": {
+          "version": "17.7.2",
+          "packageName": "yargs",
+          "hash": "sha512-7dSzzRQ++CKnNI/krKnYRV7JKKPUXMEh61soaHKg9mrWEhzFWhFnxPxGl+69cD1Ou63C13NUPCnmIcrvqCuM6w=="
+        }
+      },
+      "npm:yargs": {
+        "type": "npm",
+        "name": "npm:yargs",
+        "data": {
+          "version": "18.1.0",
+          "packageName": "yargs",
+          "hash": "sha512-2rAgRKu54VsHkqI0/tYkmluGXHD4KW7yZoycuqDQ15QOTnc2VVfy0nN/1eMhnQLO00A+dwtK20xuCnc1YGeUyg=="
+        }
+      },
+      "npm:yargs-parser@21.1.1": {
+        "type": "npm",
+        "name": "npm:yargs-parser@21.1.1",
+        "data": {
+          "version": "21.1.1",
+          "packageName": "yargs-parser",
+          "hash": "sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw=="
+        }
+      },
+      "npm:yargs-parser": {
+        "type": "npm",
+        "name": "npm:yargs-parser",
+        "data": {
+          "version": "22.0.0",
+          "packageName": "yargs-parser",
+          "hash": "sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw=="
+        }
+      },
       "npm:@capacitor/cli": {
         "type": "npm",
         "name": "npm:@capacitor/cli",
@@ -783,6 +1107,15 @@
           "version": "8.0.6",
           "packageName": "@capacitor/keyboard",
           "hash": "sha512-Bbe+9V0qaT6dzEFJEK7BUWR01l2+vZE8FM5ITF/WgKtx+G6eGZ6d5+YiSMRJBAK0VGjdO59v8yiQ10Doa5KyvQ=="
+        }
+      },
+      "npm:@capacitor/splash-screen": {
+        "type": "npm",
+        "name": "npm:@capacitor/splash-screen",
+        "data": {
+          "version": "8.0.2",
+          "packageName": "@capacitor/splash-screen",
+          "hash": "sha512-0C6rYScr13WfAE9nPl4ScOQynmjFv9NT3Th+RZkD4ezYHmER6mcl1/lDYsv7jg3Rj3FOvLrlTlmNkUrr83kZzQ=="
         }
       },
       "npm:@capacitor/status-bar": {
@@ -846,6 +1179,15 @@
           "version": "2.0.0-beta.2",
           "packageName": "@emnapi/runtime",
           "hash": "sha512-JcrSPzPvZuNZvJqPTF9Fw25LbOJ8avzFVlaf2grmH4Cku0oGP47tRgqPZadcfj3YoZMHkFVnCYFbQM8I+i5QEw=="
+        }
+      },
+      "npm:@emnapi/runtime@1.11.3": {
+        "type": "npm",
+        "name": "npm:@emnapi/runtime@1.11.3",
+        "data": {
+          "version": "1.11.3",
+          "packageName": "@emnapi/runtime",
+          "hash": "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA=="
         }
       },
       "npm:@emnapi/runtime@2.0.0-alpha.6": {
@@ -1244,6 +1586,249 @@
           "hash": "sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ=="
         }
       },
+      "npm:@img/colour": {
+        "type": "npm",
+        "name": "npm:@img/colour",
+        "data": {
+          "version": "1.1.0",
+          "packageName": "@img/colour",
+          "hash": "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="
+        }
+      },
+      "npm:@img/sharp-darwin-arm64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-darwin-arm64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-darwin-arm64",
+          "hash": "sha512-KYADSb7k/uEBsH4qROTt7d3Kyw/6EhJ7U3cfAnS3lNLahelMWpLkCNkkYQEcC0fvo2B5v4zbRS+iNvcARKS57A=="
+        }
+      },
+      "npm:@img/sharp-darwin-x64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-darwin-x64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-darwin-x64",
+          "hash": "sha512-JmPryNzWaIMVgJp0wtGH9Cnzg2y9iZBCh0ZpydpjX81GrrJ6TV5fdZ2iqY/41dzXZNi7zUfNCrOEO/gyxb9WzA=="
+        }
+      },
+      "npm:@img/sharp-freebsd-wasm32": {
+        "type": "npm",
+        "name": "npm:@img/sharp-freebsd-wasm32",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-freebsd-wasm32",
+          "hash": "sha512-LJKJXPzEEodPm/sxojGM3Hyw+ZRLEyiGWb7kbFSKp45Myu5z6Nz8AtXvPxRPYLqrovf57fVx2vMJjp8QpyK1kw=="
+        }
+      },
+      "npm:@img/sharp-libvips-darwin-arm64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-darwin-arm64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-darwin-arm64",
+          "hash": "sha512-MJiGpG6czDeMzK6UdnrrCLYJEouGtLtsqiZZK8MOk0i+GPuKQ+lcpt7Hdi28h5Q0PLGpgTSm1AdWtAxSn6CD+A=="
+        }
+      },
+      "npm:@img/sharp-libvips-darwin-x64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-darwin-x64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-darwin-x64",
+          "hash": "sha512-jFJxbGYWkY2heVwjNBMGq0C3p/iXO185mnTXXHmMsSU++/gUJRKRaeyEkNXAMq4/G5S+0wgI9cgJi6uPI+N1xw=="
+        }
+      },
+      "npm:@img/sharp-libvips-linux-arm": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linux-arm",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linux-arm",
+          "hash": "sha512-rxz62CIW3nu8nVQtjNzLsxU3I590vF3KyD5WIlGAxkFRAF8SRgCxuwJDxMUDFoRXDohHFuBO9l3KNOBY4FfPzQ=="
+        }
+      },
+      "npm:@img/sharp-libvips-linux-arm64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linux-arm64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linux-arm64",
+          "hash": "sha512-uobFASVW42cKPBb+Vzk/ISzq9POzJ2BurZFvZqamTctzBxcAHc8mOBg3m+kxywHoDaOFziZeTg6uCcMv3s3vkA=="
+        }
+      },
+      "npm:@img/sharp-libvips-linux-ppc64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linux-ppc64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linux-ppc64",
+          "hash": "sha512-GGNQrxW1GlzSrAYU1s0e6Uf8w24xefGnqxdeC5nebMq/3vG5zhn1nejvUOEmCP97K2W8OnE3jkz+mJiYZonR9g=="
+        }
+      },
+      "npm:@img/sharp-libvips-linux-riscv64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linux-riscv64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linux-riscv64",
+          "hash": "sha512-GPkVkpYZ0SUIntq4rVW5rdw9MDYCMHnRk4rk7jUb9kyBHaK4hZIyzaco5c4scbcOrihrx00ju2moYIVwaQb76g=="
+        }
+      },
+      "npm:@img/sharp-libvips-linux-s390x": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linux-s390x",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linux-s390x",
+          "hash": "sha512-euEyiYAiYzQsQaMiD2ozdHIhv6z7zpQAQ/+DF4U+rK+WX5O/HOtoUG4gzE9RDG3SnH14fjmb0doIETOmSXIXnQ=="
+        }
+      },
+      "npm:@img/sharp-libvips-linux-x64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linux-x64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linux-x64",
+          "hash": "sha512-3VGDsRGFGVidz6AIeLWYxNlo6yZizVkEr0O3dgex6rsNHtCm6jgIj6bseSfOamn8Nq/Hcw6JZ9TxTT5ASjy+Sg=="
+        }
+      },
+      "npm:@img/sharp-libvips-linuxmusl-arm64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linuxmusl-arm64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linuxmusl-arm64",
+          "hash": "sha512-9HL8D3phclHet2O7tYDc2iCvXWwK53K2Aq8vAhyRP0sGlaaPkNrjPSIHB0Zv70OV/k2XEOfM/R/TOQZf5YqTuA=="
+        }
+      },
+      "npm:@img/sharp-libvips-linuxmusl-x64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-libvips-linuxmusl-x64",
+        "data": {
+          "version": "1.3.5",
+          "packageName": "@img/sharp-libvips-linuxmusl-x64",
+          "hash": "sha512-jqKulDPZucLJvnGhItA8h48eIiV8NbN5pPhYfv2KOYAA7JhuKSLIyrkhXcSoOpeTGpp6M9ALEPWR3WSD1lWTFg=="
+        }
+      },
+      "npm:@img/sharp-linux-arm": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linux-arm",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linux-arm",
+          "hash": "sha512-Bt+upJ9wz8U77LRFAX+Js8m4YV77rSJzQaproiujWp+iuGixrb5K7fiB45r4z6Ggr2bNKtwOTAAYz/QwfLtGjw=="
+        }
+      },
+      "npm:@img/sharp-linux-arm64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linux-arm64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linux-arm64",
+          "hash": "sha512-XcdFuf3VFqBnbe6GzK2HJVrm4qxZFjvVt7MUO3+kIY2vVVt92/6RgnFlyYPr2jIMMYh2L0u3y6Cu51W+vlDeXg=="
+        }
+      },
+      "npm:@img/sharp-linux-ppc64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linux-ppc64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linux-ppc64",
+          "hash": "sha512-kjOL3DyNNtMZp/yMMNjak5F0LrAB0tdkI23mq5vLBqKBbT/z4+Xm3BIt588j/1OIuj2/zT37B6HuuL65KLDUJQ=="
+        }
+      },
+      "npm:@img/sharp-linux-riscv64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linux-riscv64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linux-riscv64",
+          "hash": "sha512-Py3xmzx9Kdfon125Y8mhUxty+8HT002EZvXpO/5ChlBUssL7/wTsdioqe90ssgcKUacBIY6XPWDCNy3ga3vO7g=="
+        }
+      },
+      "npm:@img/sharp-linux-s390x": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linux-s390x",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linux-s390x",
+          "hash": "sha512-zaUowlVkx7BNhLh4FwTiR3rPK24BzgdS31V2FBdYZPVPqCjevlWj+UyoEvAjUEsaVAIBBWvJ3ykExLgMAIz/rQ=="
+        }
+      },
+      "npm:@img/sharp-linux-x64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linux-x64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linux-x64",
+          "hash": "sha512-z3/TzV7HWy04uyYKJwZPoUIbiKeFhDZCfDbnSs8QidcXNT+EIWm5TqveYCRqcpN3prdZsG4rp58ImdPZXmeKQQ=="
+        }
+      },
+      "npm:@img/sharp-linuxmusl-arm64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linuxmusl-arm64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linuxmusl-arm64",
+          "hash": "sha512-1Zm1Fls7MArY5PYUDb9NXjm12oKCmhMoT0gd2u+gIzzXURtEe00Z7iBOYmgHmeSOk2vnQt1mQ73wvnRoWLT5Ag=="
+        }
+      },
+      "npm:@img/sharp-linuxmusl-x64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-linuxmusl-x64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-linuxmusl-x64",
+          "hash": "sha512-PW4giS1EckJ9xRssMaqByoapbipIlHqeisneFxzyMfe6DzWm7l0n7P/6pYXisNKVG0YCLpGi2O7SHlap0qn7Fg=="
+        }
+      },
+      "npm:@img/sharp-wasm32": {
+        "type": "npm",
+        "name": "npm:@img/sharp-wasm32",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-wasm32",
+          "hash": "sha512-rHnklXQRJbyqcbSXK6mKSep9M9XM70xtiYQfwmlgzlWDgXutzvDXRL8Si2lYleuypW1VENqZoupsiKJEaS0kjg=="
+        }
+      },
+      "npm:@img/sharp-webcontainers-wasm32": {
+        "type": "npm",
+        "name": "npm:@img/sharp-webcontainers-wasm32",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-webcontainers-wasm32",
+          "hash": "sha512-N7Bw58M1wpNGLdW7i0PQ79Mrp9btFePJEee68kD1ucxBcMbEwbQHGrzClqDZ1S7eNDK5LuSqs661VwW9LilAlA=="
+        }
+      },
+      "npm:@img/sharp-win32-arm64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-win32-arm64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-win32-arm64",
+          "hash": "sha512-KpzGhqW+gri4DQI2qWNSWFluXyX6Ads+9I+zAvfTzBJGPV77M8fx7pNSrt/U9LiYpgQwLFxINl0QpKckYD5h3A=="
+        }
+      },
+      "npm:@img/sharp-win32-ia32": {
+        "type": "npm",
+        "name": "npm:@img/sharp-win32-ia32",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-win32-ia32",
+          "hash": "sha512-c/6yly6sQDY0C4f95WJ798K6pkzVETMrxCoWeaZAS7G/GKdQAgJXZZ410KhTle0xsmVYn1APJgiuSERRIgX4FQ=="
+        }
+      },
+      "npm:@img/sharp-win32-x64": {
+        "type": "npm",
+        "name": "npm:@img/sharp-win32-x64",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "@img/sharp-win32-x64",
+          "hash": "sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ=="
+        }
+      },
       "npm:@inquirer/ansi": {
         "type": "npm",
         "name": "npm:@inquirer/ansi",
@@ -1401,9 +1986,9 @@
         "type": "npm",
         "name": "npm:@ionic/angular",
         "data": {
-          "version": "9.0.13",
+          "version": "9.0.15",
           "packageName": "@ionic/angular",
-          "hash": "sha512-hElUg87bNFDmBXQ2otxSJElm4OFE3XiIF7C2MmJz0SRL3ZhF7NYi3hLgsOQrDnLsa19XE9TdDfznFpeEGzsS3Q=="
+          "hash": "sha512-rbnYVTXy+1cU+5ojpl/JrGu76Dt3Z9aLBqTRIcHaeUXqH9CTMLoVzLq80O+jrRtgteY2Wim2u5PQfBmqX9Qjfw=="
         }
       },
       "npm:@ionic/angular-toolkit": {
@@ -1428,9 +2013,9 @@
         "type": "npm",
         "name": "npm:@ionic/core",
         "data": {
-          "version": "9.0.13",
+          "version": "9.0.15",
           "packageName": "@ionic/core",
-          "hash": "sha512-0/f/QiSwuKZfEiNzXImm6lYs+a4KX2qaM90Nm+0/nno+mbM8Uh9wtbINEpo09wgdaK10kjGvmnNg+2F8bPmdFQ=="
+          "hash": "sha512-wAW5Z0VkVnwXZvtHL0JWI1uPm1XsloyaDT483mF2Wm/Tu7blLxYi0A0sITqnQS5yMBttVC02HMU7lTnotTubaA=="
         }
       },
       "npm:@ionic/utils-array": {
@@ -1451,24 +2036,6 @@
           "hash": "sha512-2EknRvMVfhnyhL1VhFkSLa5gOcycK91VnjfrTB0kbqkTFCOXyXgVLI5whzq7SLrgD9t1aqos3lMMQyVzaQ5gVA=="
         }
       },
-      "npm:fs-extra@9.1.0": {
-        "type": "npm",
-        "name": "npm:fs-extra@9.1.0",
-        "data": {
-          "version": "9.1.0",
-          "packageName": "fs-extra",
-          "hash": "sha512-hcg3ZmepS30/7BSFqRvoo3DOMQu7IjqxO5nCDt+zM9XWjb33Wg7ziNT+Qvqbuc3+gWpzO02JubVyk2G4Zvo1OQ=="
-        }
-      },
-      "npm:fs-extra": {
-        "type": "npm",
-        "name": "npm:fs-extra",
-        "data": {
-          "version": "11.4.1",
-          "packageName": "fs-extra",
-          "hash": "sha512-KYAb4c9BJQI6QqGKthV68OHe0badztdXJWKo0WtBA9IuCFPTKvE5ZdUBglP833aMjhaSPNO4A5j/EkzZtGlKjA=="
-        }
-      },
       "npm:@ionic/utils-object": {
         "type": "npm",
         "name": "npm:@ionic/utils-object",
@@ -1485,6 +2052,15 @@
           "version": "2.1.12",
           "packageName": "@ionic/utils-process",
           "hash": "sha512-Jqkgyq7zBs/v/J3YvKtQQiIcxfJyplPgECMWgdO0E1fKrrH8EF0QGHNJ9mJCn6PYe2UtHNS8JJf5G21e09DfYg=="
+        }
+      },
+      "npm:@ionic/utils-process@2.1.11": {
+        "type": "npm",
+        "name": "npm:@ionic/utils-process@2.1.11",
+        "data": {
+          "version": "2.1.11",
+          "packageName": "@ionic/utils-process",
+          "hash": "sha512-Uavxn+x8j3rDlZEk1X7YnaN6wCgbCwYQOeIjv/m94i1dzslqWhqIHEqxEyeE8HsT5Negboagg7GtQiABy+BLbA=="
         }
       },
       "npm:signal-exit@3.0.7": {
@@ -1514,6 +2090,15 @@
           "hash": "sha512-eSELBE7NWNFIHTbTC2jiMvh1ABKGIpGdUIvARsNPMNQhxJB3wpwdiVnoBoTYp+5a6UUIww4Kpg7v6S7iTctH1w=="
         }
       },
+      "npm:@ionic/utils-stream@3.1.6": {
+        "type": "npm",
+        "name": "npm:@ionic/utils-stream@3.1.6",
+        "data": {
+          "version": "3.1.6",
+          "packageName": "@ionic/utils-stream",
+          "hash": "sha512-4+Kitey1lTA1yGtnigeYNhV/0tggI3lWBMjC7tBs1K9GXa/q7q4CtOISppdh8QgtOhrhAXS2Igp8rbko/Cj+lA=="
+        }
+      },
       "npm:@ionic/utils-subprocess": {
         "type": "npm",
         "name": "npm:@ionic/utils-subprocess",
@@ -1521,6 +2106,15 @@
           "version": "3.0.1",
           "packageName": "@ionic/utils-subprocess",
           "hash": "sha512-cT4te3AQQPeIM9WCwIg8ohroJ8TjsYaMb2G4ZEgv9YzeDqHZ4JpeIKqG2SoaA3GmVQ3sOfhPM6Ox9sxphV/d1A=="
+        }
+      },
+      "npm:@ionic/utils-subprocess@2.1.14": {
+        "type": "npm",
+        "name": "npm:@ionic/utils-subprocess@2.1.14",
+        "data": {
+          "version": "2.1.14",
+          "packageName": "@ionic/utils-subprocess",
+          "hash": "sha512-nGYvyGVjU0kjPUcSRFr4ROTraT3w/7r502f5QJEsMRKTqa4eEzCshtwRk+/mpASm0kgBN5rrjYA5A/OZg8ahqg=="
         }
       },
       "npm:@ionic/utils-terminal": {
@@ -1532,85 +2126,13 @@
           "hash": "sha512-3cKScz9Jx2/Pr9ijj1OzGlBDfcmx7OMVBt4+P1uRR0SSW4cm1/y3Mo4OY3lfkuaYifMNBW8Wz6lQHbs1bihr7A=="
         }
       },
-      "npm:ansi-regex@5.0.1": {
+      "npm:@ionic/utils-terminal@2.3.4": {
         "type": "npm",
-        "name": "npm:ansi-regex@5.0.1",
+        "name": "npm:@ionic/utils-terminal@2.3.4",
         "data": {
-          "version": "5.0.1",
-          "packageName": "ansi-regex",
-          "hash": "sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ=="
-        }
-      },
-      "npm:ansi-regex": {
-        "type": "npm",
-        "name": "npm:ansi-regex",
-        "data": {
-          "version": "6.6.0",
-          "packageName": "ansi-regex",
-          "hash": "sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g=="
-        }
-      },
-      "npm:ansi-styles@4.3.0": {
-        "type": "npm",
-        "name": "npm:ansi-styles@4.3.0",
-        "data": {
-          "version": "4.3.0",
-          "packageName": "ansi-styles",
-          "hash": "sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg=="
-        }
-      },
-      "npm:ansi-styles": {
-        "type": "npm",
-        "name": "npm:ansi-styles",
-        "data": {
-          "version": "7.0.0",
-          "packageName": "ansi-styles",
-          "hash": "sha512-kKvt3m4uwzqL0wlkPd09CmljPJGOZZ4D0fP65sqFSvPkMRKhNi+74MgIJ5QxE6SxqB4t4KyUFGg8+n5zjo6hew=="
-        }
-      },
-      "npm:ansi-styles@6.2.3": {
-        "type": "npm",
-        "name": "npm:ansi-styles@6.2.3",
-        "data": {
-          "version": "6.2.3",
-          "packageName": "ansi-styles",
-          "hash": "sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg=="
-        }
-      },
-      "npm:emoji-regex@8.0.0": {
-        "type": "npm",
-        "name": "npm:emoji-regex@8.0.0",
-        "data": {
-          "version": "8.0.0",
-          "packageName": "emoji-regex",
-          "hash": "sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A=="
-        }
-      },
-      "npm:emoji-regex": {
-        "type": "npm",
-        "name": "npm:emoji-regex",
-        "data": {
-          "version": "10.6.0",
-          "packageName": "emoji-regex",
-          "hash": "sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A=="
-        }
-      },
-      "npm:is-fullwidth-code-point@3.0.0": {
-        "type": "npm",
-        "name": "npm:is-fullwidth-code-point@3.0.0",
-        "data": {
-          "version": "3.0.0",
-          "packageName": "is-fullwidth-code-point",
-          "hash": "sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg=="
-        }
-      },
-      "npm:is-fullwidth-code-point": {
-        "type": "npm",
-        "name": "npm:is-fullwidth-code-point",
-        "data": {
-          "version": "5.1.0",
-          "packageName": "is-fullwidth-code-point",
-          "hash": "sha512-5XHYaSyiqADb4RnZ1Bdad6cPp8Toise4TzEjcOYDHZkTCbKgiUl7WTUCpNWHuxmDt91wnsZBc9xinNzopv3JMQ=="
+          "version": "2.3.4",
+          "packageName": "@ionic/utils-terminal",
+          "hash": "sha512-cEiMFl3jklE0sW60r8JHH3ijFTwh/jkdEKWbylSyExQwZ8pPuwoXz7gpkWoJRLuoRHHSvg+wzNYyPJazIHfoJA=="
         }
       },
       "npm:slice-ansi@4.0.0": {
@@ -1638,78 +2160,6 @@
           "version": "10.0.1",
           "packageName": "slice-ansi",
           "hash": "sha512-CJKEH3zwVX4bOnE+bFbmh+JK/YMT9VAazqBsVBTesnYKXlNtz6oVmrhNp1jHrxHzscuUkWiKZpzNzFraZcrorg=="
-        }
-      },
-      "npm:string-width@4.2.3": {
-        "type": "npm",
-        "name": "npm:string-width@4.2.3",
-        "data": {
-          "version": "4.2.3",
-          "packageName": "string-width",
-          "hash": "sha512-wKyQRQpjJ0sIp62ErSZdGsjMJWsap5oRNihHhu6G7JVO/9jIB6UyevL+tXuOqrng8j/cxKTWyWUwvSTriiZz/g=="
-        }
-      },
-      "npm:string-width@7.2.0": {
-        "type": "npm",
-        "name": "npm:string-width@7.2.0",
-        "data": {
-          "version": "7.2.0",
-          "packageName": "string-width",
-          "hash": "sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ=="
-        }
-      },
-      "npm:string-width": {
-        "type": "npm",
-        "name": "npm:string-width",
-        "data": {
-          "version": "8.3.0",
-          "packageName": "string-width",
-          "hash": "sha512-ZbmZM0JCihQN91dWnxoipT2KOEyHqEyfRXUyjuRhW8b/xnqPDoq4gWEVApTVa9db2wN8mmoikgFBbjh71+cGeQ=="
-        }
-      },
-      "npm:strip-ansi@6.0.1": {
-        "type": "npm",
-        "name": "npm:strip-ansi@6.0.1",
-        "data": {
-          "version": "6.0.1",
-          "packageName": "strip-ansi",
-          "hash": "sha512-Y38VPSHcqkFrCpFnQ9vuSXmquuv5oXOKpGeT6aGrr3o3Gc9AlVa6JBfUSOCnbxGGZF+/0ooI7KrPuUSztUdU5A=="
-        }
-      },
-      "npm:strip-ansi": {
-        "type": "npm",
-        "name": "npm:strip-ansi",
-        "data": {
-          "version": "7.2.0",
-          "packageName": "strip-ansi",
-          "hash": "sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w=="
-        }
-      },
-      "npm:wrap-ansi@7.0.0": {
-        "type": "npm",
-        "name": "npm:wrap-ansi@7.0.0",
-        "data": {
-          "version": "7.0.0",
-          "packageName": "wrap-ansi",
-          "hash": "sha512-YVGIj2kamLSTxw6NsZjoBxfSwsn0ycdesmc4p+Q21c5zPuZ1pl+NfxVdxPtdHvmNVOQ6XSYG4AUtyt/Fi7D16Q=="
-        }
-      },
-      "npm:wrap-ansi@9.0.2": {
-        "type": "npm",
-        "name": "npm:wrap-ansi@9.0.2",
-        "data": {
-          "version": "9.0.2",
-          "packageName": "wrap-ansi",
-          "hash": "sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww=="
-        }
-      },
-      "npm:wrap-ansi": {
-        "type": "npm",
-        "name": "npm:wrap-ansi",
-        "data": {
-          "version": "10.0.2",
-          "packageName": "wrap-ansi",
-          "hash": "sha512-6OLRNZqRntVGBm26ghZ5eZhCuWWyOkRCSn8XsOIuq5stpCE/tjLbdozd93naILZig0lmD8ANfRwnhn0DLeXGlg=="
         }
       },
       "npm:@isaacs/fs-minipass": {
@@ -2162,24 +2612,6 @@
           "hash": "sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q=="
         }
       },
-      "npm:yargs-parser@21.1.1": {
-        "type": "npm",
-        "name": "npm:yargs-parser@21.1.1",
-        "data": {
-          "version": "21.1.1",
-          "packageName": "yargs-parser",
-          "hash": "sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw=="
-        }
-      },
-      "npm:yargs-parser": {
-        "type": "npm",
-        "name": "npm:yargs-parser",
-        "data": {
-          "version": "22.0.0",
-          "packageName": "yargs-parser",
-          "hash": "sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw=="
-        }
-      },
       "npm:@nx/eslint": {
         "type": "npm",
         "name": "npm:@nx/eslint",
@@ -2214,6 +2646,15 @@
           "version": "7.8.5",
           "packageName": "semver",
           "hash": "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA=="
+        }
+      },
+      "npm:semver@7.8.6": {
+        "type": "npm",
+        "name": "npm:semver@7.8.6",
+        "data": {
+          "version": "7.8.6",
+          "packageName": "semver",
+          "hash": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="
         }
       },
       "npm:@babel/helper-create-class-features-plugin@7.29.13": {
@@ -3395,6 +3836,15 @@
           "hash": "sha512-Vo9nkhfZxDB/sBiqIY3pjDC4mOSyure+AFlEW5hcy/tRE82MqCXjRN4InnVNMldinRt0dLYqg4HAU2XPq5e1LA=="
         }
       },
+      "npm:@prettier/plugin-xml": {
+        "type": "npm",
+        "name": "npm:@prettier/plugin-xml",
+        "data": {
+          "version": "2.2.0",
+          "packageName": "@prettier/plugin-xml",
+          "hash": "sha512-UWRmygBsyj4bVXvDiqSccwT1kmsorcwQwaIy30yVh8T+Gspx4OlC0shX1y+ZuwXZvgnafmpRYKks0bAu9urJew=="
+        }
+      },
       "npm:@rolldown/binding-android-arm-eabi": {
         "type": "npm",
         "name": "npm:@rolldown/binding-android-arm-eabi",
@@ -3791,6 +4241,24 @@
           "hash": "sha512-tz6h9MI/s0WwNsfGbSguo9+xnerWam8NI8/U3VUS9MNMviTYyg3Ymz5XniSM9PGFnbd2xhhmyJhHHaFmy9mYog=="
         }
       },
+      "npm:@trapezedev/gradle-parse": {
+        "type": "npm",
+        "name": "npm:@trapezedev/gradle-parse",
+        "data": {
+          "version": "7.1.13",
+          "packageName": "@trapezedev/gradle-parse",
+          "hash": "sha512-fWXhxfb/QiVRcCjypx9IWJ3r9XUJaBd68a71nmlWba0sM5lHjteZU1hACCoOo6ygRP9nAPTapyCrrOgtJIOL7A=="
+        }
+      },
+      "npm:@trapezedev/project": {
+        "type": "npm",
+        "name": "npm:@trapezedev/project",
+        "data": {
+          "version": "7.1.13",
+          "packageName": "@trapezedev/project",
+          "hash": "sha512-RnYuCYxYs/XW+5DCZlUdoJ81PsoC9nQUy2lNaY7VX9a/aMo62PwoodTwb+jokP/jobxLJvQXOu8B1KFWKCrXCQ=="
+        }
+      },
       "npm:@tybys/wasm-util": {
         "type": "npm",
         "name": "npm:@tybys/wasm-util",
@@ -4050,6 +4518,15 @@
           "version": "5.1.1",
           "packageName": "@vitest/spy",
           "hash": "sha512-6K8C6alQG1/Yc8/ZI22iJS7JEsxPdVzqtqDq+/xM4Z0mGVykemMVjLhqMy/q6/IHYG3kKD8hKSwRen/ZdyI9vQ=="
+        }
+      },
+      "npm:@xml-tools/parser": {
+        "type": "npm",
+        "name": "npm:@xml-tools/parser",
+        "data": {
+          "version": "1.0.12",
+          "packageName": "@xml-tools/parser",
+          "hash": "sha512-YNIPbmr/7ClPpWyk0MLImLBLyVLgW+BeOkbd4UDp8w0tCcgU8lmA4karXBF9EQwaQzDTzaBbJtmSA0G2NKKlPA=="
         }
       },
       "npm:@xmldom/xmldom": {
@@ -4385,6 +4862,15 @@
           "hash": "sha512-DkVaaQHymRhpYEYo9x1oo7Q7B0Y6KJUsjm3c9eTyFDby4MHLBTwZ6ZDWBel5zrYxj1WsZgC5oLpiz+93MluXeA=="
         }
       },
+      "npm:boolbase@1.0.0": {
+        "type": "npm",
+        "name": "npm:boolbase@1.0.0",
+        "data": {
+          "version": "1.0.0",
+          "packageName": "boolbase",
+          "hash": "sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww=="
+        }
+      },
       "npm:bplist-creator": {
         "type": "npm",
         "name": "npm:bplist-creator",
@@ -4583,6 +5069,15 @@
           "hash": "sha512-rddelWYNPRrXq6PtNEN2S3f6t9ILzvqaN5pVgi4kqt9jHQaXIial9PznB5iSPVlQSLNaaH22ItWz3EJtQ10+OA=="
         }
       },
+      "npm:chevrotain": {
+        "type": "npm",
+        "name": "npm:chevrotain",
+        "data": {
+          "version": "7.1.1",
+          "packageName": "chevrotain",
+          "hash": "sha512-wy3mC1x4ye+O+QkEinVJkPf5u2vsrDIYW9G7ZuwFl6v/Yu0LwUuT2POsb+NUWApebyxfkQq6+yDfRExbnI5rcw=="
+        }
+      },
       "npm:chownr": {
         "type": "npm",
         "name": "npm:chownr",
@@ -4646,24 +5141,6 @@
           "hash": "sha512-ouuZd4/dm2Sw5Gmqy6bGyNNNe1qt9RpmxveLSO7KcgsTnU7RXfsw+/bukWGo1abgBiMAic068rclZsO4IWmmxQ=="
         }
       },
-      "npm:cliui": {
-        "type": "npm",
-        "name": "npm:cliui",
-        "data": {
-          "version": "9.0.1",
-          "packageName": "cliui",
-          "hash": "sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w=="
-        }
-      },
-      "npm:cliui@8.0.1": {
-        "type": "npm",
-        "name": "npm:cliui@8.0.1",
-        "data": {
-          "version": "8.0.1",
-          "packageName": "cliui",
-          "hash": "sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ=="
-        }
-      },
       "npm:clone": {
         "type": "npm",
         "name": "npm:clone",
@@ -4716,15 +5193,6 @@
           "version": "1.0.8",
           "packageName": "combined-stream",
           "hash": "sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg=="
-        }
-      },
-      "npm:commander": {
-        "type": "npm",
-        "name": "npm:commander",
-        "data": {
-          "version": "12.1.0",
-          "packageName": "commander",
-          "hash": "sha512-Vw8qHK3bZM9y/P10u3Vib8o/DdkvA2OtPtZvD871QKjy74Wj1WSKFILMPRPSdUSx5RFK1arlJzEtA4PkFgnbuA=="
         }
       },
       "npm:content-disposition": {
@@ -4835,6 +5303,15 @@
           "hash": "sha512-snmjEVXy+1LnwXdxhYvTMj1d9tOh4HxkA1YmoayVBeeyR2C14Pum7fcxJIm4SswYspVy866eYNwlH6xC3/VH5g=="
         }
       },
+      "npm:css-select@4.3.0": {
+        "type": "npm",
+        "name": "npm:css-select@4.3.0",
+        "data": {
+          "version": "4.3.0",
+          "packageName": "css-select",
+          "hash": "sha512-wPpOYtnsVontu2mODhA19JrqWxNsfdatRKd64kmpRbQgh1KtItko5sTnEpPdpSaJszTOhEMlF/RPz28qj4HqhQ=="
+        }
+      },
       "npm:css-what": {
         "type": "npm",
         "name": "npm:css-what",
@@ -4842,6 +5319,15 @@
           "version": "8.0.0",
           "packageName": "css-what",
           "hash": "sha512-DH0Bqq3DNp5tdOReuNyAA+Ev4Y2GS5FMbZpeTLP6C4CDi0h5nL0BmUPChXw3o/qbHLDWHl49sbNqQVY7bMSDdw=="
+        }
+      },
+      "npm:css-what@6.2.2": {
+        "type": "npm",
+        "name": "npm:css-what@6.2.2",
+        "data": {
+          "version": "6.2.2",
+          "packageName": "css-what",
+          "hash": "sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA=="
         }
       },
       "npm:data-urls": {
@@ -4860,15 +5346,6 @@
           "version": "1.11.23",
           "packageName": "dayjs",
           "hash": "sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ=="
-        }
-      },
-      "npm:debug": {
-        "type": "npm",
-        "name": "npm:debug",
-        "data": {
-          "version": "4.4.3",
-          "packageName": "debug",
-          "hash": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA=="
         }
       },
       "npm:decimal.js": {
@@ -4943,6 +5420,15 @@
           "hash": "sha512-epZuWb/6Q62L+nDHJc/hQAqf8pylsqgk3BpZXVBx1CDnr3nkrVNn73Uu1rXcFzkNcc+hkP3whuOg7JZYaQB65Q=="
         }
       },
+      "npm:diff": {
+        "type": "npm",
+        "name": "npm:diff",
+        "data": {
+          "version": "5.2.2",
+          "packageName": "diff",
+          "hash": "sha512-vtcDfH3TOjP8UekytvnHH1o1P4FcUdt4eQ1Y+Abap1tk/OB2MWQvcwS2ClCd1zuIhc3JKOx6p3kod8Vfys3E+A=="
+        }
+      },
       "npm:dom-serializer": {
         "type": "npm",
         "name": "npm:dom-serializer",
@@ -4950,6 +5436,15 @@
           "version": "3.1.1",
           "packageName": "dom-serializer",
           "hash": "sha512-4MEa38/QexBob6gFNwu+EGdWvhJ1OKuNwdYY3Y3NyeWDQfnGeDYQUDfIRzWu5B5gsv03so2Uxd28YC6zrsx3Lw=="
+        }
+      },
+      "npm:dom-serializer@1.4.1": {
+        "type": "npm",
+        "name": "npm:dom-serializer@1.4.1",
+        "data": {
+          "version": "1.4.1",
+          "packageName": "dom-serializer",
+          "hash": "sha512-VHwB3KfrcOOkelEG2ZOfxqLZdfkil8PtJi4P8N2MMXucZq2yLp75ClViUlOVwyoHEDjYU433Aq+5zWP61+RGag=="
         }
       },
       "npm:domelementtype": {
@@ -4961,6 +5456,15 @@
           "hash": "sha512-umCQid3jKbDmVjx8jGaW7uUykm4DEUeyV21hPxNMo2nV955DhUThwqyOIDtreepP31hl84X7G5U9ZfsWvIB3Pg=="
         }
       },
+      "npm:domelementtype@2.3.0": {
+        "type": "npm",
+        "name": "npm:domelementtype@2.3.0",
+        "data": {
+          "version": "2.3.0",
+          "packageName": "domelementtype",
+          "hash": "sha512-OLETBj6w0OsagBwdXnPdN0cnMfF9opN69co+7ZrbfPGrdpPVNBUj02spi6B1N7wChLQiPn4CSH/zJvXw56gmHw=="
+        }
+      },
       "npm:domhandler": {
         "type": "npm",
         "name": "npm:domhandler",
@@ -4970,6 +5474,15 @@
           "hash": "sha512-gYzvtM72ZtxQO0T048kd6HWSbbGCNOUwcnfQ01cqIJ4X2IYKFFHZ5mKvrQETcFXxsRObZulDaKmy//R7TPtsBg=="
         }
       },
+      "npm:domhandler@4.3.1": {
+        "type": "npm",
+        "name": "npm:domhandler@4.3.1",
+        "data": {
+          "version": "4.3.1",
+          "packageName": "domhandler",
+          "hash": "sha512-GrwoxYN+uWlzO8uhUXRl0P+kHE4GtVPfYzVLcUxPL7KNdHKj66vvlhiweIHqYYXWlw+T8iLMp42Lm67ghw4WMQ=="
+        }
+      },
       "npm:domutils": {
         "type": "npm",
         "name": "npm:domutils",
@@ -4977,6 +5490,15 @@
           "version": "4.0.2",
           "packageName": "domutils",
           "hash": "sha512-qI4JLRKnSzqFqr7hAlS5xQDusBCjKSEG4t4+7aNrIQMHBcsC2TGEhuyABJdYkgSewL57PNLYEiibY2iPKhKpaA=="
+        }
+      },
+      "npm:domutils@2.8.0": {
+        "type": "npm",
+        "name": "npm:domutils@2.8.0",
+        "data": {
+          "version": "2.8.0",
+          "packageName": "domutils",
+          "hash": "sha512-w96Cjofp72M5IIhpjgobBimYEfoPjx1Vx0BSX9P30WBdZW2WIKU0T1Bd0kz2eNZ9ikjKgHbEyKx8BB6H1L3h3A=="
         }
       },
       "npm:dotenv": {
@@ -5103,6 +5625,15 @@
           "version": "8.1.0",
           "packageName": "entities",
           "hash": "sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA=="
+        }
+      },
+      "npm:entities@2.2.0": {
+        "type": "npm",
+        "name": "npm:entities@2.2.0",
+        "data": {
+          "version": "2.2.0",
+          "packageName": "entities",
+          "hash": "sha512-p92if5Nz619I0w+akJrLZH0MX0Pb5DX39XOwQTtXSdQQOaYH03S1uIQp4mhOZtAXrxq4ViO67YTiLBo2638o9A=="
         }
       },
       "npm:entities@9.0.0": {
@@ -5699,6 +6230,15 @@
           "hash": "sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw=="
         }
       },
+      "npm:gradle-to-js": {
+        "type": "npm",
+        "name": "npm:gradle-to-js",
+        "data": {
+          "version": "2.0.1",
+          "packageName": "gradle-to-js",
+          "hash": "sha512-is3hDn9zb8XXnjbEeAEIqxTpLHUiGBqjegLmXPuyMBfKAggpadWFku4/AP8iYAGBX6qR9/5UIUIp47V0XI3aMw=="
+        }
+      },
       "npm:has-flag": {
         "type": "npm",
         "name": "npm:has-flag",
@@ -5742,6 +6282,15 @@
           "version": "2.0.4",
           "packageName": "hasown",
           "hash": "sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A=="
+        }
+      },
+      "npm:he": {
+        "type": "npm",
+        "name": "npm:he",
+        "data": {
+          "version": "1.2.0",
+          "packageName": "he",
+          "hash": "sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw=="
         }
       },
       "npm:hookified": {
@@ -6329,6 +6878,15 @@
           "hash": "sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw=="
         }
       },
+      "npm:lodash": {
+        "type": "npm",
+        "name": "npm:lodash",
+        "data": {
+          "version": "4.18.1",
+          "packageName": "lodash",
+          "hash": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="
+        }
+      },
       "npm:lodash.debounce": {
         "type": "npm",
         "name": "npm:lodash.debounce",
@@ -6390,6 +6948,15 @@
           "version": "4.0.1",
           "packageName": "lodash.isstring",
           "hash": "sha512-0wJxfxH1wgO3GrbuP+dTTk7op+6L41QCXbGINEmD+ny/G/eCqGzxyCsh7159S+mgDDcoarnBw6PC1PS5+wUGgw=="
+        }
+      },
+      "npm:lodash.merge": {
+        "type": "npm",
+        "name": "npm:lodash.merge",
+        "data": {
+          "version": "4.6.2",
+          "packageName": "lodash.merge",
+          "hash": "sha512-0KpjqXRVvrYyCsX1swR/XTK0va6VQkQM6MNo7PqW77ByjAhoARA8EfrP1N4+KlKj8YS0ZUCtRT/YUuhyYDujIQ=="
         }
       },
       "npm:lodash.once": {
@@ -6509,15 +7076,6 @@
           "hash": "sha512-Y3wQdFg2Va6etvQ5I82yUhGdsKrcYox6p7FfL1LbK2J4V01F9TGlepTIhnK24t7koZibmg82KGglhA1XK5IsLQ=="
         }
       },
-      "npm:ms": {
-        "type": "npm",
-        "name": "npm:ms",
-        "data": {
-          "version": "2.1.3",
-          "packageName": "ms",
-          "hash": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="
-        }
-      },
       "npm:msgpackr": {
         "type": "npm",
         "name": "npm:msgpackr",
@@ -6581,6 +7139,69 @@
           "hash": "sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg=="
         }
       },
+      "npm:node-fetch": {
+        "type": "npm",
+        "name": "npm:node-fetch",
+        "data": {
+          "version": "2.7.0",
+          "packageName": "node-fetch",
+          "hash": "sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A=="
+        }
+      },
+      "npm:tr46@0.0.3": {
+        "type": "npm",
+        "name": "npm:tr46@0.0.3",
+        "data": {
+          "version": "0.0.3",
+          "packageName": "tr46",
+          "hash": "sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw=="
+        }
+      },
+      "npm:tr46": {
+        "type": "npm",
+        "name": "npm:tr46",
+        "data": {
+          "version": "7.0.0",
+          "packageName": "tr46",
+          "hash": "sha512-BcDSDW+SIGWVOns1Zm6Yg91q9AEj7eaID0QDY9oIqJD1A8dscNwMcl9Sms2DeuWCNov1X0/oXanHGYQBSLwZsg=="
+        }
+      },
+      "npm:webidl-conversions@3.0.1": {
+        "type": "npm",
+        "name": "npm:webidl-conversions@3.0.1",
+        "data": {
+          "version": "3.0.1",
+          "packageName": "webidl-conversions",
+          "hash": "sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ=="
+        }
+      },
+      "npm:webidl-conversions": {
+        "type": "npm",
+        "name": "npm:webidl-conversions",
+        "data": {
+          "version": "8.0.1",
+          "packageName": "webidl-conversions",
+          "hash": "sha512-BMhLD/Sw+GbJC21C/UgyaZX41nPt8bUTg+jWyDeg7e7YN4xOM05YPSIXceACnXVtqyEw/LMClUQMtMZ+PGGpqQ=="
+        }
+      },
+      "npm:whatwg-url@5.0.0": {
+        "type": "npm",
+        "name": "npm:whatwg-url@5.0.0",
+        "data": {
+          "version": "5.0.0",
+          "packageName": "whatwg-url",
+          "hash": "sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw=="
+        }
+      },
+      "npm:whatwg-url": {
+        "type": "npm",
+        "name": "npm:whatwg-url",
+        "data": {
+          "version": "17.3.0",
+          "packageName": "whatwg-url",
+          "hash": "sha512-KwOAJrpf+GTgBvcBQJcP38sMF0DsQKdwtG+TxM2pW44P6E5k0hDbWrDmyuJDIF0Uef0aQq0ZoJs+5oI+k8ddhg=="
+        }
+      },
       "npm:node-gyp-build-optional-packages": {
         "type": "npm",
         "name": "npm:node-gyp-build-optional-packages",
@@ -6588,6 +7209,33 @@
           "version": "5.2.2",
           "packageName": "node-gyp-build-optional-packages",
           "hash": "sha512-s+w+rBWnpTMwSFbaE0UXsRlg7hU4FjekKU4eyAih5T8nJuNZT1nNsskXpxmeqSK9UzkBl6UgRlnKc8hz8IEqOw=="
+        }
+      },
+      "npm:node-html-parser": {
+        "type": "npm",
+        "name": "npm:node-html-parser",
+        "data": {
+          "version": "5.4.2",
+          "packageName": "node-html-parser",
+          "hash": "sha512-RaBPP3+51hPne/OolXxcz89iYvQvKOydaqoePpOgXcrOKZhjVIzmpKZz+Hd/RBO2/zN2q6CNJhQzucVz+u3Jyw=="
+        }
+      },
+      "npm:nth-check@2.1.1": {
+        "type": "npm",
+        "name": "npm:nth-check@2.1.1",
+        "data": {
+          "version": "2.1.1",
+          "packageName": "nth-check",
+          "hash": "sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w=="
+        }
+      },
+      "npm:nth-check": {
+        "type": "npm",
+        "name": "npm:nth-check",
+        "data": {
+          "version": "3.0.1",
+          "packageName": "nth-check",
+          "hash": "sha512-GX0gsdbGVCgnRgbeGaubfjpBXyYRWOOCVeYh08bSQvDZqxz5ndXs1OTfAt/h36G1xvI94YIspsI0sVFqAV9+RQ=="
         }
       },
       "npm:node-releases": {
@@ -6615,15 +7263,6 @@
           "version": "4.0.1",
           "packageName": "npm-run-path",
           "hash": "sha512-S48WzZW777zhNIrn7gxOlISNAqi9ZC/uQFnRdbeIHhZhCA6UqpkOT8T1G7BvfdgP4Er8gF4sUbaS0i7QvIfCWw=="
-        }
-      },
-      "npm:nth-check": {
-        "type": "npm",
-        "name": "npm:nth-check",
-        "data": {
-          "version": "3.0.1",
-          "packageName": "nth-check",
-          "hash": "sha512-GX0gsdbGVCgnRgbeGaubfjpBXyYRWOOCVeYh08bSQvDZqxz5ndXs1OTfAt/h36G1xvI94YIspsI0sVFqAV9+RQ=="
         }
       },
       "npm:nx": {
@@ -6689,24 +7328,6 @@
           "hash": "sha512-oMA2dcrw6u0YfxJQXm342bFKX/E4sG9rbTzO9ptUcR/e8A33cHuvStiYOwH7fszkZlZ1z/ta9AAoPk2F4qIOHA=="
         }
       },
-      "npm:tslib@2.8.1": {
-        "type": "npm",
-        "name": "npm:tslib@2.8.1",
-        "data": {
-          "version": "2.8.1",
-          "packageName": "tslib",
-          "hash": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="
-        }
-      },
-      "npm:tslib": {
-        "type": "npm",
-        "name": "npm:tslib",
-        "data": {
-          "version": "2.9.1",
-          "packageName": "tslib",
-          "hash": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA=="
-        }
-      },
       "npm:undici@7.30.1": {
         "type": "npm",
         "name": "npm:undici@7.30.1",
@@ -6741,24 +7362,6 @@
           "version": "2.0.2",
           "packageName": "which",
           "hash": "sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA=="
-        }
-      },
-      "npm:yargs@17.7.2": {
-        "type": "npm",
-        "name": "npm:yargs@17.7.2",
-        "data": {
-          "version": "17.7.2",
-          "packageName": "yargs",
-          "hash": "sha512-7dSzzRQ++CKnNI/krKnYRV7JKKPUXMEh61soaHKg9mrWEhzFWhFnxPxGl+69cD1Ou63C13NUPCnmIcrvqCuM6w=="
-        }
-      },
-      "npm:yargs": {
-        "type": "npm",
-        "name": "npm:yargs",
-        "data": {
-          "version": "18.1.0",
-          "packageName": "yargs",
-          "hash": "sha512-2rAgRKu54VsHkqI0/tYkmluGXHD4KW7yZoycuqDQ15QOTnc2VVfy0nN/1eMhnQLO00A+dwtK20xuCnc1YGeUyg=="
         }
       },
       "npm:object-assign": {
@@ -7058,6 +7661,15 @@
           "hash": "sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g=="
         }
       },
+      "npm:prettier": {
+        "type": "npm",
+        "name": "npm:prettier",
+        "data": {
+          "version": "2.8.8",
+          "packageName": "prettier",
+          "hash": "sha512-tdN8qQGvNjw4CHbY+XXk0JgCXn9QiF21a55rBe5LJAU+kDyC4WQn4+awm2Xfk2lQMk5fKup9XgzTZtGkjBdP9Q=="
+        }
+      },
       "npm:proc-log": {
         "type": "npm",
         "name": "npm:proc-log",
@@ -7191,6 +7803,15 @@
           "version": "10.3.0",
           "packageName": "regenerate-unicode-properties",
           "hash": "sha512-9ns8odR8e9q3otKeHj3DE80jZYKg6zVeZKE+zQmRKXFoVUcuiTGeO6iusDhPRoIQQPVPRvH+SfBhrTud4eczuw=="
+        }
+      },
+      "npm:regexp-to-ast": {
+        "type": "npm",
+        "name": "npm:regexp-to-ast",
+        "data": {
+          "version": "0.5.0",
+          "packageName": "regexp-to-ast",
+          "hash": "sha512-tlbJqcMHnPKI9zSrystikWKwHkBqu2a/Sgw01h3zFjvYrMxEDYHzzoMZnUrbIfpTFEsoRnnviOXNCzFiSc54Qw=="
         }
       },
       "npm:regexpu-core": {
@@ -7517,6 +8138,15 @@
           "hash": "sha512-5f3k2PbGGp+YtKJjOItpg3P99IMD84E4HOvcfleTb5joCHNXYLsR9yWFPOYGgaeMPDubQILTCMdsFb2OMeOjtg=="
         }
       },
+      "npm:sax@1.6.1": {
+        "type": "npm",
+        "name": "npm:sax@1.6.1",
+        "data": {
+          "version": "1.6.1",
+          "packageName": "sax",
+          "hash": "sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q=="
+        }
+      },
       "npm:saxes": {
         "type": "npm",
         "name": "npm:saxes",
@@ -7551,6 +8181,15 @@
           "version": "1.2.0",
           "packageName": "setprototypeof",
           "hash": "sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw=="
+        }
+      },
+      "npm:sharp": {
+        "type": "npm",
+        "name": "npm:sharp",
+        "data": {
+          "version": "0.35.6",
+          "packageName": "sharp",
+          "hash": "sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA=="
         }
       },
       "npm:shebang-command": {
@@ -7877,15 +8516,6 @@
           "hash": "sha512-FTxc8u8Kl2tz0Lat1u8ksvcy8bwHRyEMawwTWybo51JqaC6O7SvfuhAKg+Ld6VqyIe2QRJBzY9HA7y2WyFRT2w=="
         }
       },
-      "npm:tr46": {
-        "type": "npm",
-        "name": "npm:tr46",
-        "data": {
-          "version": "7.0.0",
-          "packageName": "tr46",
-          "hash": "sha512-BcDSDW+SIGWVOns1Zm6Yg91q9AEj7eaID0QDY9oIqJD1A8dscNwMcl9Sms2DeuWCNov1X0/oXanHGYQBSLwZsg=="
-        }
-      },
       "npm:tree-kill": {
         "type": "npm",
         "name": "npm:tree-kill",
@@ -8147,15 +8777,6 @@
           "hash": "sha512-pF0uTATIDYJFeEX4GDD5zjOe2jU9EJbBRcpcGPonUcao7eSp2hl6VA0b2Ims9jisMX33x6zgnozvaBCEsXNGPw=="
         }
       },
-      "npm:webidl-conversions": {
-        "type": "npm",
-        "name": "npm:webidl-conversions",
-        "data": {
-          "version": "8.0.1",
-          "packageName": "webidl-conversions",
-          "hash": "sha512-BMhLD/Sw+GbJC21C/UgyaZX41nPt8bUTg+jWyDeg7e7YN4xOM05YPSIXceACnXVtqyEw/LMClUQMtMZ+PGGpqQ=="
-        }
-      },
       "npm:whatwg-mimetype": {
         "type": "npm",
         "name": "npm:whatwg-mimetype",
@@ -8163,15 +8784,6 @@
           "version": "5.0.0",
           "packageName": "whatwg-mimetype",
           "hash": "sha512-sXcNcHOC51uPGF0P/D4NVtrkjSU2fNsm9iog4ZvZJsL3rjoDAzXZhkm2MWt1y+PUdggKAYVoMAIYcs78wJ51Cw=="
-        }
-      },
-      "npm:whatwg-url": {
-        "type": "npm",
-        "name": "npm:whatwg-url",
-        "data": {
-          "version": "17.3.0",
-          "packageName": "whatwg-url",
-          "hash": "sha512-KwOAJrpf+GTgBvcBQJcP38sMF0DsQKdwtG+TxM2pW44P6E5k0hDbWrDmyuJDIF0Uef0aQq0ZoJs+5oI+k8ddhg=="
         }
       },
       "npm:why-is-node-running": {
@@ -8210,6 +8822,15 @@
           "hash": "sha512-dDaoWzc9EP2fp9FS9PVZUkyvFxY4y1TOV9pcKaKLk++Ei/qb97XDFEVP7GnW7Osii/TzVABJ0jq2F+9/lq0TVA=="
         }
       },
+      "npm:xml-js": {
+        "type": "npm",
+        "name": "npm:xml-js",
+        "data": {
+          "version": "1.6.11",
+          "packageName": "xml-js",
+          "hash": "sha512-7rVi2KMfwfWFl+GpPg6m80IVMWXLRjO+PxTq7V2CDhoGak0wzYzFgUY2m4XJ47OGdXd8eLE8EmwfAmdjw7lC1g=="
+        }
+      },
       "npm:xml-name-validator": {
         "type": "npm",
         "name": "npm:xml-name-validator",
@@ -8235,6 +8856,15 @@
           "version": "2.2.0",
           "packageName": "xmlchars",
           "hash": "sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw=="
+        }
+      },
+      "npm:xpath": {
+        "type": "npm",
+        "name": "npm:xpath",
+        "data": {
+          "version": "0.0.32",
+          "packageName": "xpath",
+          "hash": "sha512-rxMJhSIoiO8vXcWvSifKqhvV96GjiD5wYb8/QHdoRyQvraTpp4IEv944nhGausZZ3u7dhQXteZuZbaqfpB7uYw=="
         }
       },
       "npm:xxhash-wasm": {
@@ -8401,11 +9031,28 @@
       "node_modules/@cacheable/utils": "npm:@cacheable/utils",
       "node_modules/@capacitor/android": "npm:@capacitor/android",
       "node_modules/@capacitor/app": "npm:@capacitor/app",
+      "node_modules/@capacitor/assets": "npm:@capacitor/assets",
+      "node_modules/@capacitor/assets/node_modules/ansi-regex": "npm:ansi-regex@5.0.1",
+      "node_modules/@capacitor/assets/node_modules/ansi-styles": "npm:ansi-styles@4.3.0",
+      "node_modules/@capacitor/assets/node_modules/cliui": "npm:cliui@8.0.1",
+      "node_modules/@capacitor/assets/node_modules/commander": "npm:commander@8.3.0",
+      "node_modules/@capacitor/assets/node_modules/debug": "npm:debug@4.3.4",
+      "node_modules/@capacitor/assets/node_modules/emoji-regex": "npm:emoji-regex@8.0.0",
+      "node_modules/@capacitor/assets/node_modules/fs-extra": "npm:fs-extra@10.1.0",
+      "node_modules/@capacitor/assets/node_modules/is-fullwidth-code-point": "npm:is-fullwidth-code-point@3.0.0",
+      "node_modules/@capacitor/assets/node_modules/ms": "npm:ms@2.1.2",
+      "node_modules/@capacitor/assets/node_modules/string-width": "npm:string-width@4.2.3",
+      "node_modules/@capacitor/assets/node_modules/strip-ansi": "npm:strip-ansi@6.0.1",
+      "node_modules/@capacitor/assets/node_modules/tslib": "npm:tslib@2.6.2",
+      "node_modules/@capacitor/assets/node_modules/wrap-ansi": "npm:wrap-ansi@7.0.0",
+      "node_modules/@capacitor/assets/node_modules/yargs": "npm:yargs@17.7.2",
+      "node_modules/@capacitor/assets/node_modules/yargs-parser": "npm:yargs-parser@21.1.1",
       "node_modules/@capacitor/cli": "npm:@capacitor/cli",
       "node_modules/@capacitor/core": "npm:@capacitor/core",
       "node_modules/@capacitor/haptics": "npm:@capacitor/haptics",
       "node_modules/@capacitor/ios": "npm:@capacitor/ios",
       "node_modules/@capacitor/keyboard": "npm:@capacitor/keyboard",
+      "node_modules/@capacitor/splash-screen": "npm:@capacitor/splash-screen",
       "node_modules/@capacitor/status-bar": "npm:@capacitor/status-bar",
       "node_modules/@clack/core": "npm:@clack/core",
       "node_modules/@clack/prompts": "npm:@clack/prompts",
@@ -8452,6 +9099,34 @@
       "node_modules/@humanfs/types": "npm:@humanfs/types",
       "node_modules/@humanwhocodes/module-importer": "npm:@humanwhocodes/module-importer",
       "node_modules/@humanwhocodes/retry": "npm:@humanwhocodes/retry",
+      "node_modules/@img/colour": "npm:@img/colour",
+      "node_modules/@img/sharp-darwin-arm64": "npm:@img/sharp-darwin-arm64",
+      "node_modules/@img/sharp-darwin-x64": "npm:@img/sharp-darwin-x64",
+      "node_modules/@img/sharp-freebsd-wasm32": "npm:@img/sharp-freebsd-wasm32",
+      "node_modules/@img/sharp-libvips-darwin-arm64": "npm:@img/sharp-libvips-darwin-arm64",
+      "node_modules/@img/sharp-libvips-darwin-x64": "npm:@img/sharp-libvips-darwin-x64",
+      "node_modules/@img/sharp-libvips-linux-arm": "npm:@img/sharp-libvips-linux-arm",
+      "node_modules/@img/sharp-libvips-linux-arm64": "npm:@img/sharp-libvips-linux-arm64",
+      "node_modules/@img/sharp-libvips-linux-ppc64": "npm:@img/sharp-libvips-linux-ppc64",
+      "node_modules/@img/sharp-libvips-linux-riscv64": "npm:@img/sharp-libvips-linux-riscv64",
+      "node_modules/@img/sharp-libvips-linux-s390x": "npm:@img/sharp-libvips-linux-s390x",
+      "node_modules/@img/sharp-libvips-linux-x64": "npm:@img/sharp-libvips-linux-x64",
+      "node_modules/@img/sharp-libvips-linuxmusl-arm64": "npm:@img/sharp-libvips-linuxmusl-arm64",
+      "node_modules/@img/sharp-libvips-linuxmusl-x64": "npm:@img/sharp-libvips-linuxmusl-x64",
+      "node_modules/@img/sharp-linux-arm": "npm:@img/sharp-linux-arm",
+      "node_modules/@img/sharp-linux-arm64": "npm:@img/sharp-linux-arm64",
+      "node_modules/@img/sharp-linux-ppc64": "npm:@img/sharp-linux-ppc64",
+      "node_modules/@img/sharp-linux-riscv64": "npm:@img/sharp-linux-riscv64",
+      "node_modules/@img/sharp-linux-s390x": "npm:@img/sharp-linux-s390x",
+      "node_modules/@img/sharp-linux-x64": "npm:@img/sharp-linux-x64",
+      "node_modules/@img/sharp-linuxmusl-arm64": "npm:@img/sharp-linuxmusl-arm64",
+      "node_modules/@img/sharp-linuxmusl-x64": "npm:@img/sharp-linuxmusl-x64",
+      "node_modules/@img/sharp-wasm32": "npm:@img/sharp-wasm32",
+      "node_modules/@img/sharp-wasm32/node_modules/@emnapi/runtime": "npm:@emnapi/runtime@1.11.3",
+      "node_modules/@img/sharp-webcontainers-wasm32": "npm:@img/sharp-webcontainers-wasm32",
+      "node_modules/@img/sharp-win32-arm64": "npm:@img/sharp-win32-arm64",
+      "node_modules/@img/sharp-win32-ia32": "npm:@img/sharp-win32-ia32",
+      "node_modules/@img/sharp-win32-x64": "npm:@img/sharp-win32-x64",
       "node_modules/@inquirer/ansi": "npm:@inquirer/ansi",
       "node_modules/@inquirer/checkbox": "npm:@inquirer/checkbox",
       "node_modules/@inquirer/checkbox/node_modules/@inquirer/type": "npm:@inquirer/type@4.3.1",
@@ -8707,6 +9382,7 @@
       "node_modules/@parcel/watcher-win32-arm64": "npm:@parcel/watcher-win32-arm64",
       "node_modules/@parcel/watcher-win32-x64": "npm:@parcel/watcher-win32-x64",
       "node_modules/@phenomnomnominal/tsquery": "npm:@phenomnomnominal/tsquery",
+      "node_modules/@prettier/plugin-xml": "npm:@prettier/plugin-xml",
       "node_modules/@rolldown/binding-android-arm-eabi": "npm:@rolldown/binding-android-arm-eabi",
       "node_modules/@rolldown/binding-android-arm64": "npm:@rolldown/binding-android-arm64",
       "node_modules/@rolldown/binding-darwin-arm64": "npm:@rolldown/binding-darwin-arm64",
@@ -8737,6 +9413,21 @@
       "node_modules/@secure-storage/common": "npm:@secure-storage/common",
       "node_modules/@standard-schema/spec": "npm:@standard-schema/spec",
       "node_modules/@stencil/core": "npm:@stencil/core",
+      "node_modules/@trapezedev/gradle-parse": "npm:@trapezedev/gradle-parse",
+      "node_modules/@trapezedev/project": "npm:@trapezedev/project",
+      "node_modules/@trapezedev/project/node_modules/@ionic/utils-process": "npm:@ionic/utils-process@2.1.11",
+      "node_modules/@trapezedev/project/node_modules/@ionic/utils-stream": "npm:@ionic/utils-stream@3.1.6",
+      "node_modules/@trapezedev/project/node_modules/@ionic/utils-subprocess": "npm:@ionic/utils-subprocess@2.1.14",
+      "node_modules/@trapezedev/project/node_modules/@ionic/utils-terminal": "npm:@ionic/utils-terminal@2.3.4",
+      "node_modules/@trapezedev/project/node_modules/ansi-regex": "npm:ansi-regex@5.0.1",
+      "node_modules/@trapezedev/project/node_modules/ansi-styles": "npm:ansi-styles@4.3.0",
+      "node_modules/@trapezedev/project/node_modules/emoji-regex": "npm:emoji-regex@8.0.0",
+      "node_modules/@trapezedev/project/node_modules/is-fullwidth-code-point": "npm:is-fullwidth-code-point@3.0.0",
+      "node_modules/@trapezedev/project/node_modules/signal-exit": "npm:signal-exit@3.0.7",
+      "node_modules/@trapezedev/project/node_modules/slice-ansi": "npm:slice-ansi@4.0.0",
+      "node_modules/@trapezedev/project/node_modules/string-width": "npm:string-width@4.2.3",
+      "node_modules/@trapezedev/project/node_modules/strip-ansi": "npm:strip-ansi@6.0.1",
+      "node_modules/@trapezedev/project/node_modules/wrap-ansi": "npm:wrap-ansi@7.0.0",
       "node_modules/@tybys/wasm-util": "npm:@tybys/wasm-util",
       "node_modules/@types/chai": "npm:@types/chai",
       "node_modules/@types/deep-eql": "npm:@types/deep-eql",
@@ -8764,6 +9455,7 @@
       "node_modules/@vitejs/plugin-basic-ssl": "npm:@vitejs/plugin-basic-ssl",
       "node_modules/@vitest/mocker": "npm:@vitest/mocker",
       "node_modules/@vitest/spy": "npm:@vitest/spy",
+      "node_modules/@xml-tools/parser": "npm:@xml-tools/parser",
       "node_modules/@xmldom/xmldom": "npm:@xmldom/xmldom",
       "node_modules/@yarnpkg/lockfile": "npm:@yarnpkg/lockfile",
       "node_modules/@zkochan/js-yaml": "npm:@zkochan/js-yaml",
@@ -8819,6 +9511,7 @@
       "node_modules/chalk/node_modules/ansi-styles": "npm:ansi-styles@4.3.0",
       "node_modules/chalk/node_modules/supports-color": "npm:supports-color@7.2.0",
       "node_modules/chardet": "npm:chardet",
+      "node_modules/chevrotain": "npm:chevrotain",
       "node_modules/chownr": "npm:chownr",
       "node_modules/cli-cursor": "npm:cli-cursor",
       "node_modules/cli-spinners": "npm:cli-spinners",
@@ -8861,6 +9554,7 @@
       "node_modules/depd": "npm:depd",
       "node_modules/detect-libc": "npm:detect-libc",
       "node_modules/detect-port": "npm:detect-port",
+      "node_modules/diff": "npm:diff",
       "node_modules/dom-serializer": "npm:dom-serializer",
       "node_modules/domelementtype": "npm:domelementtype",
       "node_modules/domhandler": "npm:domhandler",
@@ -8944,11 +9638,13 @@
       "node_modules/glob-parent": "npm:glob-parent",
       "node_modules/gopd": "npm:gopd",
       "node_modules/graceful-fs": "npm:graceful-fs",
+      "node_modules/gradle-to-js": "npm:gradle-to-js",
       "node_modules/has-flag": "npm:has-flag",
       "node_modules/has-symbols": "npm:has-symbols",
       "node_modules/has-tostringtag": "npm:has-tostringtag",
       "node_modules/hashery": "npm:hashery",
       "node_modules/hasown": "npm:hasown",
+      "node_modules/he": "npm:he",
       "node_modules/hookified": "npm:hookified",
       "node_modules/hosted-git-info": "npm:hosted-git-info",
       "node_modules/html-encoding-sniffer": "npm:html-encoding-sniffer",
@@ -9013,6 +9709,7 @@
       "node_modules/lmdb": "npm:lmdb",
       "node_modules/lmdb/node_modules/node-addon-api": "npm:node-addon-api@6.1.0",
       "node_modules/locate-path": "npm:locate-path",
+      "node_modules/lodash": "npm:lodash",
       "node_modules/lodash.debounce": "npm:lodash.debounce",
       "node_modules/lodash.includes": "npm:lodash.includes",
       "node_modules/lodash.isboolean": "npm:lodash.isboolean",
@@ -9020,6 +9717,7 @@
       "node_modules/lodash.isnumber": "npm:lodash.isnumber",
       "node_modules/lodash.isplainobject": "npm:lodash.isplainobject",
       "node_modules/lodash.isstring": "npm:lodash.isstring",
+      "node_modules/lodash.merge": "npm:lodash.merge",
       "node_modules/lodash.once": "npm:lodash.once",
       "node_modules/log-symbols": "npm:log-symbols",
       "node_modules/log-update": "npm:log-update",
@@ -9048,7 +9746,21 @@
       "node_modules/natural-compare": "npm:natural-compare",
       "node_modules/negotiator": "npm:negotiator",
       "node_modules/node-addon-api": "npm:node-addon-api",
+      "node_modules/node-fetch": "npm:node-fetch",
+      "node_modules/node-fetch/node_modules/tr46": "npm:tr46@0.0.3",
+      "node_modules/node-fetch/node_modules/webidl-conversions": "npm:webidl-conversions@3.0.1",
+      "node_modules/node-fetch/node_modules/whatwg-url": "npm:whatwg-url@5.0.0",
       "node_modules/node-gyp-build-optional-packages": "npm:node-gyp-build-optional-packages",
+      "node_modules/node-html-parser": "npm:node-html-parser",
+      "node_modules/node-html-parser/node_modules/boolbase": "npm:boolbase@1.0.0",
+      "node_modules/node-html-parser/node_modules/css-select": "npm:css-select@4.3.0",
+      "node_modules/node-html-parser/node_modules/css-what": "npm:css-what@6.2.2",
+      "node_modules/node-html-parser/node_modules/dom-serializer": "npm:dom-serializer@1.4.1",
+      "node_modules/node-html-parser/node_modules/domelementtype": "npm:domelementtype@2.3.0",
+      "node_modules/node-html-parser/node_modules/domhandler": "npm:domhandler@4.3.1",
+      "node_modules/node-html-parser/node_modules/domutils": "npm:domutils@2.8.0",
+      "node_modules/node-html-parser/node_modules/entities": "npm:entities@2.2.0",
+      "node_modules/node-html-parser/node_modules/nth-check": "npm:nth-check@2.1.1",
       "node_modules/node-releases": "npm:node-releases",
       "node_modules/npm-package-arg": "npm:npm-package-arg",
       "node_modules/npm-run-path": "npm:npm-run-path",
@@ -9131,6 +9843,7 @@
       "node_modules/postcss-media-query-parser": "npm:postcss-media-query-parser",
       "node_modules/postcss-safe-parser": "npm:postcss-safe-parser",
       "node_modules/prelude-ls": "npm:prelude-ls",
+      "node_modules/prettier": "npm:prettier",
       "node_modules/proc-log": "npm:proc-log",
       "node_modules/prompts": "npm:prompts",
       "node_modules/prompts/node_modules/kleur": "npm:kleur@3.0.3",
@@ -9148,6 +9861,7 @@
       "node_modules/reflect-metadata": "npm:reflect-metadata",
       "node_modules/regenerate": "npm:regenerate",
       "node_modules/regenerate-unicode-properties": "npm:regenerate-unicode-properties",
+      "node_modules/regexp-to-ast": "npm:regexp-to-ast",
       "node_modules/regexpu-core": "npm:regexpu-core",
       "node_modules/regjsgen": "npm:regjsgen",
       "node_modules/regjsparser": "npm:regjsparser",
@@ -9190,6 +9904,8 @@
       "node_modules/send": "npm:send",
       "node_modules/serve-static": "npm:serve-static",
       "node_modules/setprototypeof": "npm:setprototypeof",
+      "node_modules/sharp": "npm:sharp",
+      "node_modules/sharp/node_modules/semver": "npm:semver@7.8.6",
       "node_modules/shebang-command": "npm:shebang-command",
       "node_modules/shebang-regex": "npm:shebang-regex",
       "node_modules/side-channel": "npm:side-channel",
@@ -9293,11 +10009,14 @@
       "node_modules/wrap-ansi/node_modules/ansi-styles": "npm:ansi-styles@6.2.3",
       "node_modules/wrappy": "npm:wrappy",
       "node_modules/xcode": "npm:xcode",
+      "node_modules/xml-js": "npm:xml-js",
+      "node_modules/xml-js/node_modules/sax": "npm:sax@1.6.1",
       "node_modules/xml-name-validator": "npm:xml-name-validator",
       "node_modules/xml2js": "npm:xml2js",
       "node_modules/xml2js/node_modules/xmlbuilder": "npm:xmlbuilder@11.0.1",
       "node_modules/xmlbuilder": "npm:xmlbuilder",
       "node_modules/xmlchars": "npm:xmlchars",
+      "node_modules/xpath": "npm:xpath",
       "node_modules/xxhash-wasm": "npm:xxhash-wasm",
       "node_modules/y18n": "npm:y18n",
       "node_modules/yallist": "npm:yallist",

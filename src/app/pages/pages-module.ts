@@ -27,10 +27,13 @@ import { ProductDetailsComponent } from './product-details/product-details';
 import { ReactiveFormsModule } from '@angular/forms';
 import { CartProductsPage } from './cart-products/cart-products';
 
-
 // import { ScrollingModule } from '@angular/cdk/scrolling';
+import { FormsModule } from '@angular/forms';
+import { CheckoutPage } from './checkout/checkoutComponent';
+import { SplashComponent } from './splash/splashComponent';
+
 @NgModule({
-  declarations: [HomePage, ProductDetailsComponent, ProductListPage, CartProductsPage],
+  declarations: [HomePage, ProductDetailsComponent, ProductListPage, CartProductsPage, CheckoutPage, CheckoutPage, SplashComponent],
   imports: [
     CommonModule,
     ReactiveFormsModule,
@@ -53,6 +56,7 @@ import { CartProductsPage } from './cart-products/cart-products';
     IonItemDivider,
     IonBackButton,
     IonChip,
+    FormsModule
 
 
   ],

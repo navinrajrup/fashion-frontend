@@ -1,1 +1,106 @@
 
+
+.floating-footer {
+    position: fixed;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    left: 16px;
+    right: 16px;
+    z-index: 9999;
+  
+    background: #ffffff;
+    border-radius: 50px;
+  
+    box-shadow:
+      0 5px 25px rgba(0, 0, 0, 0.14),
+      0 2px 8px rgba(0, 0, 0, 0.05);
+  
+    padding: 6px;
+  }
+  
+  .footer-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .menu-item {
+    flex: 1;
+    min-width: 0;
+    height: 72px;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+    gap: 5px;
+  
+    color: #292929;
+    border-radius: 40px;
+  
+    cursor: pointer;
+    transition: all 0.25s ease;
+  
+    ion-icon {
+      font-size: 34px;
+    }
+  
+    span {
+      font-size: 14px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+  
+    &.active {
+      background: #e8e9ed;
+      color: #1760db;
+  
+      ion-icon {
+        font-size: 36px;
+      }
+  
+      span {
+        font-weight: 700;
+      }
+    }
+  }
+  
+  // Cart badge
+  .cart-icon {
+    position: relative;
+  
+    ion-badge {
+      position: absolute;
+      top: -7px;
+      right: -13px;
+  
+      font-size: 11px;
+      min-width: 19px;
+      height: 19px;
+  
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  
+  // Mobile responsive
+  @media (max-width: 360px) {
+    .floating-footer {
+      left: 8px;
+      right: 8px;
+    }
+  
+    .menu-item {
+      span {
+        font-size: 11px;
+      }
+  
+      ion-icon {
+        font-size: 29px;
+      }
+    }
+  }
+  

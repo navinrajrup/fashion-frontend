@@ -1,6 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { NavController } from '@ionic/angular';
+import { HandleRouting } from '../../shared/services/haldle-routing-service';
 interface Product {
   id: number;
   name: string;
@@ -23,7 +24,7 @@ export class ProductListPage {
   private navCtrl = inject(NavController);
   selectedCategory = 'All';
   searchText = '';
-
+  private handleRouting = inject(HandleRouting);
   categories = ['All', 'Women', 'Men', 'Kids', 'Gifts'];
   public router = inject(Router);
   products: Product[] = [
@@ -94,7 +95,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 1,
+      id: 7,
       name: 'Elegant Floral Dress',
       category: 'Women',
       price: 1299,
@@ -105,7 +106,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 2,
+      id: 8,
       name: 'Classic Casual Shirt',
       category: 'Men',
       price: 899,
@@ -116,7 +117,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 3,
+      id: 9,
       name: 'Premium Summer Outfit',
       category: 'Women',
       price: 1599,
@@ -127,7 +128,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 4,
+      id: 10,
       name: 'Kids Fashion Set',
       category: 'Kids',
       price: 699,
@@ -138,7 +139,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 5,
+      id: 11,
       name: 'Men Premium Jacket',
       category: 'Men',
       price: 1899,
@@ -149,7 +150,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 6,
+      id: 12,
       name: 'Luxury Gift Box',
       category: 'Gifts',
       price: 799,
@@ -160,7 +161,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 1,
+      id: 13,
       name: 'Elegant Floral Dress',
       category: 'Women',
       price: 1299,
@@ -171,7 +172,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 2,
+      id: 14,
       name: 'Classic Casual Shirt',
       category: 'Men',
       price: 899,
@@ -182,7 +183,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 3,
+      id: 15,
       name: 'Premium Summer Outfit',
       category: 'Women',
       price: 1599,
@@ -193,7 +194,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 4,
+      id: 16,
       name: 'Kids Fashion Set',
       category: 'Kids',
       price: 699,
@@ -204,7 +205,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 5,
+      id: 17,
       name: 'Men Premium Jacket',
       category: 'Men',
       price: 1899,
@@ -215,7 +216,7 @@ export class ProductListPage {
       isWishlist: false
     },
     {
-      id: 6,
+      id: 18,
       name: 'Luxury Gift Box',
       category: 'Gifts',
       price: 799,
@@ -258,5 +259,8 @@ export class ProductListPage {
 
   goToDetails() {
     this.navCtrl.navigateForward(['/pages/product-details']);
+  }
+  goToCart() {
+    this.handleRouting.handleRouter("/pages/cart");
   }
 }

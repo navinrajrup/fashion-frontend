@@ -2,6 +2,7 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import { NavController } from '@ionic/angular';
+import { HandleRouting } from '../../shared/services/haldle-routing-service';
 interface Product {
   id: number;
   title: string;
@@ -19,10 +20,8 @@ interface Product {
   standalone: false
 })
 export class HomePage implements OnInit {
-
-  private router = inject(Router);
+  private handleRouting = inject(HandleRouting);
   private navCtrl = inject(NavController);
-
   constructor() {
 
   }
@@ -204,15 +203,13 @@ export class HomePage implements OnInit {
     await event.target.complete();
   }
 
-  // Add product to cart
-  addToCart(product: Product): void {
-    console.log('Product added to cart:', product);
-
-    // Connect your cart service here
-  }
 
   navigateToProduct() {
-    this.navCtrl.navigateForward(['/pages/product-details']);
+    this.handleRouting.handleRouter("/pages/product-details");
+  }
+
+  goToCart() {
+    this.handleRouting.handleRouter("/pages/cart");
   }
 
 }

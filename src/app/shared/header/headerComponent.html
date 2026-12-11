@@ -1,19 +1,34 @@
-<ion-header class="ion-no-border">
-  <ion-toolbar class="main-toolbar">
-    <ion-title>
-      <span class="brand">CREATIVE</span>
-      <span class="highlight"> FASION</span>
-    </ion-title>
-    <ion-buttons slot="end">
-      <ion-button>
-        <ion-icon name="search-outline"></ion-icon>
-      </ion-button>
-      <ion-button>
-        <ion-icon name="heart-outline"></ion-icon>
-      </ion-button>
-      <ion-button>
-        <ion-icon name="bag-handle-outline"></ion-icon>
-      </ion-button>
-    </ion-buttons>
+
+<ion-header class="main-header">
+  <ion-toolbar>
+
+    <div class="header-container">
+
+      <!-- App Logo -->
+      <div class="brand-logo">
+        <div class="logo-icon">
+          CF
+        </div>
+
+        <div class="brand-name">
+          <h2>Creative<span>Fashion</span></h2>
+          <small>STYLE YOURSELF</small>
+        </div>
+      </div>
+
+      <!-- Cart Icon -->
+      <div class="header-actions">
+
+        <ion-button fill="clear" class="cart-button">
+          <ion-icon name="cart-outline" class="cart-icon"></ion-icon>
+          <ion-badge color="danger" class="cart-count">
+            {{ cartCount }}
+          </ion-badge>
+        </ion-button>
+
+      </div>
+
+    </div>
+
   </ion-toolbar>
 </ion-header>

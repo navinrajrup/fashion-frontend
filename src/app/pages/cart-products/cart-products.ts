@@ -1,5 +1,5 @@
 
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { addIcons } from 'ionicons';
 import {
   addOutline,
@@ -10,6 +10,8 @@ import {
   checkmarkCircleOutline,
   informationCircleOutline
 } from 'ionicons/icons';
+import { HandleRouting } from '../../shared/services/haldle-routing-service';
+
 
 interface CartProduct {
   id: number;
@@ -30,7 +32,6 @@ type PaymentMethod = 'COD' | 'ONLINE';
   standalone: false
 })
 export class CartProductsPage {
-
   products = signal<CartProduct[]>([
     {
       id: 1,
@@ -43,6 +44,8 @@ export class CartProductsPage {
     },
 
   ]);
+
+  public handleRouting = inject(HandleRouting)
 
   tryAtHome = signal(false);
 
@@ -65,9 +68,10 @@ export class CartProductsPage {
   );
 
   grandTotal = computed(() =>
-    this.itemTotal() +
-    (this.tryAtHome() ? this.convenienceFee : 0)
+    this.tryAtHome() ? this.convenienceFee : this.itemTotal()
   );
+
+
 
   constructor() {
     addIcons({
@@ -80,6 +84,13 @@ export class CartProductsPage {
       'information-circle-outline': informationCircleOutline
     });
   }
+
+
+  // toggleTryAtHome(event: CustomEvent) {
+  //   const checked = event.detail.checked;
+
+  //   this.tryAtHome.set(checked);
+  // }
 
   increaseQuantity(id: number) {
     this.products.update(items =>
@@ -108,6 +119,10 @@ export class CartProductsPage {
   }
 
   toggleTryAtHome(event: any) {
+
+    const checked = event.detail.checked;
+
+    this.tryAtHome.set(checked);
     const enabled = event.detail.checked;
 
     this.tryAtHome.set(enabled);
@@ -153,4 +168,8 @@ export class CartProductsPage {
 
     console.log('Home Trial Payload:', payload);
   }
+  goToBuyNow() {
+    this.handleRouting.handleRouter("/pages/checkout");
+  }
+
 }

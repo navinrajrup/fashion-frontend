@@ -59,23 +59,34 @@
 
   <!-- Try at Home -->
 
+
   <ion-card class="home-trial-card">
+    <ion-card-content>
+      <div class="trial-content">
 
-    <ion-item lines="none">
-      <ion-icon name="home-outline" slot="start"></ion-icon>
+        <div class="trial-icon">
+          <ion-icon name="home-outline"></ion-icon>
+        </div>
 
-      <ion-label>
-        <h2>Try at Home</h2>
-        <p>Try products at your home before purchasing.</p>
-        <p>Convenience Fee: ₹99</p>
-      </ion-label>
+        <div class="trial-details">
+          <h2>Try at Home</h2>
+          <p>Try products at your home before purchasing.</p>
 
-      <ion-toggle slot="end" [checked]="tryAtHome()" (ionChange)="toggleTryAtHome($event)">
-      </ion-toggle>
+          <div class="trial-fee">
+            <span>Convenience Fee</span>
+            <strong>₹99</strong>
+          </div>
+        </div>
 
-    </ion-item>
+        <div class="trial-toggle">
+          <ion-toggle [checked]="tryAtHome()" (ionChange)="toggleTryAtHome($event)">
+          </ion-toggle>
+        </div>
 
+      </div>
+    </ion-card-content>
   </ion-card>
+
 
   <!-- Payment Method -->
 
@@ -109,10 +120,10 @@
 
     <h3>Price Details</h3>
 
-    <div class="summary-row">
+    <!-- <div class="summary-row">
       <span>Subtotal</span>
       <span>₹{{ itemTotal() }}</span>
-    </div>
+    </div> -->
 
     @if (tryAtHome()) {
     <div class="summary-row">
@@ -138,7 +149,7 @@
 
   } @else {
 
-  <ion-button expand="block" color="primary" (click)="buyNow()">
+  <ion-button expand="block" color="primary" (click)="goToBuyNow()">
     Buy Now - ₹{{ grandTotal() }}
   </ion-button>
 

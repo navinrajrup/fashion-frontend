@@ -1,27 +1,53 @@
-<ion-footer class="ion-no-border">
-  <ion-toolbar>
-    <div class="bottom-nav">
 
-      <div class="nav-item active">
-        <ion-icon name="home"></ion-icon>
-        <span>Home</span>
-      </div>
+<div class="floating-footer">
 
-      <div class="nav-item">
-        <ion-icon name="grid-outline"></ion-icon>
-        <span>Categories</span>
-      </div>
+  <div class="footer-menu">
 
-      <div class="nav-item">
-        <ion-icon name="heart-outline"></ion-icon>
-        <span>Wishlist</span>
-      </div>
-
-      <div class="nav-item">
-        <ion-icon name="person-outline"></ion-icon>
-        <span>Profile</span>
-      </div>
-
+    <!-- Home -->
+    <div class="menu-item"
+         [class.active]="activeTab === 'home'"
+         (click)="selectTab('home')">
+      <ion-icon name="home"></ion-icon>
+      <span>Home</span>
     </div>
-  </ion-toolbar>
-</ion-footer>
+
+    <!-- Play -->
+    <!-- <div class="menu-item"
+         [class.active]="activeTab === 'play'"
+         (click)="selectTab('play')">
+      <ion-icon name="play-circle-outline"></ion-icon>
+      <span>Play</span>
+    </div> -->
+
+    <!-- Categories -->
+    <div class="menu-item"
+         [class.active]="activeTab === 'categories'"
+         (click)="selectTab('categories')">
+      <ion-icon name="apps-outline"></ion-icon>
+      <span>Categories</span>
+    </div>
+
+    <!-- Account -->
+    <div class="menu-item"
+         [class.active]="activeTab === 'account'"
+         (click)="selectTab('account')">
+      <ion-icon name="person-outline"></ion-icon>
+      <span>Account</span>
+    </div>
+
+    <!-- Cart -->
+    <div class="menu-item cart-item"
+         [class.active]="activeTab === 'cart'"
+         (click)="selectTab('cart')">
+
+      <div class="cart-icon">
+        <ion-icon name="cart-outline"></ion-icon>
+        <ion-badge color="danger">{{ cartCount }}</ion-badge>
+      </div>
+
+      <span>Cart</span>
+    </div>
+
+  </div>
+
+</div>

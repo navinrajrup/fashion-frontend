@@ -4,6 +4,27 @@ import { SharedRoutingModule } from './shared-routing-module';
 import { HeaderComponent } from './header/headerComponent';
 import { FooterComponent } from './footer/footerComponent';
 import { SideComponent } from './sidebar/sideComponent';
+import {
+  IonButton,
+  IonInput,
+  IonContent,
+  IonItem,
+  IonLabel,
+  IonIcon,
+  IonSegment,
+  IonSegmentButton,
+  IonHeader,
+  IonTitle,
+  IonButtons,
+  IonFooter,
+  IonSpinner,
+  IonBadge,
+  IonItemDivider,
+  IonBackButton,
+  IonChip,
+  IonToolbar,
+
+} from '@ionic/angular';
 
 
 
@@ -15,7 +36,31 @@ import { SideComponent } from './sidebar/sideComponent';
   ],
   imports: [
     CommonModule,
-    SharedRoutingModule
+    SharedRoutingModule,
+    IonButton,
+    IonInput,
+    IonContent,
+    IonItem,
+    IonLabel,
+    IonIcon,
+    IonSegment,
+    IonSegmentButton,
+    IonHeader,
+    IonTitle,
+    IonButtons,
+    IonFooter,
+    IonSpinner,
+    IonBadge,
+    IonItemDivider,
+    IonBackButton,
+    IonChip,
+    IonToolbar
+
+  ],
+  exports: [
+    HeaderComponent,
+    FooterComponent,
+    SideComponent
   ]
 })
 export class SharedModule { }

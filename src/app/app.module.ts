@@ -12,15 +12,17 @@ import {
 import { AppComponent } from './app.component';
 import { AppRoutingModule } from './app-routing.module';
 import { provideHttpClient } from '@angular/common/http';
-import { PaymentComponent } from './shared/payment/paymentComponent';
+import { SharedModule } from './shared/shared-module';
+
 
 
 @NgModule({
-  declarations: [AppComponent, PaymentComponent],
+  declarations: [AppComponent],
 
   imports: [
     BrowserModule,
     AppRoutingModule,
+    SharedModule,
 
     IonApp,
     IonRouterOutlet,

@@ -76,7 +76,7 @@
         },
         {
           "file": "android/app/capacitor.build.gradle",
-          "hash": "6262806790286503192"
+          "hash": "12297239627335900939"
         },
         {
           "file": "android/app/proguard-rules.pro",
@@ -92,7 +92,7 @@
         },
         {
           "file": "android/app/src/main/AndroidManifest.xml",
-          "hash": "405177259039786717"
+          "hash": "15221599738769006353"
         },
         {
           "file": "android/app/src/main/java/io/ionic/starter/MainActivity.java",
@@ -100,43 +100,51 @@
         },
         {
           "file": "android/app/src/main/res/drawable-land-hdpi/splash.png",
-          "hash": "12618218220193540786"
+          "hash": "12831476271016034938"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-land-ldpi/splash.png",
+          "hash": "16800436922893248657"
         },
         {
           "file": "android/app/src/main/res/drawable-land-mdpi/splash.png",
-          "hash": "13354102016025079206"
+          "hash": "15758551172973127721"
         },
         {
           "file": "android/app/src/main/res/drawable-land-xhdpi/splash.png",
-          "hash": "16928120350772912315"
+          "hash": "518897487613197726"
         },
         {
           "file": "android/app/src/main/res/drawable-land-xxhdpi/splash.png",
-          "hash": "8114284271146720243"
+          "hash": "17119365787593909059"
         },
         {
           "file": "android/app/src/main/res/drawable-land-xxxhdpi/splash.png",
-          "hash": "10648225290896133372"
+          "hash": "13338499739774950435"
         },
         {
           "file": "android/app/src/main/res/drawable-port-hdpi/splash.png",
-          "hash": "7870574596552345396"
+          "hash": "9325573111446701411"
+        },
+        {
+          "file": "android/app/src/main/res/drawable-port-ldpi/splash.png",
+          "hash": "8213299341588849069"
         },
         {
           "file": "android/app/src/main/res/drawable-port-mdpi/splash.png",
-          "hash": "512985810174291431"
+          "hash": "18044058766140243608"
         },
         {
           "file": "android/app/src/main/res/drawable-port-xhdpi/splash.png",
-          "hash": "13168839858812363171"
+          "hash": "5613329385186030197"
         },
         {
           "file": "android/app/src/main/res/drawable-port-xxhdpi/splash.png",
-          "hash": "1546567578093946022"
+          "hash": "932122504082515558"
         },
         {
           "file": "android/app/src/main/res/drawable-port-xxxhdpi/splash.png",
-          "hash": "7224188242308859997"
+          "hash": "13137029779010952585"
         },
         {
           "file": "android/app/src/main/res/drawable-v24/ic_launcher_foreground.xml",
@@ -148,7 +156,7 @@
         },
         {
           "file": "android/app/src/main/res/drawable/splash.png",
-          "hash": "13354102016025079206"
+          "hash": "18044058766140243608"
         },
         {
           "file": "android/app/src/main/res/layout/activity_main.xml",
@@ -156,71 +164,107 @@
         },
         {
           "file": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
-          "hash": "16176709064596667284"
+          "hash": "4016059711077230768"
         },
         {
           "file": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
-          "hash": "16176709064596667284"
+          "hash": "4016059711077230768"
         },
         {
           "file": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
-          "hash": "10700838889768688031"
+          "hash": "15478532755845176522"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-hdpi/ic_launcher_background.png",
+          "hash": "2697922680559128254"
         },
         {
           "file": "android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
-          "hash": "15163013499175324231"
+          "hash": "16751858867801656809"
         },
         {
           "file": "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
-          "hash": "17762064175266230691"
+          "hash": "11713680926538812331"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-ldpi/ic_launcher.png",
+          "hash": "7545335367217231996"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-ldpi/ic_launcher_background.png",
+          "hash": "5870301687535421018"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-ldpi/ic_launcher_foreground.png",
+          "hash": "15584021482485359831"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-ldpi/ic_launcher_round.png",
+          "hash": "15527278987636930243"
         },
         {
           "file": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
-          "hash": "9342129704159603628"
+          "hash": "17418605414150102500"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-mdpi/ic_launcher_background.png",
+          "hash": "2081383188277166272"
         },
         {
           "file": "android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
-          "hash": "4133705743351324192"
+          "hash": "16644063565374087497"
         },
         {
           "file": "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
-          "hash": "9039760806353812177"
+          "hash": "10278556353770048429"
         },
         {
           "file": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "hash": "15127275078370164788"
+          "hash": "11743989918644328143"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_background.png",
+          "hash": "8070260039749945893"
         },
         {
           "file": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
-          "hash": "6222172872530160361"
+          "hash": "4249542211415796564"
         },
         {
           "file": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
-          "hash": "16696879462706858720"
+          "hash": "3946853927650311343"
         },
         {
           "file": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
-          "hash": "5466540626246768150"
+          "hash": "13608888871556899743"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_background.png",
+          "hash": "13837464788525515991"
         },
         {
           "file": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
-          "hash": "6321943060948364586"
+          "hash": "15475978489912203143"
         },
         {
           "file": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
-          "hash": "14088589834205738071"
+          "hash": "7623011041953081533"
         },
         {
           "file": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-          "hash": "18428292913404649045"
+          "hash": "13703640927635867209"
+        },
+        {
+          "file": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png",
+          "hash": "3985886710715221102"
         },
         {
           "file": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
-          "hash": "11484431673195189447"
+          "hash": "5961878879565933428"
         },
         {
           "file": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
-          "hash": "1772322197088498798"
+          "hash": "12052042124366899133"
         },
         {
           "file": "android/app/src/main/res/values/ic_launcher_background.xml",
@@ -248,7 +292,7 @@
         },
         {
           "file": "android/capacitor.settings.gradle",
-          "hash": "10884017152263779595"
+          "hash": "604703723847706689"
         },
         {
           "file": "android/gradle.properties",
@@ -279,6 +323,26 @@
           "hash": "12769335253455543906"
         },
         {
+          "file": "assets/icon-background.png",
+          "hash": "14507573849734251507"
+        },
+        {
+          "file": "assets/icon-foreground.png",
+          "hash": "12959181141363386102"
+        },
+        {
+          "file": "assets/icon-only.png",
+          "hash": "4631163115770600149"
+        },
+        {
+          "file": "assets/splash.png",
+          "hash": "7971242127752549836"
+        },
+        {
+          "file": "assets/splashgif.gif",
+          "hash": "4718757839992625855"
+        },
+        {
           "file": "capacitor.config.ts",
           "hash": "10713688129471161432",
           "deps": [
@@ -303,11 +367,11 @@
         },
         {
           "file": "package-lock.json",
-          "hash": "15765207946429721754"
+          "hash": "9161169003944596682"
         },
         {
           "file": "package.json",
-          "hash": "16727446663980030297",
+          "hash": "14873912626504483627",
           "deps": [
             "npm:@angular-devkit/core",
             "npm:@angular-devkit/schematics",
@@ -315,6 +379,7 @@
             "npm:@angular/cli",
             "npm:@angular/compiler-cli",
             "npm:@angular/language-service",
+            "npm:@capacitor/assets",
             "npm:@capacitor/cli",
             "npm:@ionic/angular-toolkit",
             "npm:@nx/angular",
@@ -341,8 +406,10 @@
             "npm:@capacitor/core",
             "npm:@capacitor/haptics",
             "npm:@capacitor/keyboard",
+            "npm:@capacitor/splash-screen",
             "npm:@capacitor/status-bar",
             "npm:@ionic/angular",
+            "npm:@ionic/core",
             "npm:@secure-storage/common",
             "npm:cors",
             "npm:dotenv",
@@ -361,7 +428,7 @@
         },
         {
           "file": "src/app/app-routing.module.ts",
-          "hash": "4501308146629086260",
+          "hash": "16502031987589791181",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router"
@@ -369,7 +436,7 @@
         },
         {
           "file": "src/app/app.component.html",
-          "hash": "15861731628789605298"
+          "hash": "821445940390828612"
         },
         {
           "file": "src/app/app.component.scss",
@@ -384,15 +451,17 @@
         },
         {
           "file": "src/app/app.component.ts",
-          "hash": "12044331816180716681",
+          "hash": "7806388177468182533",
           "deps": [
             "npm:@angular/core",
-            "npm:ionicons"
+            "npm:ionicons",
+            "npm:@angular/router",
+            "npm:rxjs"
           ]
         },
         {
           "file": "src/app/app.module.ts",
-          "hash": "9204549496959529656",
+          "hash": "12111510918121750504",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/platform-browser",
@@ -553,11 +622,11 @@
         },
         {
           "file": "src/app/pages/cart-products/cart-products.html",
-          "hash": "5465205620174410533"
+          "hash": "736557134293688334"
         },
         {
           "file": "src/app/pages/cart-products/cart-products.scss",
-          "hash": "17986858252239519776"
+          "hash": "4208894903036557399"
         },
         {
           "file": "src/app/pages/cart-products/cart-products.spec.ts",
@@ -568,15 +637,39 @@
         },
         {
           "file": "src/app/pages/cart-products/cart-products.ts",
-          "hash": "13953770198512384699",
+          "hash": "7977864108115053319",
           "deps": [
             "npm:@angular/core",
             "npm:ionicons"
           ]
         },
         {
+          "file": "src/app/pages/checkout/checkoutComponent.html",
+          "hash": "2655520820594838252"
+        },
+        {
+          "file": "src/app/pages/checkout/checkoutComponent.scss",
+          "hash": "1644262203518210530"
+        },
+        {
+          "file": "src/app/pages/checkout/checkoutComponent.spec.ts",
+          "hash": "15115258504205169824",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/checkout/checkoutComponent.ts",
+          "hash": "18345748548740984551",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "npm:@ionic/angular"
+          ]
+        },
+        {
           "file": "src/app/pages/homepage/homepage.component.html",
-          "hash": "3874635791325219405"
+          "hash": "3056270668546479396"
         },
         {
           "file": "src/app/pages/homepage/homepage.component.scss",
@@ -591,7 +684,7 @@
         },
         {
           "file": "src/app/pages/homepage/homepage.component.ts",
-          "hash": "16358747271962686643",
+          "hash": "1376996438873494376",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router",
@@ -600,11 +693,11 @@
         },
         {
           "file": "src/app/pages/list-product/list-product.html",
-          "hash": "3619465791833506763"
+          "hash": "7374303749355818229"
         },
         {
           "file": "src/app/pages/list-product/list-product.scss",
-          "hash": "15806845598287734043"
+          "hash": "4220212118115979991"
         },
         {
           "file": "src/app/pages/list-product/list-product.spec.ts",
@@ -615,7 +708,7 @@
         },
         {
           "file": "src/app/pages/list-product/list-product.ts",
-          "hash": "11877893661834300785",
+          "hash": "5675824713517841662",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router",
@@ -624,7 +717,7 @@
         },
         {
           "file": "src/app/pages/pages-module.ts",
-          "hash": "2919742366178866883",
+          "hash": "16320625456472022363",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/common",
@@ -634,32 +727,10 @@
         },
         {
           "file": "src/app/pages/pages.routing.module.ts",
-          "hash": "15112713664846699547",
+          "hash": "1571388524286117148",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "src/app/pages/payment/paymentComponent.html",
-          "hash": "6727600823474149406"
-        },
-        {
-          "file": "src/app/pages/payment/paymentComponent.scss",
-          "hash": "4055606894390288348"
-        },
-        {
-          "file": "src/app/pages/payment/paymentComponent.spec.ts",
-          "hash": "7020524101586840070",
-          "deps": [
-            "npm:@angular/core"
-          ]
-        },
-        {
-          "file": "src/app/pages/payment/paymentComponent.ts",
-          "hash": "1482962286840578430",
-          "deps": [
-            "npm:@angular/core"
           ]
         },
         {
@@ -687,12 +758,35 @@
           ]
         },
         {
+          "file": "src/app/pages/splash/splashComponent.html",
+          "hash": "16838797983035968231"
+        },
+        {
+          "file": "src/app/pages/splash/splashComponent.scss",
+          "hash": "4055606894390288348"
+        },
+        {
+          "file": "src/app/pages/splash/splashComponent.spec.ts",
+          "hash": "16220473382770733027",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "src/app/pages/splash/splashComponent.ts",
+          "hash": "9046365450721775401",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
           "file": "src/app/shared/footer/footerComponent.html",
-          "hash": "16637839628418045256"
+          "hash": "11899523769650834688"
         },
         {
           "file": "src/app/shared/footer/footerComponent.scss",
-          "hash": "4055606894390288348"
+          "hash": "6524689695917822937"
         },
         {
           "file": "src/app/shared/footer/footerComponent.spec.ts",
@@ -703,18 +797,18 @@
         },
         {
           "file": "src/app/shared/footer/footerComponent.ts",
-          "hash": "2209940461913219684",
+          "hash": "7594551419225800014",
           "deps": [
             "npm:@angular/core"
           ]
         },
         {
           "file": "src/app/shared/header/headerComponent.html",
-          "hash": "10554752668704838138"
+          "hash": "5647440540328248105"
         },
         {
           "file": "src/app/shared/header/headerComponent.scss",
-          "hash": "4055606894390288348"
+          "hash": "12716754770377614871"
         },
         {
           "file": "src/app/shared/header/headerComponent.spec.ts",
@@ -725,46 +819,34 @@
         },
         {
           "file": "src/app/shared/header/headerComponent.ts",
-          "hash": "14908944605131376095",
+          "hash": "6788115246243902516",
           "deps": [
-            "npm:@angular/core"
+            "npm:@angular/core",
+            "npm:ionicons"
           ]
         },
         {
           "file": "src/app/shared/icons/ionicons.ts",
-          "hash": "10763362478353403697",
+          "hash": "16982256444740801289",
           "deps": [
             "npm:ionicons"
           ]
         },
         {
-          "file": "src/app/shared/payment/paymentComponent.html",
-          "hash": "6727600823474149406"
-        },
-        {
-          "file": "src/app/shared/payment/paymentComponent.scss",
-          "hash": "4055606894390288348"
-        },
-        {
-          "file": "src/app/shared/payment/paymentComponent.spec.ts",
-          "hash": "7020524101586840070",
+          "file": "src/app/shared/services/haldle-routing-service.ts",
+          "hash": "1806032920306929652",
           "deps": [
-            "npm:@angular/core"
-          ]
-        },
-        {
-          "file": "src/app/shared/payment/paymentComponent.ts",
-          "hash": "11376171741378486428",
-          "deps": [
-            "npm:@angular/core"
+            "npm:@angular/core",
+            "npm:@ionic/angular"
           ]
         },
         {
           "file": "src/app/shared/shared-module.ts",
-          "hash": "8357213091818583413",
+          "hash": "14161272445846716163",
           "deps": [
             "npm:@angular/core",
-            "npm:@angular/common"
+            "npm:@angular/common",
+            "npm:@ionic/angular"
           ]
         },
         {
@@ -835,7 +917,11 @@
         },
         {
           "file": "src/environments/environment.ts",
-          "hash": "17458466784506237106"
+          "hash": "17751013258238774422"
+        },
+        {
+          "file": "src/favicon.ico",
+          "hash": "3244421341483603138"
         },
         {
           "file": "src/global.scss",
@@ -843,11 +929,11 @@
         },
         {
           "file": "src/index.html",
-          "hash": "2107079100813662195"
+          "hash": "3339804832185201173"
         },
         {
           "file": "src/main.ts",
-          "hash": "2308224378572870932",
+          "hash": "15191720004887578300",
           "deps": [
             "npm:@angular/platform-browser-dynamic",
             "npm:swiper"
@@ -879,7 +965,19 @@
         },
         {
           "file": "www/3rdpartylicenses.txt",
-          "hash": "3619274279523602140"
+          "hash": "18303368088270187231"
+        },
+        {
+          "file": "www/assets/icon-background.png",
+          "hash": "14507573849734251507"
+        },
+        {
+          "file": "www/assets/icon-foreground.png",
+          "hash": "12959181141363386102"
+        },
+        {
+          "file": "www/assets/icon-only.png",
+          "hash": "4631163115770600149"
         },
         {
           "file": "www/assets/icon/favicon.png",
@@ -914,60 +1012,80 @@
           "hash": "4708889011185296100"
         },
         {
+          "file": "www/assets/splash.png",
+          "hash": "7971242127752549836"
+        },
+        {
+          "file": "www/assets/splashgif.gif",
+          "hash": "4718757839992625855"
+        },
+        {
           "file": "www/chunk-1WgjXSTw.js",
           "hash": "14926162430282578875"
         },
         {
-          "file": "www/chunk-B0iZ0tgc.js",
-          "hash": "5314965813381796402"
+          "file": "www/chunk-BEgm-SSO.js",
+          "hash": "9121750502456427554"
         },
         {
-          "file": "www/chunk-BMIn_661.js",
-          "hash": "10065211741118480150"
+          "file": "www/chunk-BFjY-ioc.js",
+          "hash": "1582056866279722954"
         },
         {
-          "file": "www/chunk-BXAet-_1.js",
-          "hash": "5201108835148899517"
+          "file": "www/chunk-BIpl_QBt.js",
+          "hash": "6445823545798139492"
         },
         {
-          "file": "www/chunk-Bjn0i_4F.js",
-          "hash": "6091256964323688252"
+          "file": "www/chunk-BNgJNPP9.js",
+          "hash": "10886693732064049907"
+        },
+        {
+          "file": "www/chunk-BPKjz2We.js",
+          "hash": "14472268830950282486"
+        },
+        {
+          "file": "www/chunk-BqWqNGx5.js",
+          "hash": "5415592231150699381"
+        },
+        {
+          "file": "www/chunk-C8HXKU_W.js",
+          "hash": "6111051334764456253"
         },
         {
           "file": "www/chunk-CABSGZFi.js",
           "hash": "8911433914454024502"
         },
         {
-          "file": "www/chunk-CIY4M9rY.js",
-          "hash": "15086636481142131751"
-        },
-        {
           "file": "www/chunk-CTK_A7dN.js",
           "hash": "8997579663363395014"
         },
         {
-          "file": "www/chunk-CfCP4Nwm.js",
-          "hash": "11285502173672291766"
+          "file": "www/chunk-CXwHpobG.js",
+          "hash": "12391022412481181787"
         },
         {
-          "file": "www/chunk-CfRtBpYW.js",
-          "hash": "7453250003548126325"
+          "file": "www/chunk-CZBMjwYS.js",
+          "hash": "17747366330443704153"
         },
         {
-          "file": "www/chunk-CkmWXVR3.js",
-          "hash": "1254213331725207613"
+          "file": "www/chunk-Cgv-7V9T.js",
+          "hash": "13934205914274003820"
+        },
+        {
+          "file": "www/chunk-Ci5O6eTC.js",
+          "hash": "4737959488465153462"
         },
         {
           "file": "www/chunk-CmEm4Bpq.js",
           "hash": "12337769730865965168"
         },
         {
-          "file": "www/chunk-CpRPYwxP.js",
-          "hash": "16166825845674995830"
+          "file": "www/chunk-CyoRk5cm.js",
+          "hash": "9523107315217645567"
         },
         {
-          "file": "www/chunk-D5MQEId9.js",
-          "hash": "13561183870183600822"
+          "file": "www/chunk-D64otnhK.js",
+          "hash": "9748322476070466270"
         },
         {
           "file": "www/chunk-D9AI81tR.js",
@@ -978,36 +1096,48 @@
           "hash": "6117835401501622272"
         },
         {
-          "file": "www/chunk-DT8PzSCW.js",
-          "hash": "2957255912442100733"
+          "file": "www/chunk-DFIgFHz6.js",
+          "hash": "653265679968632584"
         },
         {
-          "file": "www/chunk-_c-7k1Os.js",
-          "hash": "5319284243235250166"
+          "file": "www/chunk-DN0L5ejh.js",
+          "hash": "9674532488463517899"
+        },
+        {
+          "file": "www/chunk-DkaGBLYF.js",
+          "hash": "13463640233707510988"
+        },
+        {
+          "file": "www/chunk-DtUSP2R6.js",
+          "hash": "2592610275253518060"
+        },
+        {
+          "file": "www/chunk-DuRXassO.js",
+          "hash": "10836803849093187894"
+        },
+        {
+          "file": "www/chunk-KU9FGmSZ.js",
+          "hash": "2356897545192352339"
+        },
+        {
+          "file": "www/chunk-LhCg9H2C.js",
+          "hash": "18368827547171667806"
         },
         {
           "file": "www/chunk-dpqEeixZ.js",
           "hash": "9194590222456427044"
         },
         {
-          "file": "www/chunk-iNARnX-_.js",
-          "hash": "17821137369029444580"
-        },
-        {
-          "file": "www/chunk-jfTOb91_.js",
-          "hash": "1599407546584187947"
-        },
-        {
-          "file": "www/chunk-wE3A96aL.js",
-          "hash": "16549705507708884443"
+          "file": "www/chunk-nOYU9qDD.js",
+          "hash": "15127654647296413824"
         },
         {
           "file": "www/index.html",
-          "hash": "16821019490723041122"
+          "hash": "16896434251860339180"
         },
         {
-          "file": "www/main-33WJSORJ.js",
-          "hash": "2639225656979357288"
+          "file": "www/main-YCGCFIFH.js",
+          "hash": "13270747268429996742"
         },
         {
           "file": "www/media/img6-5ZX3KXXB.png",
@@ -6449,5 +6579,5 @@
     },
     "nonProjectFiles": []
   },
-  "externalNodesHash": "17892491889815590158"
+  "externalNodesHash": "8228923915928315727"
 }

@@ -1,0 +1,376 @@
+<ion-header class="checkout-header">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button fill="clear" (click)="goBack()">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Checkout & Payment</ion-title>
+  </ion-toolbar>
+
+  <div class="step-indicator">
+    <div class="step completed">
+      <span>1</span>
+      <small>Cart</small>
+    </div>
+    <div class="step-line active"></div>
+    <div class="step completed">
+      <span>2</span>
+      <small>Address</small>
+    </div>
+    <div class="step-line active"></div>
+    <div class="step active">
+      <span>3</span>
+      <small>Payment</small>
+    </div>
+  </div>
+</ion-header>
+
+<ion-content class="checkout-content" [scrollY]="true">
+
+  <!-- DELIVERY ADDRESS -->
+
+  <section class="section-wrapper">
+
+    <div class="section-heading">
+      <h2>Delivery Address</h2>
+
+      <ion-button fill="clear" size="small" (click)="openAddressModal()">
+        <ion-icon name="add-outline" slot="start"></ion-icon>
+        Add New
+      </ion-button>
+    </div>
+
+    <ion-radio-group [value]="selectedAddressId()" (ionChange)="selectAddress($event.detail.value)">
+
+      @for (address of addresses(); track address.id) {
+
+      <ion-card class="address-card" [class.selected]="selectedAddressId() === address.id">
+
+        <ion-card-content>
+
+          <div class="address-selection">
+
+            <ion-radio [value]="address.id"></ion-radio>
+
+            <div class="address-details">
+
+              <div class="address-top">
+
+                <div class="address-type">
+
+                  @if (address.type === 'Home') {
+                  <ion-icon name="home-outline"></ion-icon>
+                  } @else if (address.type === 'Work') {
+                  <ion-icon name="briefcase-outline"></ion-icon>
+                  } @else {
+                  <ion-icon name="location-outline"></ion-icon>
+                  }
+
+                  <strong>{{ address.type }}</strong>
+
+                  @if (address.isDefault) {
+                  <ion-badge color="success">Default</ion-badge>
+                  }
+
+                </div>
+
+              </div>
+
+              <h3>{{ address.fullName }}</h3>
+
+              <p class="address-phone">
+                <ion-icon name="call-outline"></ion-icon>
+                {{ address.mobile }}
+              </p>
+
+              <p class="address-description">
+                {{ address.house }},
+                {{ address.area }},
+                {{ address.city }},
+                {{ address.state }} -
+                {{ address.pincode }}
+              </p>
+
+            </div>
+
+          </div>
+
+        </ion-card-content>
+
+      </ion-card>
+
+      } @empty {
+
+      <ion-card>
+        <ion-card-content>
+          No saved addresses found. Please add a delivery address.
+        </ion-card-content>
+      </ion-card>
+
+      }
+
+    </ion-radio-group>
+
+    <ion-button expand="block" fill="outline" class="add-address-btn" (click)="openAddressModal()">
+
+      <ion-icon name="add-outline" slot="start"></ion-icon>
+      Add New Address
+
+    </ion-button>
+
+  </section>
+
+  <!-- TRY AT HOME -->
+
+  <section class="section-wrapper">
+
+    <ion-card class="home-trial-card">
+      <ion-card-content>
+
+        <div class="trial-content">
+
+          <div class="trial-icon">
+            <ion-icon name="home-outline"></ion-icon>
+          </div>
+
+          <div class="trial-details">
+            <h2>Try at Home</h2>
+            <p>Try products at your home before purchasing.</p>
+            <p>Convenience Fee: ₹99</p>
+          </div>
+
+          <ion-toggle [checked]="isTryAtHomeSelected" (ionChange)="toggleTryAtHome($event)">
+          </ion-toggle>
+
+        </div>
+
+      </ion-card-content>
+    </ion-card>
+
+  </section>
+
+  <!-- PAYMENT METHODS -->
+
+  <section class="section-wrapper">
+
+    <div class="section-heading">
+      <h2>Payment Methods</h2>
+
+      <span class="secure-label">
+        <ion-icon name="lock-closed-outline"></ion-icon>
+        Secure
+      </span>
+    </div>
+
+    <ion-radio-group [value]="selectedAddressId()" (ionChange)="selectAddress($event.detail.value)">
+      @for (address of addresses(); track address.id) {
+      <div class="address-card" [class.selected]="selectedAddressId() === address.id">
+        <ion-radio [value]="address.id" labelPlacement="end">
+          <div class="address-details">
+            <div class="address-type">
+              {{ address.type }}
+
+              @if (address.id === 1) {
+              <span class="default-badge">Default</span>
+              }
+            </div>
+
+            <h3>{{ address.fullName }}</h3>
+            <p>{{ address.mobile }}</p>
+
+            <p>
+              {{ address.house }},
+              {{ address.area }},
+              {{ address.city }},
+              {{ address.state }} - {{ address.pincode }}
+            </p>
+          </div>
+        </ion-radio>
+      </div>
+      }
+    </ion-radio-group>
+
+  </section>
+
+  <!-- ORDER SUMMARY -->
+
+  <section class="section-wrapper">
+
+    <div class="section-heading">
+      <h2>Order Summary</h2>
+      <ion-icon name="receipt-outline"></ion-icon>
+    </div>
+
+    <ion-card class="summary-card">
+      <ion-card-content>
+
+        <div class="summary-row">
+          <span>Item Total</span>
+          <strong>₹{{ itemTotal }}</strong>
+        </div>
+
+        @if (isTryAtHomeSelected) {
+        <div class="summary-row">
+          <span>Try at Home Convenience Fee</span>
+          <strong>₹{{ convenienceFee }}</strong>
+        </div>
+        }
+
+        <div class="summary-row">
+          <span>Delivery Charges</span>
+          <strong class="free-text">
+            {{ deliveryCharges === 0 ? 'FREE' : '₹' + deliveryCharges }}
+          </strong>
+        </div>
+
+        <div class="summary-divider"></div>
+
+        <div class="summary-row total-row">
+          <span>Total Payable</span>
+          <strong>₹{{ totalPayable }}</strong>
+        </div>
+
+      </ion-card-content>
+    </ion-card>
+
+  </section>
+
+  <div class="bottom-space"></div>
+
+</ion-content>
+
+<!-- STICKY FOOTER -->
+
+<ion-footer class="checkout-footer">
+
+  <div class="footer-content">
+
+    <div class="footer-price">
+      <span>Total Payable</span>
+      <h2>₹{{ totalPayable }}</h2>
+    </div>
+
+    <ion-button class="pay-button" [disabled]="isProcessing || !selectedAddressId" (click)="placeOrder()">
+
+      <ion-icon name="lock-closed-outline" slot="start"></ion-icon>
+
+      @if (isProcessing) {
+      Processing...
+      } @else if (selectedPayment === 'cod') {
+      Place Order
+      } @else {
+      Pay ₹{{ totalPayable }}
+      }
+
+    </ion-button>
+
+  </div>
+
+</ion-footer>
+
+<!-- ADD ADDRESS MODAL -->
+
+<ion-modal [isOpen]="isAddressModalOpen" (didDismiss)="closeAddressModal()" [initialBreakpoint]="0.85"
+  [breakpoints]="[0, 0.6, 0.85, 1]" handle="true" class="address-modal">
+
+  <ng-template>
+
+    <ion-header>
+      <ion-toolbar>
+
+        <ion-title>Add New Address</ion-title>
+
+        <ion-buttons slot="end">
+          <ion-button (click)="closeAddressModal()">
+            <ion-icon name="close-outline"></ion-icon>
+          </ion-button>
+        </ion-buttons>
+
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content class="modal-content">
+
+      <form [formGroup]="addressForm">
+
+        <div class="address-form">
+
+          <div>
+            <ion-label>Full Name *</ion-label>
+            <ion-input formControlName="fullName" placeholder="Enter full name" fill="outline"></ion-input>
+          </div>
+
+          <div>
+            <ion-label>Mobile Number *</ion-label>
+            <ion-input formControlName="mobile" type="tel" inputmode="numeric" maxlength="10"
+              placeholder="10-digit mobile number" fill="outline"></ion-input>
+          </div>
+
+          <div>
+            <ion-label>Pincode *</ion-label>
+            <ion-input formControlName="pincode" inputmode="numeric" maxlength="6" placeholder="Enter pincode"
+              fill="outline"></ion-input>
+          </div>
+
+          <div>
+            <ion-label>House / Flat No. *</ion-label>
+            <ion-input formControlName="house" placeholder="House or flat number" fill="outline"></ion-input>
+          </div>
+
+          <div>
+            <ion-label>Area / Street *</ion-label>
+            <ion-input formControlName="area" placeholder="Street, locality" fill="outline"></ion-input>
+          </div>
+
+          <div>
+            <ion-label>City *</ion-label>
+            <ion-input formControlName="city" placeholder="Enter city" fill="outline"></ion-input>
+          </div>
+
+          <div>
+            <ion-label>State *</ion-label>
+            <ion-input formControlName="state" placeholder="Enter state" fill="outline"></ion-input>
+          </div>
+
+          <div class="address-type-section">
+
+            <ion-label>Address Type</ion-label>
+
+            <div class="address-chips">
+
+              <ion-chip [color]="selectedAddressType === 'Home' ? 'primary' : 'medium'"
+                [outline]="selectedAddressType !== 'Home'" (click)="setAddressType('Home')">
+                <ion-icon name="home-outline"></ion-icon>
+                <ion-label>Home</ion-label>
+              </ion-chip>
+
+              <ion-chip [color]="selectedAddressType === 'Work' ? 'primary' : 'medium'"
+                [outline]="selectedAddressType !== 'Work'" (click)="setAddressType('Work')">
+                <ion-icon name="briefcase-outline"></ion-icon>
+                <ion-label>Work</ion-label>
+              </ion-chip>
+
+              <ion-chip [color]="selectedAddressType === 'Other' ? 'primary' : 'medium'"
+                [outline]="selectedAddressType !== 'Other'" (click)="setAddressType('Other')">
+                <ion-icon name="location-outline"></ion-icon>
+                <ion-label>Other</ion-label>
+              </ion-chip>
+
+            </div>
+
+          </div>
+
+          <ion-button expand="block" class="save-address-btn" (click)="saveAddress()">
+            Save & Select Address
+          </ion-button>
+
+        </div>
+
+      </form>
+
+    </ion-content>
+
+  </ng-template>
+
+</ion-modal>

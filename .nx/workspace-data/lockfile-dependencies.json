@@ -1,5 +1,5 @@
 {
-  "key": "16556923899817053457",
+  "key": "10521442395675504197",
   "data": [
     {
       "source": "npm:@ampproject/remapping",
@@ -1667,6 +1667,176 @@
       "type": "static"
     },
     {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:@ionic/cli-framework-output",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:@ionic/utils-array",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:@ionic/utils-fs",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:@trapezedev/project",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:commander@8.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:debug@4.3.4",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:fs-extra@10.1.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:node-fetch",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:node-html-parser",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:sharp",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:tslib@2.6.2",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/assets",
+      "target": "npm:yargs@17.7.2",
+      "type": "static"
+    },
+    {
+      "source": "npm:ansi-styles@4.3.0",
+      "target": "npm:color-convert",
+      "type": "static"
+    },
+    {
+      "source": "npm:cliui@8.0.1",
+      "target": "npm:string-width@4.2.3",
+      "type": "static"
+    },
+    {
+      "source": "npm:cliui@8.0.1",
+      "target": "npm:strip-ansi@6.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:cliui@8.0.1",
+      "target": "npm:wrap-ansi@7.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:debug@4.3.4",
+      "target": "npm:ms@2.1.2",
+      "type": "static"
+    },
+    {
+      "source": "npm:fs-extra@10.1.0",
+      "target": "npm:graceful-fs",
+      "type": "static"
+    },
+    {
+      "source": "npm:fs-extra@10.1.0",
+      "target": "npm:jsonfile",
+      "type": "static"
+    },
+    {
+      "source": "npm:fs-extra@10.1.0",
+      "target": "npm:universalify",
+      "type": "static"
+    },
+    {
+      "source": "npm:string-width@4.2.3",
+      "target": "npm:emoji-regex@8.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:string-width@4.2.3",
+      "target": "npm:is-fullwidth-code-point@3.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:string-width@4.2.3",
+      "target": "npm:strip-ansi@6.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:strip-ansi@6.0.1",
+      "target": "npm:ansi-regex@5.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:wrap-ansi@7.0.0",
+      "target": "npm:ansi-styles@4.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:wrap-ansi@7.0.0",
+      "target": "npm:string-width@4.2.3",
+      "type": "static"
+    },
+    {
+      "source": "npm:wrap-ansi@7.0.0",
+      "target": "npm:strip-ansi@6.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:yargs@17.7.2",
+      "target": "npm:cliui@8.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:yargs@17.7.2",
+      "target": "npm:escalade",
+      "type": "static"
+    },
+    {
+      "source": "npm:yargs@17.7.2",
+      "target": "npm:get-caller-file",
+      "type": "static"
+    },
+    {
+      "source": "npm:yargs@17.7.2",
+      "target": "npm:require-directory",
+      "type": "static"
+    },
+    {
+      "source": "npm:yargs@17.7.2",
+      "target": "npm:string-width@4.2.3",
+      "type": "static"
+    },
+    {
+      "source": "npm:yargs@17.7.2",
+      "target": "npm:y18n",
+      "type": "static"
+    },
+    {
+      "source": "npm:yargs@17.7.2",
+      "target": "npm:yargs-parser@21.1.1",
+      "type": "static"
+    },
+    {
       "source": "npm:@capacitor/cli",
       "target": "npm:@ionic/cli-framework-output",
       "type": "static"
@@ -1773,6 +1943,11 @@
     },
     {
       "source": "npm:@capacitor/keyboard",
+      "target": "npm:@capacitor/core",
+      "type": "static"
+    },
+    {
+      "source": "npm:@capacitor/splash-screen",
       "target": "npm:@capacitor/core",
       "type": "static"
     },
@@ -1894,6 +2069,76 @@
     {
       "source": "npm:@humanfs/node",
       "target": "npm:@humanwhocodes/retry",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-darwin-arm64",
+      "target": "npm:@img/sharp-libvips-darwin-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-darwin-x64",
+      "target": "npm:@img/sharp-libvips-darwin-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-freebsd-wasm32",
+      "target": "npm:@img/sharp-wasm32",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linux-arm",
+      "target": "npm:@img/sharp-libvips-linux-arm",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linux-arm64",
+      "target": "npm:@img/sharp-libvips-linux-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linux-ppc64",
+      "target": "npm:@img/sharp-libvips-linux-ppc64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linux-riscv64",
+      "target": "npm:@img/sharp-libvips-linux-riscv64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linux-s390x",
+      "target": "npm:@img/sharp-libvips-linux-s390x",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linux-x64",
+      "target": "npm:@img/sharp-libvips-linux-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linuxmusl-arm64",
+      "target": "npm:@img/sharp-libvips-linuxmusl-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-linuxmusl-x64",
+      "target": "npm:@img/sharp-libvips-linuxmusl-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-wasm32",
+      "target": "npm:@emnapi/runtime@1.11.3",
+      "type": "static"
+    },
+    {
+      "source": "npm:@emnapi/runtime@1.11.3",
+      "target": "npm:tslib",
+      "type": "static"
+    },
+    {
+      "source": "npm:@img/sharp-webcontainers-wasm32",
+      "target": "npm:@img/sharp-wasm32",
       "type": "static"
     },
     {
@@ -5037,6 +5282,16 @@
       "type": "static"
     },
     {
+      "source": "npm:@prettier/plugin-xml",
+      "target": "npm:@xml-tools/parser",
+      "type": "static"
+    },
+    {
+      "source": "npm:@prettier/plugin-xml",
+      "target": "npm:prettier",
+      "type": "static"
+    },
+    {
       "source": "npm:@rolldown/binding-wasm32-wasi",
       "target": "npm:@emnapi/core",
       "type": "static"
@@ -5134,6 +5389,261 @@
     {
       "source": "npm:@stencil/core",
       "target": "npm:@rollup/rollup-win32-x64-msvc",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:@ionic/utils-fs",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:@ionic/utils-subprocess@2.1.14",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:@prettier/plugin-xml",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:@trapezedev/gradle-parse",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:@xmldom/xmldom",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:cross-spawn",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:diff",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:gradle-to-js",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:kleur",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:lodash",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:plist",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:prettier",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:xcode",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:xml-js",
+      "type": "static"
+    },
+    {
+      "source": "npm:@trapezedev/project",
+      "target": "npm:xpath",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-process@2.1.11",
+      "target": "npm:@ionic/utils-object",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-process@2.1.11",
+      "target": "npm:@ionic/utils-terminal@2.3.4",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-process@2.1.11",
+      "target": "npm:debug",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-process@2.1.11",
+      "target": "npm:signal-exit@3.0.7",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-process@2.1.11",
+      "target": "npm:tree-kill",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-process@2.1.11",
+      "target": "npm:tslib",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-stream@3.1.6",
+      "target": "npm:debug",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-stream@3.1.6",
+      "target": "npm:tslib",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:@ionic/utils-array",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:@ionic/utils-fs",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:@ionic/utils-process@2.1.11",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:@ionic/utils-stream@3.1.6",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:@ionic/utils-terminal@2.3.4",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:cross-spawn",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:debug",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-subprocess@2.1.14",
+      "target": "npm:tslib",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:@types/slice-ansi",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:debug",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:signal-exit@3.0.7",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:slice-ansi@4.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:string-width@4.2.3",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:strip-ansi@6.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:tslib",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:untildify",
+      "type": "static"
+    },
+    {
+      "source": "npm:@ionic/utils-terminal@2.3.4",
+      "target": "npm:wrap-ansi@7.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:ansi-styles@4.3.0",
+      "target": "npm:color-convert",
+      "type": "static"
+    },
+    {
+      "source": "npm:slice-ansi@4.0.0",
+      "target": "npm:ansi-styles@4.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:slice-ansi@4.0.0",
+      "target": "npm:astral-regex",
+      "type": "static"
+    },
+    {
+      "source": "npm:slice-ansi@4.0.0",
+      "target": "npm:is-fullwidth-code-point@3.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:string-width@4.2.3",
+      "target": "npm:emoji-regex@8.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:string-width@4.2.3",
+      "target": "npm:is-fullwidth-code-point@3.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:string-width@4.2.3",
+      "target": "npm:strip-ansi@6.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:strip-ansi@6.0.1",
+      "target": "npm:ansi-regex@5.0.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:wrap-ansi@7.0.0",
+      "target": "npm:ansi-styles@4.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:wrap-ansi@7.0.0",
+      "target": "npm:string-width@4.2.3",
+      "type": "static"
+    },
+    {
+      "source": "npm:wrap-ansi@7.0.0",
+      "target": "npm:strip-ansi@6.0.1",
       "type": "static"
     },
     {
@@ -5444,6 +5954,11 @@
     {
       "source": "npm:@vitest/mocker",
       "target": "npm:magic-string",
+      "type": "static"
+    },
+    {
+      "source": "npm:@xml-tools/parser",
+      "target": "npm:chevrotain",
       "type": "static"
     },
     {
@@ -5849,6 +6364,11 @@
     {
       "source": "npm:supports-color@7.2.0",
       "target": "npm:has-flag",
+      "type": "static"
+    },
+    {
+      "source": "npm:chevrotain",
+      "target": "npm:regexp-to-ast",
       "type": "static"
     },
     {
@@ -6842,6 +7362,11 @@
       "type": "static"
     },
     {
+      "source": "npm:gradle-to-js",
+      "target": "npm:lodash.merge",
+      "type": "static"
+    },
+    {
       "source": "npm:has-tostringtag",
       "target": "npm:has-symbols",
       "type": "static"
@@ -7487,8 +8012,98 @@
       "type": "static"
     },
     {
+      "source": "npm:node-fetch",
+      "target": "npm:whatwg-url@5.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:whatwg-url@5.0.0",
+      "target": "npm:tr46@0.0.3",
+      "type": "static"
+    },
+    {
+      "source": "npm:whatwg-url@5.0.0",
+      "target": "npm:webidl-conversions@3.0.1",
+      "type": "static"
+    },
+    {
       "source": "npm:node-gyp-build-optional-packages",
       "target": "npm:detect-libc",
+      "type": "static"
+    },
+    {
+      "source": "npm:node-html-parser",
+      "target": "npm:css-select@4.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:node-html-parser",
+      "target": "npm:he",
+      "type": "static"
+    },
+    {
+      "source": "npm:css-select@4.3.0",
+      "target": "npm:boolbase@1.0.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:css-select@4.3.0",
+      "target": "npm:css-what@6.2.2",
+      "type": "static"
+    },
+    {
+      "source": "npm:css-select@4.3.0",
+      "target": "npm:domhandler@4.3.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:css-select@4.3.0",
+      "target": "npm:domutils@2.8.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:css-select@4.3.0",
+      "target": "npm:nth-check@2.1.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:dom-serializer@1.4.1",
+      "target": "npm:domelementtype@2.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:dom-serializer@1.4.1",
+      "target": "npm:domhandler@4.3.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:dom-serializer@1.4.1",
+      "target": "npm:entities@2.2.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:domhandler@4.3.1",
+      "target": "npm:domelementtype@2.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:domutils@2.8.0",
+      "target": "npm:dom-serializer@1.4.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:domutils@2.8.0",
+      "target": "npm:domelementtype@2.3.0",
+      "type": "static"
+    },
+    {
+      "source": "npm:domutils@2.8.0",
+      "target": "npm:domhandler@4.3.1",
+      "type": "static"
+    },
+    {
+      "source": "npm:nth-check@2.1.1",
+      "target": "npm:boolbase@1.0.0",
       "type": "static"
     },
     {
@@ -9077,6 +9692,146 @@
       "type": "static"
     },
     {
+      "source": "npm:sharp",
+      "target": "npm:@img/colour",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:detect-libc",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:semver@7.8.6",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-darwin-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-darwin-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-freebsd-wasm32",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-darwin-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-darwin-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linux-arm",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linux-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linux-ppc64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linux-riscv64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linux-s390x",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linux-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linuxmusl-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-libvips-linuxmusl-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linux-arm",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linux-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linux-ppc64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linux-riscv64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linux-s390x",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linux-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linuxmusl-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-linuxmusl-x64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-webcontainers-wasm32",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-win32-arm64",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-win32-ia32",
+      "type": "static"
+    },
+    {
+      "source": "npm:sharp",
+      "target": "npm:@img/sharp-win32-x64",
+      "type": "static"
+    },
+    {
       "source": "npm:shebang-command",
       "target": "npm:shebang-regex",
       "type": "static"
@@ -9719,6 +10474,11 @@
     {
       "source": "npm:xcode",
       "target": "npm:simple-plist",
+      "type": "static"
+    },
+    {
+      "source": "npm:xml-js",
+      "target": "npm:sax@1.6.1",
       "type": "static"
     },
     {

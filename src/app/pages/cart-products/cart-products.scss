@@ -13,6 +13,110 @@
   }
 }
 
+
+.home-trial-card {
+  margin: 12px 0;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+  ion-card-content {
+    padding: 16px;
+  }
+}
+
+.trial-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.trial-icon {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 12px;
+  background: #f0f4ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  ion-icon {
+    font-size: 23px;
+    color: #3157c8;
+  }
+}
+
+.trial-details {
+  flex: 1;
+  min-width: 0;
+
+  h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 5px;
+  }
+
+  p {
+    font-size: 12px;
+    color: #777;
+    margin: 0 0 8px;
+    line-height: 1.5;
+  }
+}
+
+.trial-fee {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+
+  span {
+    color: #666;
+  }
+
+  strong {
+    color: #222;
+    font-weight: 700;
+  }
+}
+
+.trial-toggle {
+  flex-shrink: 0;
+
+  ion-toggle {
+    --track-background: #d5d5d5;
+    --track-background-checked: #16a34a;
+    --handle-background-checked: #fff;
+  }
+}
+
+// Small mobile screens
+@media (max-width: 360px) {
+  .home-trial-card ion-card-content {
+    padding: 12px;
+  }
+
+  .trial-content {
+    gap: 8px;
+  }
+
+  .trial-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+  }
+
+  .trial-details h2 {
+    font-size: 14px;
+  }
+
+  .trial-details p {
+    font-size: 11px;
+  }
+}
+
+
 .product-card {
   padding: 12px;
   border-radius: 12px;

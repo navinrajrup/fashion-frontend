@@ -1,0 +1,744 @@
+
+
+:host {
+    --primary: #6842e8;
+    --primary-light: #f4f0ff;
+    --text-primary: #20202b;
+    --text-secondary: #777787;
+    --border-color: #e9e9ef;
+    --card-radius: 14px;
+
+    display: block;
+    background: #f7f7fb;
+  }
+
+  .checkout-header {
+    background: #fff;
+
+    ion-toolbar {
+      --background: #fff;
+      --color: var(--text-primary);
+    }
+
+    ion-title {
+      font-size: 17px;
+      font-weight: 700;
+    }
+  }
+
+  .step-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px 17px;
+    background: white;
+    gap: 8px;
+
+    .step {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 5px;
+      color: #a5a5b2;
+
+      span {
+        width: 25px;
+        height: 25px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        border: 1px solid #ddd;
+        font-size: 12px;
+      }
+
+      small {
+        font-size: 11px;
+      }
+
+      &.completed span,
+      &.active span {
+        background: var(--primary);
+        color: white;
+        border-color: var(--primary);
+      }
+
+      &.active small {
+        color: var(--primary);
+        font-weight: 700;
+      }
+    }
+
+    .step-line {
+      width: 45px;
+      height: 2px;
+      background: #ddd;
+      margin-bottom: 18px;
+
+      &.active {
+        background: var(--primary);
+      }
+    }
+  }
+
+
+.checkout-content {
+  --background: #f8f8fc;
+  --padding-bottom: 16px;
+}
+
+.section-wrapper {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 0 14px;
+  box-sizing: border-box;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+  }
+}
+
+// Address cards
+.address-card {
+  margin: 10px 0;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: none;
+  transition: 0.2s ease;
+
+  ion-card-content {
+    padding: 14px;
+  }
+
+  &.selected {
+    border-color: #3157c8;
+    background: #f5f7ff;
+  }
+}
+
+.address-selection {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  ion-radio {
+    flex-shrink: 0;
+    margin-top: 5px;
+    --color-checked: #3157c8;
+  }
+}
+
+.address-details {
+  flex: 1;
+  min-width: 0;
+
+  h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 9px 0;
+  }
+}
+
+.address-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.address-type {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 13px;
+  color: #3157c8;
+}
+
+.address-phone,
+.address-description {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12px;
+  color: #666;
+  line-height: 1.6;
+  margin: 5px 0;
+}
+
+.add-address-btn {
+  margin-top: 12px;
+  --border-radius: 10px;
+}
+
+// Try at Home
+.home-trial-card {
+  margin: 0;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+
+  ion-card-content {
+    padding: 14px;
+  }
+}
+
+.trial-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.trial-icon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  background: #f0f4ff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  ion-icon {
+    font-size: 22px;
+    color: #3157c8;
+  }
+}
+
+.trial-details {
+  flex: 1;
+  min-width: 0;
+
+  h2 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 5px;
+  }
+
+  p {
+    font-size: 12px;
+    color: #777;
+    margin: 3px 0;
+  }
+}
+
+// Checkout scrolling
+.bottom-space {
+  height: 110px;
+  min-height: 110px;
+}
+
+ion-footer.checkout-footer {
+  z-index: 10;
+}
+
+@media (max-width: 360px) {
+  .section-wrapper {
+    padding: 0 10px;
+  }
+
+  .address-card ion-card-content {
+    padding: 11px;
+  }
+
+  .address-details h3 {
+    font-size: 14px;
+  }
+}
+
+
+  .checkout-content {
+    height: 40rem;
+    --background: #f7f7fb;
+  }
+
+  .section-wrapper {
+    padding: 8px 14px 0;
+  }
+
+  .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px 2px 10px;
+
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0;
+    }
+
+    > ion-icon {
+      font-size: 20px;
+      color: var(--primary);
+    }
+  }
+
+  ion-card {
+    margin: 0;
+    border-radius: var(--card-radius);
+    box-shadow: 0 3px 14px rgba(30, 30, 60, 0.045);
+    background: #fff;
+  }
+
+  .address-card,
+  .summary-card,
+  .try-home-card {
+    border: 1px solid var(--border-color);
+  }
+
+  .address-card ion-card-content {
+    padding: 15px;
+  }
+
+  .address-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .address-type {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .address-top ion-button {
+    --color: var(--primary);
+    font-weight: 600;
+  }
+
+  .address-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 12px 0 7px;
+  }
+
+  .address-phone {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+
+  .address-description {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #666675;
+  }
+
+  .add-address-btn {
+    --border-color: var(--primary);
+    --color: var(--primary);
+    --border-radius: 9px;
+    height: 42px;
+    margin-top: 12px;
+    font-size: 13px;
+  }
+
+  .try-home-card ion-card-content {
+    padding: 14px;
+  }
+
+  .try-home-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .try-home-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--primary-light);
+    color: var(--primary);
+
+    ion-icon {
+      font-size: 23px;
+    }
+  }
+  .checkout-content {
+  --background: #f8f8fc;
+  --padding-bottom: 16px;
+}
+
+.checkout-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  gap: 20px;
+}
+
+.section-wrapper {
+  width: 100%;
+  flex-shrink: 0;
+  height: auto;
+}
+
+.checkout-footer {
+  z-index: 10;
+}
+  .try-home-info {
+    flex: 1;
+
+    h3 {
+      margin: 0 0 5px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 5px;
+      color: var(--text-secondary);
+      font-size: 11px;
+    }
+
+    span {
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 600;
+    }
+  }
+
+  ion-toggle {
+    --track-background: #ddd;
+    --track-background-checked: var(--primary);
+    --handle-background: white;
+    --handle-background-checked: white;
+  }
+
+  .secure-label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #159b65;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .payment-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 12px;
+    margin-bottom: 9px;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    &.selected {
+      border: 1.5px solid var(--primary);
+      background: var(--primary-light);
+    }
+
+    &.disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      background: #f3f3f5;
+    }
+  }
+
+  .payment-logo {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+
+    ion-icon {
+      font-size: 25px;
+    }
+  }
+
+  .upi-logo {
+    background: #eaf4ff;
+    color: #176cc4;
+    font-size: 16px;
+    font-weight: 900;
+    font-style: italic;
+  }
+
+  .card-logo {
+    background: #fff1e9;
+    color: #e66b28;
+  }
+
+  .bank-logo {
+    background: #eef1ff;
+    color: #505dc6;
+  }
+
+  .cod-logo {
+    background: #e7f8ef;
+    color: #14945a;
+  }
+
+  .payment-details {
+    flex: 1;
+    min-width: 0;
+
+    h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0 0 5px;
+    }
+
+    p {
+      font-size: 11px;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+  }
+
+  ion-radio {
+    --color: #bbb;
+    --color-checked: var(--primary);
+    width: 20px;
+    height: 20px;
+  }
+
+  .payment-expanded {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 15px;
+    margin: -3px 0 12px;
+
+    ion-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      margin: 0 0 8px;
+      color: var(--text-primary);
+    }
+
+    ion-input,
+    ion-select {
+      --border-color: #e2e2e9;
+      --border-radius: 9px;
+      font-size: 13px;
+      margin-bottom: 10px;
+      min-height: 45px;
+    }
+  }
+
+  .input-action-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+
+    ion-input {
+      flex: 1;
+    }
+
+    ion-button {
+      --background: var(--primary);
+      --border-radius: 9px;
+      height: 44px;
+      margin: 0;
+    }
+  }
+
+  .payment-hint {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    color: #159b65;
+    margin: 12px 0 0;
+  }
+
+  .card-input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .restriction-badge {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 5px 7px;
+    border-radius: 5px;
+    background: #fff0ed;
+    color: #d45c4e;
+    font-size: 9px;
+    line-height: 1.4;
+    font-weight: 600;
+  }
+
+  .summary-card ion-card-content {
+    padding: 17px;
+  }
+
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: var(--text-secondary);
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+  }
+
+  .free-text {
+    color: #159b65 !important;
+  }
+
+  .summary-divider {
+    height: 1px;
+    background: var(--border-color);
+    margin: 5px 0 16px;
+  }
+
+  .total-row {
+    margin-bottom: 0;
+    color: var(--text-primary);
+    font-weight: 700;
+
+    strong {
+      font-size: 18px;
+      color: var(--primary);
+      font-weight: 800;
+    }
+  }
+
+  .bottom-space {
+    height: 35px;
+  }
+
+  .checkout-footer {
+    background: white;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.07);
+    padding: 10px 14px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .footer-price {
+    flex-shrink: 0;
+
+    span {
+      color: var(--text-secondary);
+      font-size: 11px;
+    }
+
+    h2 {
+      margin: 4px 0 0;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+  }
+
+  .pay-button {
+    flex: 1;
+    max-width: 230px;
+    height: 49px;
+    margin: 0;
+    --background: var(--primary);
+    --background-activated: #5030c3;
+    --border-radius: 11px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .address-modal {
+    --border-radius: 20px 20px 0 0;
+  }
+
+  .modal-content {
+    --background: #fff;
+  }
+
+  .address-form {
+    padding: 16px 16px 30px;
+
+    > div {
+      margin-bottom: 14px;
+    }
+
+    ion-label {
+      display: block;
+      color: var(--text-primary);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 7px;
+    }
+
+    ion-input {
+      --border-color: #e2e2e9;
+      --border-radius: 9px;
+      font-size: 13px;
+      min-height: 45px;
+    }
+  }
+
+  .address-chips {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+
+    ion-chip {
+      margin: 0;
+      font-size: 12px;
+    }
+  }
+
+  .save-address-btn {
+    margin: 22px 0 0;
+    height: 49px;
+    --background: var(--primary);
+    --border-radius: 10px;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .checkout-content {
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .checkout-footer {
+      display: flex;
+      justify-content: center;
+    }
+
+    .footer-content {
+      width: 100%;
+      max-width: 620px;
+    }
+  }
