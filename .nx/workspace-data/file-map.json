@@ -4,6 +4,7 @@
   "pathMappings": {},
   "nxJsonPlugins": [],
   "fileMap": {
+    "nonProjectFiles": [],
     "projectFileMap": {
       "app": [
         {
@@ -344,7 +345,7 @@
         },
         {
           "file": "capacitor.config.ts",
-          "hash": "4633161007669375243",
+          "hash": "4020527187885623839",
           "deps": [
             "npm:@capacitor/cli"
           ]
@@ -759,11 +760,11 @@
         },
         {
           "file": "src/app/pages/splash/splashComponent.html",
-          "hash": "16838797983035968231"
+          "hash": "15756277189595175456"
         },
         {
           "file": "src/app/pages/splash/splashComponent.scss",
-          "hash": "11567725448007173005"
+          "hash": "10774523014907779848"
         },
         {
           "file": "src/app/pages/splash/splashComponent.spec.ts",
@@ -912,6 +913,10 @@
           "hash": "4708889011185296100"
         },
         {
+          "file": "src/assets/splash.png",
+          "hash": "7971242127752549836"
+        },
+        {
           "file": "src/environments/environment.prod.ts",
           "hash": "5406836414239361753"
         },
@@ -1000,32 +1005,48 @@
           "hash": "4708889011185296100"
         },
         {
+          "file": "www/assets/splash.png",
+          "hash": "7971242127752549836"
+        },
+        {
           "file": "www/chunk-1WgjXSTw.js",
           "hash": "14926162430282578875"
+        },
+        {
+          "file": "www/chunk-2Rh4YBlV.js",
+          "hash": "17721052871601565124"
         },
         {
           "file": "www/chunk-BEgm-SSO.js",
           "hash": "9121750502456427554"
         },
         {
-          "file": "www/chunk-BFjY-ioc.js",
-          "hash": "1582056866279722954"
-        },
-        {
           "file": "www/chunk-BIpl_QBt.js",
           "hash": "6445823545798139492"
-        },
-        {
-          "file": "www/chunk-BNgJNPP9.js",
-          "hash": "10886693732064049907"
         },
         {
           "file": "www/chunk-BPKjz2We.js",
           "hash": "14472268830950282486"
         },
         {
-          "file": "www/chunk-BqWqNGx5.js",
-          "hash": "5415592231150699381"
+          "file": "www/chunk-BSI0ZaLJ.js",
+          "hash": "11369006175528293601"
+        },
+        {
+          "file": "www/chunk-BxFNjB-L.js",
+          "hash": "16475671527925993943"
+        },
+        {
+          "file": "www/chunk-BxUKUYFk.js",
+          "hash": "12284664375282431425"
+        },
+        {
+          "file": "www/chunk-C2Cm-APh.js",
+          "hash": "10085024764588172064"
+        },
+        {
+          "file": "www/chunk-C5jhFjgS.js",
+          "hash": "6773851436607152772"
         },
         {
           "file": "www/chunk-C8HXKU_W.js",
@@ -1040,20 +1061,16 @@
           "hash": "8997579663363395014"
         },
         {
+          "file": "www/chunk-CUB6wiwk.js",
+          "hash": "13379949289882781479"
+        },
+        {
           "file": "www/chunk-CXwHpobG.js",
           "hash": "12391022412481181787"
         },
         {
           "file": "www/chunk-CZBMjwYS.js",
           "hash": "17747366330443704153"
-        },
-        {
-          "file": "www/chunk-Cgv-7V9T.js",
-          "hash": "13934205914274003820"
-        },
-        {
-          "file": "www/chunk-Ci5O6eTC.js",
-          "hash": "4737959488465153462"
         },
         {
           "file": "www/chunk-CmEm4Bpq.js",
@@ -1072,52 +1089,44 @@
           "hash": "2757644009095788206"
         },
         {
-          "file": "www/chunk-DEQTwfN6.js",
-          "hash": "6117835401501622272"
+          "file": "www/chunk-DC7_5jpv.js",
+          "hash": "6988654913604643538"
         },
         {
-          "file": "www/chunk-DFIgFHz6.js",
-          "hash": "653265679968632584"
+          "file": "www/chunk-DEQTwfN6.js",
+          "hash": "6117835401501622272"
         },
         {
           "file": "www/chunk-DN0L5ejh.js",
           "hash": "9674532488463517899"
         },
         {
-          "file": "www/chunk-DkaGBLYF.js",
-          "hash": "13463640233707510988"
-        },
-        {
           "file": "www/chunk-DtUSP2R6.js",
           "hash": "2592610275253518060"
         },
         {
-          "file": "www/chunk-DuRXassO.js",
-          "hash": "10836803849093187894"
-        },
-        {
-          "file": "www/chunk-KU9FGmSZ.js",
-          "hash": "2356897545192352339"
-        },
-        {
-          "file": "www/chunk-LhCg9H2C.js",
-          "hash": "18368827547171667806"
+          "file": "www/chunk-HPS1tl9A.js",
+          "hash": "11182013862046204298"
         },
         {
           "file": "www/chunk-dpqEeixZ.js",
           "hash": "9194590222456427044"
         },
         {
-          "file": "www/chunk-nOYU9qDD.js",
-          "hash": "15127654647296413824"
+          "file": "www/chunk-kwV4kiGC.js",
+          "hash": "13982423451220699022"
+        },
+        {
+          "file": "www/chunk-tlNFVDa2.js",
+          "hash": "14393177856642441811"
         },
         {
           "file": "www/index.html",
-          "hash": "16896434251860339180"
+          "hash": "584525327458621373"
         },
         {
-          "file": "www/main-YCGCFIFH.js",
-          "hash": "13270747268429996742"
+          "file": "www/main-JZLTB2HU.js",
+          "hash": "12979792342223323873"
         },
         {
           "file": "www/media/img6-5ZX3KXXB.png",
@@ -6556,8 +6565,7 @@
           "hash": "13320848090542198263"
         }
       ]
-    },
-    "nonProjectFiles": []
+    }
   },
   "externalNodesHash": "8228923915928315727"
 }
