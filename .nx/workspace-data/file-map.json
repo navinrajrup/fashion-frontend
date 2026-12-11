@@ -344,7 +344,7 @@
         },
         {
           "file": "capacitor.config.ts",
-          "hash": "10713688129471161432",
+          "hash": "4633161007669375243",
           "deps": [
             "npm:@capacitor/cli"
           ]
@@ -763,7 +763,7 @@
         },
         {
           "file": "src/app/pages/splash/splashComponent.scss",
-          "hash": "4055606894390288348"
+          "hash": "11567725448007173005"
         },
         {
           "file": "src/app/pages/splash/splashComponent.spec.ts",
@@ -968,18 +968,6 @@
           "hash": "18303368088270187231"
         },
         {
-          "file": "www/assets/icon-background.png",
-          "hash": "14507573849734251507"
-        },
-        {
-          "file": "www/assets/icon-foreground.png",
-          "hash": "12959181141363386102"
-        },
-        {
-          "file": "www/assets/icon-only.png",
-          "hash": "4631163115770600149"
-        },
-        {
           "file": "www/assets/icon/favicon.png",
           "hash": "17482944836898362639"
         },
@@ -1010,14 +998,6 @@
         {
           "file": "www/assets/shapes.svg",
           "hash": "4708889011185296100"
-        },
-        {
-          "file": "www/assets/splash.png",
-          "hash": "7971242127752549836"
-        },
-        {
-          "file": "www/assets/splashgif.gif",
-          "hash": "4718757839992625855"
         },
         {
           "file": "www/chunk-1WgjXSTw.js",
